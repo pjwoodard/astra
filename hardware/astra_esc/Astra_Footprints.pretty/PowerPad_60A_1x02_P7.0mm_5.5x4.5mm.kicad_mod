@@ -1,0 +1,208 @@
+(footprint "PowerPad_60A_1x02_P7.0mm_5.5x4.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Heavy 60A ESC battery input solder pads (2x 5.5x4.5mm, 7.0mm pitch, 6x 0.5mm stitching vias per pad, bottom-tented for flat thermal heatsink mounting). Pin 1 = +VBAT, Pin 2 = GND.")
+	(tags "ESC power pad solder pad 60A 12AWG 14AWG VBAT GND")
+	(property "Reference" "REF**"
+		(at 1.4 -6.6 0)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "VBAT_PADS_60A"
+		(at 0 6.7 0)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-1111-4000-8000-000000000003")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Heavy 60A battery power solder pads for 12-14 AWG silicone wire"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-1111-4000-8000-000000000004")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -3.0 -6.0)
+		(end 3.0 6.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000005")
+	)
+	(fp_rect
+		(start -2.85 -5.85)
+		(end 2.85 5.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000006")
+	)
+	(fp_text user "+"
+		(at -2.0 -6.6 0)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000007")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.25)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at -2.0 6.6 0)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000008")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.25)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000009")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 -3.5)
+		(size 5.5 4.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "a1b2c3d4-1111-4000-8000-000000000010")
+	)
+	(pad "1" thru_hole circle
+		(at -1.6 -4.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000011")
+	)
+	(pad "1" thru_hole circle
+		(at 0.0 -4.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000012")
+	)
+	(pad "1" thru_hole circle
+		(at 1.6 -4.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000013")
+	)
+	(pad "1" thru_hole circle
+		(at -1.6 -2.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000014")
+	)
+	(pad "1" thru_hole circle
+		(at 0.0 -2.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000015")
+	)
+	(pad "1" thru_hole circle
+		(at 1.6 -2.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000016")
+	)
+	(pad "2" smd roundrect
+		(at 0 3.5)
+		(size 5.5 4.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "a1b2c3d4-1111-4000-8000-000000000020")
+	)
+	(pad "2" thru_hole circle
+		(at -1.6 2.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000021")
+	)
+	(pad "2" thru_hole circle
+		(at 0.0 2.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000022")
+	)
+	(pad "2" thru_hole circle
+		(at 1.6 2.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000023")
+	)
+	(pad "2" thru_hole circle
+		(at -1.6 4.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000024")
+	)
+	(pad "2" thru_hole circle
+		(at 0.0 4.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000025")
+	)
+	(pad "2" thru_hole circle
+		(at 1.6 4.5)
+		(size 1.0 1.0)
+		(drill 0.5)
+		(layers "*.Cu")
+		(uuid "a1b2c3d4-1111-4000-8000-000000000026")
+	)
+)

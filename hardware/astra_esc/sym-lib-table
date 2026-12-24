@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Astra_Connectors")(type "KiCad")(uri "${KIPRJMOD}/Astra_Connectors.kicad_sym")(options "")(descr "Custom Astra ESC connector symbols"))
+)
