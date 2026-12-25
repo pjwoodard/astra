@@ -8,7 +8,7 @@
 - **Power Tree:** `LMR36506R5RPER` (65 V Buck, 1 MHz, PFM at light load → `+5V` for L9908 VDD) + `MBR0520L` Schottky diode-OR (`+5V` & `VBUS_USB`) → `LD39050PU33R` (`+3V3` for MCU, CAN-FD transceiver & L9908 VIO — allows bench USB-C power without 6S battery)
 - **Communications & Debug:**
   - **CAN-FD (5 Mbps):** `FDCAN1` (`PB8`/`PB9`) → TI `TCAN330G` (`SHDN` pull-up on `PB7` keeps the transceiver off at reset; see **First Flash** for `PB8-BOOT0`) + selectable `120 Ω` termination (`R4` + `JP1`) + `PESD2CANFD24V-T` (5.2 pF) ESD → DroneCAN 4-pin JST-GH (`J3`, Pin 1 `+5V` NC on ESC)
-  - **USB-C 2.0 FS:** `PA11`/`PA12` → `USBLC6-2SC6` ESD + dual `5.1 kΩ` CC1/CC2 pull-downs → 16-pin USB-C (`J5`, GCT `USB4105-GF-A`)
+  - **USB-C 2.0 FS:** `PA11`/`PA12` → `USBLC6-2SC6` ESD + dual `5.1 kΩ` CC1/CC2 pull-downs → 16-pin USB-C (`J5`, GCT `USB4105-GF-A`). Optional, see **USB-C: Validation Builds Only**
   - **Debug:** 14-pin `STDC14` (`J2`, 1.27 mm) with SWD (`PA13`/`PA14`), `NRST` (`PG10`), and `USART3` Virtual COM Port (`PB10` TX / `PB11` RX)
 - **Board Stackup:** 4-layer, 2 oz copper (`0.07 mm` per layer), `64 × 52 mm` Rev-1 single-sided flat-bottom SMD bench layout, unified `GND` (`In1.Cu` solid `GND`, `In2.Cu` split `+VBAT` / `+3V3`)
 
@@ -42,6 +42,23 @@
 
 ## First Flash: BOOT0 Option Bytes
 The `TCAN330G` drives `RXD` HIGH in shutdown and when the bus is idle, so `PB8-BOOT0` is HIGH at reset and `R3` cannot pull it low. On each new board, set option bytes `nSWBOOT0 = 0` and `nBOOT0 = 1` over SWD. Without them the MCU starts in the ST bootloader instead of the application.
+
+## USB-C: Validation Builds Only
+The PCB is the same for both builds. The KiCad design variant `No USB` marks these parts as do not populate:
+
+| Part | Role |
+| :--- | :--- |
+| `J5` | USB-C connector |
+| `U8` | USB ESD protection |
+| `R9`, `R10` | CC pull-downs |
+| `D5` | USB 5 V diode into the 3.3 V regulator |
+
+- **Keep `D6`.** It feeds the 3.3 V regulator from the buck converter, so without it the MCU has no power.
+- **Bench power:** without USB, power the board through `J4`. The ST-LINK does not supply it.
+- **Flashing and logs:** use `J2`. The option bytes in **First Flash** are still needed on every board.
+- **Firmware:** do not wait for USB at startup. Without USB parts, leave `PA11`/`PA12` in analog mode (their reset state).
+- **Layout:** put the five parts together at a board edge, and do not route other nets through their pads.
+- **Outputs:** select `No USB` in the toolbar of the schematic and PCB editors (each keeps its own selection), or pass `--variant "No USB" --exclude-dnp` to `kicad-cli sch export bom` and `kicad-cli pcb export pos`.
 
 ## Design Targets
 - **Battery:** 3S to 6S, `9 V` sagging to `25.2 V` full.

@@ -776,7 +776,12 @@
       }
     ],
     "used_designators": "RSH4-6,CSD_4-6,CS1_4-6,L2,J_PH4-6,U3,U5-6,C29-50,#PWR23-44,D3,Q7-12,R17-27,J4",
-    "variants": []
+    "variants": [
+      {
+        "description": "After engineering validation: leave out J5, U8, R9, R10 and D5",
+        "name": "No USB"
+      }
+    ]
   },
   "sheets": [
     [
