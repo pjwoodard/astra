@@ -3485,6 +3485,10 @@
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "D5")
 					(unit 1)
+					(variant
+						(name "No USB")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -6790,7 +6794,18 @@
 			(justify left)
 		)
 		(uuid "a4d680d9-88f5-42a1-8cef-3195029260ec")
+	)	(text "Variant \"No USB\" leaves out D5 with the USB-C parts. Keep D6: it feeds U6 from +5V."
+		(exclude_from_sim no)
+		(at 20.32 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d2298dae-081f-41a7-ab40-e7d65c07d720")
 	)
+
 	(junction
 		(at 113.03 127)
 		(diameter 0)

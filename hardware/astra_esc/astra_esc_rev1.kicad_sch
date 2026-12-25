@@ -5018,7 +5018,18 @@
 			(justify left)
 		)
 		(uuid "434a20d5-1ede-4b55-a7a4-564fab595ec5")
+	)	(text "Validation builds only. Variant \"No USB\" leaves out J5, U8, R9, R10 (and D5, power sheet)."
+		(exclude_from_sim no)
+		(at 312.42 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56f2fc79-1fad-4a52-ba7c-aae7258ae14c")
 	)
+
 	(text "3. MCU: STM32G431CBU6 (UFQFPN-48) + STDC14 + USB-C + CAN-FD"
 		(exclude_from_sim no)
 		(at 22.86 17.78 0)
@@ -8609,6 +8620,10 @@
 				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
 					(reference "J5")
 					(unit 1)
+					(variant
+						(name "No USB")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -9243,6 +9258,10 @@
 				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
 					(reference "R10")
 					(unit 1)
+					(variant
+						(name "No USB")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -9730,6 +9749,10 @@
 				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
 					(reference "U8")
 					(unit 1)
+					(variant
+						(name "No USB")
+						(dnp yes)
+					)
 				)
 			)
 		)
@@ -12316,6 +12339,10 @@
 				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
 					(reference "R9")
 					(unit 1)
+					(variant
+						(name "No USB")
+						(dnp yes)
+					)
 				)
 			)
 		)
