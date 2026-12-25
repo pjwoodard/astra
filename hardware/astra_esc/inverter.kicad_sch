@@ -2157,6 +2157,148 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "PHASE 2"
 		(exclude_from_sim no)
@@ -2194,7 +2336,7 @@
 		)
 		(uuid "4d49727e-f0cd-43cc-9c8c-04f84f024376")
 	)
-	(text "5. 3-PHASE INVERTER (40V <2mOhm MOSFETs) & 0.5 mOhm KELVIN SHUNTS"
+	(text "5. 3-PHASE INVERTER (60V 1.6mOhm MOSFETs) & 0.3 mOhm KELVIN SHUNTS"
 		(exclude_from_sim no)
 		(at 185.42 22.86 0)
 		(effects
@@ -2571,16 +2713,6 @@
 			(type default)
 		)
 		(uuid "24b8d3e4-8f09-46ed-bde9-7aa29c2bac04")
-	)
-	(wire
-		(pts
-			(xy 363.22 119.38) (xy 375.92 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26266de5-360f-4ab5-b831-03665f9353f3")
 	)
 	(wire
 		(pts
@@ -3034,26 +3166,6 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 119.38) (xy 307.34 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "662e3a1c-8b06-49b1-aa05-931f5c4d720b")
-	)
-	(wire
-		(pts
-			(xy 226.06 119.38) (xy 238.76 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68056c22-7c50-4b9a-90a5-1ca9607bf638")
-	)
-	(wire
-		(pts
 			(xy 294.64 138.43) (xy 294.64 147.32)
 		)
 		(stroke
@@ -3394,16 +3506,6 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 147.32) (xy 307.34 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "952e1d4d-941d-4f24-b260-c6aea7567402")
-	)
-	(wire
-		(pts
 			(xy 363.22 106.68) (xy 363.22 119.38)
 		)
 		(stroke
@@ -3421,16 +3523,6 @@
 			(type default)
 		)
 		(uuid "9c3c2c89-3fa8-482b-a666-3c0795d357c9")
-	)
-	(wire
-		(pts
-			(xy 363.22 147.32) (xy 375.92 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d25a0b2-672f-44e6-b93d-379f53da9465")
 	)
 	(wire
 		(pts
@@ -3911,16 +4003,6 @@
 			(type default)
 		)
 		(uuid "e6d7554e-f8df-4ef6-9d75-8c6294db22f9")
-	)
-	(wire
-		(pts
-			(xy 226.06 147.32) (xy 238.76 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7898e33-5203-4cb4-a14c-7d1eba33b99c")
 	)
 	(wire
 		(pts
@@ -4413,7 +4495,7 @@
 		(uuid "7208846a-a7ca-44e5-8122-c138820580ee")
 	)
 	(label "SLS3"
-		(at 350.52 119.38 0)
+		(at 344.17 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4443,7 +4525,7 @@
 		(uuid "81ff1d54-51ff-4e91-a307-44cd3b6bc401")
 	)
 	(label "SLS2"
-		(at 281.94 119.38 0)
+		(at 275.59 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4613,7 +4695,7 @@
 		(uuid "c984a29c-7365-4b40-bda8-77b5c01e2cc5")
 	)
 	(label "SLS1"
-		(at 213.36 119.38 0)
+		(at 207.01 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5440,7 +5522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-4sqmm_1x01_D3.0mm_OD5.0mm"
+		(property "Footprint" "Astra_Footprints:PhasePad_60A_1x01_5.5x4.5mm"
 			(at 381 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6297,7 +6379,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC014N04LS"
+		(property "Value" "BSC016N06NS"
 			(at 299.085 102.235 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6319,7 +6401,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc016n06ns-datasheet-en.pdf"
 			(at 294.64 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6788,7 +6870,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC014N04LS"
+		(property "Value" "BSC016N06NS"
 			(at 367.665 61.595 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6810,7 +6892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc016n06ns-datasheet-en.pdf"
 			(at 363.22 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6958,7 +7040,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "22R"
 			(at 279.4 66.04 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -7038,7 +7120,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.5mOhm_3W"
+		(property "Value" "0.3mOhm_3W"
 			(at 360.426 135.89 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -7119,7 +7201,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC014N04LS"
+		(property "Value" "BSC016N06NS"
 			(at 367.665 102.235 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -7141,7 +7223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc016n06ns-datasheet-en.pdf"
 			(at 363.22 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7530,7 +7612,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-4sqmm_1x01_D3.0mm_OD5.0mm"
+		(property "Footprint" "Astra_Footprints:PhasePad_60A_1x01_5.5x4.5mm"
 			(at 243.84 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7596,7 +7678,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "22R"
 			(at 210.82 66.04 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -7987,7 +8069,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "22R"
 			(at 347.98 66.04 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8225,7 +8307,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC014N04LS"
+		(property "Value" "BSC016N06NS"
 			(at 299.085 61.595 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8247,7 +8329,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc016n06ns-datasheet-en.pdf"
 			(at 294.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8324,7 +8406,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-4sqmm_1x01_D3.0mm_OD5.0mm"
+		(property "Footprint" "Astra_Footprints:PhasePad_60A_1x01_5.5x4.5mm"
 			(at 312.42 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8391,7 +8473,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC014N04LS"
+		(property "Value" "BSC016N06NS"
 			(at 230.505 102.235 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8413,7 +8495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc016n06ns-datasheet-en.pdf"
 			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8638,7 +8720,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "22R"
 			(at 279.4 106.68 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8718,7 +8800,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.5mOhm_3W"
+		(property "Value" "0.3mOhm_3W"
 			(at 291.846 135.89 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8956,7 +9038,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "22R"
 			(at 210.82 106.68 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9036,7 +9118,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.5mOhm_3W"
+		(property "Value" "0.3mOhm_3W"
 			(at 223.266 135.89 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9117,7 +9199,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSC014N04LS"
+		(property "Value" "BSC016N06NS"
 			(at 230.505 61.595 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9139,7 +9221,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc016n06ns-datasheet-en.pdf"
 			(at 226.06 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10299,7 +10381,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "22R"
 			(at 347.98 106.68 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10356,6 +10438,3517 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "554aea7f-ba03-4d0d-ac24-ef087f48f856")
+		(property "Reference" "R28"
+			(at 220.218 73.66 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 220.218 76.2 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 218.44 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e41bdcfc-2d44-4d4e-810b-387898545eaf")
+		)
+		(pin "2"
+			(uuid "72e1aab2-ff0c-4bf8-9155-8e37c9b721fd")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 218.44 78.74) (xy 218.44 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b41345b3-2cfe-4aa8-a28d-f5f1b0a6b2e8")
+	)
+	(wire
+		(pts
+			(xy 218.44 81.28) (xy 226.06 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e40d7b0-0c85-4ee3-a834-ee940470c290")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e0f1b4b-2cf6-4f41-b0d4-dd7bfd82a214")
+		(property "Reference" "R29"
+			(at 220.218 114.3 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 220.218 116.84 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 218.44 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3afea979-68e2-417a-b2d6-901149e99c7a")
+		)
+		(pin "2"
+			(uuid "9fdef430-b81b-49b4-a586-831874cb18e0")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 218.44 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b83c56c5-f42d-4d2d-97e6-0048ac60d052")
+	)
+	(wire
+		(pts
+			(xy 226.06 119.38) (xy 229.87 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc8a43f4-db3e-4f3f-8243-86ac4c546cfc")
+	)
+	(wire
+		(pts
+			(xy 234.95 119.38) (xy 238.76 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1dbe4f5-a8be-41df-b784-c61c72b26912")
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 232.41 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48025f1e-6668-48c5-85c1-ef5b57d63ea4")
+		(property "Reference" "NT1"
+			(at 232.41 117.475 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 232.41 121.285 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 232.41 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fef195ef-0707-4e23-879d-905ed935a480")
+		)
+		(pin "2"
+			(uuid "c6a43b12-844c-4a61-a41d-1c8bf8c6b0e8")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "NT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 226.06 147.32) (xy 229.87 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aeae112-8250-4b8e-976d-dcb6bd967f29")
+	)
+	(wire
+		(pts
+			(xy 234.95 147.32) (xy 238.76 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec85048f-7fa5-4872-8251-ccfdebcbdc6c")
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 232.41 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4244845d-188b-4018-8949-c0ec41b5cd46")
+		(property "Reference" "NT2"
+			(at 232.41 145.415 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 232.41 149.225 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 232.41 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef3463b2-66b9-4c70-9162-20d4a206e0de")
+		)
+		(pin "2"
+			(uuid "531983bd-c0bc-4609-bb09-35f40197414d")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "NT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 287.02 63.5) (xy 287.02 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ed2a85-f069-4015-adcb-1d281ce1c40e")
+	)
+	(junction
+		(at 287.02 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8ab3d37-a6b7-454a-9c34-42cfb2c1e6cb")
+	)
+	(label "GH2_GATE"
+		(at 287.02 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "707eca81-32b1-43e1-89d3-7be7b3ec8d6b")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 287.02 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab1b15d1-e2c9-4c82-bcf0-c51de0c3fae2")
+		(property "Reference" "R30"
+			(at 288.798 73.66 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 288.798 76.2 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 287.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 287.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56c2b0dd-3581-42f3-9c95-e144c4d180f7")
+		)
+		(pin "2"
+			(uuid "2f5433ea-4373-44e5-beec-a926a3b29f76")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 287.02 78.74) (xy 287.02 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dcfdf33-5cc5-445c-b6ac-4f7e4218849e")
+	)
+	(wire
+		(pts
+			(xy 287.02 81.28) (xy 294.64 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02d16999-6f26-4a75-84a6-367e61c6846e")
+	)
+	(wire
+		(pts
+			(xy 287.02 104.14) (xy 287.02 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9ff97bc-3415-42f4-8d06-84e7430ac43f")
+	)
+	(junction
+		(at 287.02 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cdf5cce8-6305-4404-8722-00acee831151")
+	)
+	(label "GL2_GATE"
+		(at 287.02 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9307e8fe-185f-4a6c-b2f2-93642259eb90")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 287.02 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb0f5b21-2e1c-4ba7-b023-7c16ba0e9a10")
+		(property "Reference" "R31"
+			(at 288.798 114.3 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 288.798 116.84 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 287.02 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 287.02 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72227204-308b-4e0d-8c2e-fb380314717b")
+		)
+		(pin "2"
+			(uuid "589b7a8f-fc3a-41da-8e26-a1d23e37aae3")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 287.02 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "25a4188b-7e45-4947-836a-d5952d054e88")
+	)
+	(wire
+		(pts
+			(xy 294.64 119.38) (xy 298.45 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d93ff677-07c7-42e1-8645-2f9cec6086af")
+	)
+	(wire
+		(pts
+			(xy 303.53 119.38) (xy 307.34 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4258b0a4-0065-4112-8ee9-eb1fff2e4013")
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 300.99 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c379290f-83d2-4262-82d6-09f2265fb982")
+		(property "Reference" "NT3"
+			(at 300.99 117.475 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 300.99 121.285 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 300.99 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 300.99 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f39be491-c224-4f10-8601-516ebfc216e6")
+		)
+		(pin "2"
+			(uuid "4225c905-6ab4-420a-84a6-134aeaf3375c")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "NT3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 294.64 147.32) (xy 298.45 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ba071dc-a3e2-4033-92c2-47c4b73d9810")
+	)
+	(wire
+		(pts
+			(xy 303.53 147.32) (xy 307.34 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3e629ee-f26b-4fb8-881a-c83cd71b0cab")
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 300.99 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd797238-4dba-4ff1-9687-b79020dea81d")
+		(property "Reference" "NT4"
+			(at 300.99 145.415 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 300.99 149.225 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 300.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 300.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fea7e468-f8d5-42cc-8683-077d46689577")
+		)
+		(pin "2"
+			(uuid "30b5c04a-258a-44fe-b977-601b6e24bc4b")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "NT4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 355.6 63.5) (xy 355.6 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e25220-9f48-4222-97a9-e9dc1dbb5eb7")
+	)
+	(junction
+		(at 355.6 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6032f789-4dea-41ea-8908-65c446a68751")
+	)
+	(label "GH3_GATE"
+		(at 355.6 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c6d7241f-313f-4dde-8773-e61e6f23a668")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 355.6 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa0c8fa3-f6ca-4423-b218-16cbe0076965")
+		(property "Reference" "R32"
+			(at 357.378 73.66 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 357.378 76.2 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 355.6 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a6e0291-8488-413d-97cb-7b23f75e05b0")
+		)
+		(pin "2"
+			(uuid "b9b54e1b-d874-4503-a23f-8a416fb912ff")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 355.6 78.74) (xy 355.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ecf51c9-6b33-4cdb-bcdd-377d2f69f703")
+	)
+	(wire
+		(pts
+			(xy 355.6 81.28) (xy 363.22 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b588f2f4-52fb-4d24-8c7d-0a78311a57d0")
+	)
+	(wire
+		(pts
+			(xy 355.6 104.14) (xy 355.6 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "422ced32-7424-49b0-bce3-fdb77fe89f03")
+	)
+	(junction
+		(at 355.6 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32806b25-0627-45b3-92e9-231d84bd04d2")
+	)
+	(label "GL3_GATE"
+		(at 355.6 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c0b920e-6761-471e-9282-807bdec18333")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 355.6 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7e83394-1626-4d40-8755-119f046c5f60")
+		(property "Reference" "R33"
+			(at 357.378 114.3 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 357.378 116.84 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 355.6 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36aeedb6-9f8e-4d5c-b27e-89e4a0b77e29")
+		)
+		(pin "2"
+			(uuid "75387b91-c71d-48ae-8099-c7269dcef862")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 355.6 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e38d18a-29fc-44f2-bc41-824f5bc8b3b5")
+	)
+	(wire
+		(pts
+			(xy 363.22 119.38) (xy 367.03 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb5c4beb-8292-4d45-a7f4-e2f96a6a4142")
+	)
+	(wire
+		(pts
+			(xy 372.11 119.38) (xy 375.92 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2772e6e5-a1a1-43bf-8585-85864abe45f3")
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 369.57 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a69018b-4cb2-4e55-93e8-4992e0d38913")
+		(property "Reference" "NT5"
+			(at 369.57 117.475 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 369.57 121.285 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 369.57 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 369.57 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b1074ea-38e6-411f-95f8-5bc5e1609932")
+		)
+		(pin "2"
+			(uuid "0d93e6cd-982d-486e-ac5c-28b1c1f1e52f")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "NT5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 363.22 147.32) (xy 367.03 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7220f8b-3b91-41bc-8ca8-f9118c3a8cab")
+	)
+	(wire
+		(pts
+			(xy 372.11 147.32) (xy 375.92 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e9f419e-d1c5-43bd-82af-56b21f4a2fee")
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 369.57 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e8ccf17-a77a-405b-a8ce-d8e813a0e332")
+		(property "Reference" "NT6"
+			(at 369.57 145.415 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 369.57 149.225 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 369.57 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 369.57 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a043e1f-1c80-4225-8b17-8dbc830201be")
+		)
+		(pin "2"
+			(uuid "ae473a76-f5f0-4cfe-ba68-20c7f9d523ee")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "NT6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 207.01 119.38) (xy 213.36 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f9123a-8a86-4692-a31d-80c54a6be102")
+	)
+	(wire
+		(pts
+			(xy 275.59 119.38) (xy 281.94 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9934cb52-c812-4675-a384-c5fa6429a228")
+	)
+	(wire
+		(pts
+			(xy 344.17 119.38) (xy 350.52 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd275987-a197-42c2-88ae-f3c481e94b4a")
+	)
+	(text "HALF-BRIDGE CERAMICS (ONE PAIR AT EACH PHASE, ACROSS +VBAT AND SHUNT GND)"
+		(exclude_from_sim no)
+		(at 215.9 217.17 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "1ffa6cb6-1dab-4499-a417-43a05a105114")
+	)
+	(symbol
+		(lib_id "power:+VBAT")
+		(at 226.06 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af5d5a13-8eea-43ab-b89c-2a19fd2374b2")
+		(property "Reference" "#PWR301"
+			(at 226.06 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBAT"
+			(at 226.06 222.25 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34ecfc26-ac2d-4fe5-89bd-533b54149177")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 226.06 226.06) (xy 226.06 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf48f260-220c-459d-a212-2e6cd2ab7c44")
+	)
+	(wire
+		(pts
+			(xy 226.06 226.06) (xy 246.38 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b8991c3-cd21-4ba8-9949-b9984455274e")
+	)
+	(wire
+		(pts
+			(xy 246.38 226.06) (xy 246.38 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f9c2808-733d-49b1-9e4e-34b472e6d032")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 226.06 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d385779-9577-4d4b-8971-eaac5efadd7d")
+		(property "Reference" "C57"
+			(at 228.854 232.41 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF_50V_X7R"
+			(at 228.854 234.95 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 226.06 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77c1d4bf-4e7d-4f99-a0d9-f8e4b51fed42")
+		)
+		(pin "2"
+			(uuid "95426041-8871-4c67-8682-d9211ceb7d36")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 246.38 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "516c7cb7-fd33-41a7-9aa9-dd2898113731")
+		(property "Reference" "C58"
+			(at 249.174 232.41 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF_50V"
+			(at 249.174 234.95 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 246.38 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6400a03-c987-46a3-a25f-23aaa811a983")
+		)
+		(pin "2"
+			(uuid "696f8964-b589-42a8-b3eb-b260e295cd2f")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 226.06 237.49) (xy 226.06 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a235dcb7-1496-4265-834a-afb8cf548bbd")
+	)
+	(wire
+		(pts
+			(xy 246.38 237.49) (xy 246.38 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1151a157-256a-47cf-8e4a-d0168d1e732d")
+	)
+	(wire
+		(pts
+			(xy 246.38 241.3) (xy 226.06 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42ff1909-89b4-41b0-8889-e39e9b84d503")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8aa7653d-4d4d-4932-8490-8eb175b0e1e5")
+		(property "Reference" "#PWR302"
+			(at 226.06 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 245.11 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5713d22-047e-4eb2-b342-96e749cd8e19")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PH1"
+		(exclude_from_sim no)
+		(at 218.44 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a6182c7a-87a1-4874-9570-9d3c1ae23a83")
+	)
+	(symbol
+		(lib_id "power:+VBAT")
+		(at 271.78 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "970c60c9-cf3e-491e-9b1a-69ba02eec318")
+		(property "Reference" "#PWR303"
+			(at 271.78 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBAT"
+			(at 271.78 222.25 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da744c49-cd27-44bc-9f21-275df286233f")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 271.78 226.06) (xy 271.78 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59025bd3-785d-431e-a691-ac67fca4bee5")
+	)
+	(wire
+		(pts
+			(xy 271.78 226.06) (xy 292.1 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bc2cb66-385a-4add-9e03-cc1a55b94648")
+	)
+	(wire
+		(pts
+			(xy 292.1 226.06) (xy 292.1 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f61559-29b2-49c6-9093-8d8a10eefbe6")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 271.78 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc5d3680-4c56-42d8-8517-8c08631cc7ce")
+		(property "Reference" "C59"
+			(at 274.574 232.41 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF_50V_X7R"
+			(at 274.574 234.95 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 271.78 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7f6dad0-ee47-425f-9363-2e7960b37ddd")
+		)
+		(pin "2"
+			(uuid "56bff836-5ce2-434f-824a-84ec27a41991")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 292.1 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d56ff445-9aef-4844-a0a0-069d473322a2")
+		(property "Reference" "C60"
+			(at 294.894 232.41 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF_50V"
+			(at 294.894 234.95 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 292.1 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f0c1726-dbeb-43fc-acf7-7def66593d76")
+		)
+		(pin "2"
+			(uuid "39532c4f-417e-4c36-95cf-09f71e9ec539")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 271.78 237.49) (xy 271.78 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "950a4299-1044-403c-b6e7-e64d9913ca4c")
+	)
+	(wire
+		(pts
+			(xy 292.1 237.49) (xy 292.1 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd936642-e6c8-47c3-8fa0-61dccab05ac6")
+	)
+	(wire
+		(pts
+			(xy 292.1 241.3) (xy 271.78 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cd3fe68-19be-4c18-a62e-05e1480d1d84")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 271.78 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff9e8cf7-27da-4196-b991-b00b46a0a356")
+		(property "Reference" "#PWR304"
+			(at 271.78 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 271.78 245.11 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7b9bc85-9a45-48cb-aac9-fb41e2f8f3f5")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PH2"
+		(exclude_from_sim no)
+		(at 264.16 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "68e3a43c-8a2f-400c-8be0-a0c1f67d3911")
+	)
+	(symbol
+		(lib_id "power:+VBAT")
+		(at 317.5 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6596ff28-1ef0-4200-b575-5cedfb8207b9")
+		(property "Reference" "#PWR305"
+			(at 317.5 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBAT"
+			(at 317.5 222.25 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70bab080-eebc-4bd7-b937-66c393de0665")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 317.5 226.06) (xy 317.5 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f4bc85b-68b3-4d3b-9841-ae0f08c0c30c")
+	)
+	(wire
+		(pts
+			(xy 317.5 226.06) (xy 337.82 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6375c05b-6083-4316-a181-ac548ac106c7")
+	)
+	(wire
+		(pts
+			(xy 337.82 226.06) (xy 337.82 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aff1559c-7459-4ec6-8a8e-a708fe63a9ec")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 317.5 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7a2df9e-0a82-44b3-8efd-7d0c2bfe0295")
+		(property "Reference" "C61"
+			(at 320.294 232.41 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF_50V_X7R"
+			(at 320.294 234.95 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 317.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67aea469-9ae5-4979-85d4-b3b229518441")
+		)
+		(pin "2"
+			(uuid "44e27b95-6035-49ee-b089-40e2a4c21154")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 337.82 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5103fee9-9913-49b2-aa7c-3dafc475b73c")
+		(property "Reference" "C62"
+			(at 340.614 232.41 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF_50V"
+			(at 340.614 234.95 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 337.82 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 337.82 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20794b65-54d3-4b06-a5d3-380ae33beb54")
+		)
+		(pin "2"
+			(uuid "3a7f84ee-28f1-4177-a7e8-601450235580")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 317.5 237.49) (xy 317.5 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da9bcf85-ecb3-46c4-9006-2f809e246aed")
+	)
+	(wire
+		(pts
+			(xy 337.82 237.49) (xy 337.82 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "180803ed-71af-4734-9095-00835e3247be")
+	)
+	(wire
+		(pts
+			(xy 337.82 241.3) (xy 317.5 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b34ceb95-dd9a-4f77-adbc-a1c8d612d390")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 317.5 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5ebee2c-80d0-4e7f-94cb-0a3886ae706d")
+		(property "Reference" "#PWR306"
+			(at 317.5 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 317.5 245.11 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2443cd0-f86d-4351-8e45-1f4e09263994")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR306")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PH3"
+		(exclude_from_sim no)
+		(at 309.88 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "81eb93a6-0bca-4c09-b35f-a01ddebad85d")
+	)
+	(text "L9908 ADDED SUPPLY CAPS (100nF AT PIN)"
+		(exclude_from_sim no)
+		(at 320.04 180.34 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "2c57755d-2d5c-4982-85a6-21a3e08bef60")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 317.5 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc76a924-87f6-40d6-a8cf-8dae1cf39282")
+		(property "Reference" "#PWR307"
+			(at 317.5 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 317.5 187.96 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7730d53f-0fd7-4ba3-8f50-f02245ad44a2")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR307")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 317.5 191.77) (xy 317.5 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "711c676c-bd2e-4816-8ddc-128ca011bcbd")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 317.5 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2e8fd75-27c4-4909-baab-06f0331d29f7")
+		(property "Reference" "C63"
+			(at 320.294 199.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF_10V_VDD"
+			(at 320.294 201.93 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 317.5 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7247bd6-31ad-4453-8115-b430b1eddebd")
+		)
+		(pin "2"
+			(uuid "e74d7529-7e6e-4a0f-9863-617b47b738c7")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 317.5 204.47) (xy 317.5 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eadb84b7-25f1-45da-9d4d-824ad444209f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 317.5 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f10093e1-4900-4aca-86d5-76a7d109da6e")
+		(property "Reference" "#PWR308"
+			(at 317.5 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 317.5 213.36 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "395b430e-25ce-4e6b-b3a0-c61cbc53471c")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 340.36 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77d02e19-a91b-4574-b811-46782f8d6abb")
+		(property "Reference" "#PWR309"
+			(at 340.36 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 340.36 187.96 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "429d3d5d-12bf-431a-952c-18f3ceb6642e")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 340.36 191.77) (xy 340.36 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56e9154a-d8d6-4187-9659-ebde8dafc100")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 340.36 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f2cbbb3-fb9e-4c61-a1fd-b5cddca40ce1")
+		(property "Reference" "C64"
+			(at 343.154 199.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF_10V_VIO"
+			(at 343.154 201.93 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 340.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb08ac84-9431-4f39-a84f-66123ea2c3c4")
+		)
+		(pin "2"
+			(uuid "9d317857-5e38-4850-b870-183a4e1dc8bf")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 340.36 204.47) (xy 340.36 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64d42151-a71a-4aba-9a76-842ea52e38d9")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 340.36 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fba291cc-562d-47cb-98e9-ce64eaf2948a")
+		(property "Reference" "#PWR310"
+			(at 340.36 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 213.36 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a87e27c6-dc95-4a1c-bf04-3adbdaf15d20")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+VBAT")
+		(at 363.22 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e5f9a42-9f66-468a-a358-7df1afa20ff7")
+		(property "Reference" "#PWR311"
+			(at 363.22 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBAT"
+			(at 363.22 187.96 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5cf3c1c0-6ff6-4b63-abe4-b9aab901cc73")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR311")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 363.22 191.77) (xy 363.22 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "113f9007-4439-4926-8d8b-295c164302c7")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 363.22 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9ae93ed-b146-43c3-adf5-36c7528035c3")
+		(property "Reference" "C65"
+			(at 366.014 199.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF_50V_VBP"
+			(at 366.014 201.93 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 363.22 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47f11e45-e27d-4e36-b499-00beff04ccbd")
+		)
+		(pin "2"
+			(uuid "545537b6-3e6e-46c4-9457-303514f8f384")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 363.22 204.47) (xy 363.22 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f4e486b-d7c2-4754-80a0-e5a41567f8fd")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 363.22 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7cfde6fb-68e9-4d61-afc9-c41085dba330")
+		(property "Reference" "#PWR312"
+			(at 363.22 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 363.22 213.36 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a086082-d1c7-441b-a3d1-7860414690a2")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR312")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+VBAT")
+		(at 386.08 191.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01477098-79c0-4d52-bfd0-86da5414446e")
+		(property "Reference" "#PWR313"
+			(at 386.08 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBAT"
+			(at 386.08 187.96 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 386.08 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5105f0a3-b83f-4298-9e08-b9e0fef4766a")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR313")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 386.08 191.77) (xy 386.08 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f65f49b0-7210-4a87-979d-0508946d269a")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 386.08 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a537917-fa21-436d-84be-d58cf2557f04")
+		(property "Reference" "C66"
+			(at 388.874 199.39 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF_50V_VDH"
+			(at 388.874 201.93 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 386.08 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "595d52b5-fec9-41b6-8461-da85888b9a46")
+		)
+		(pin "2"
+			(uuid "8a6eb35d-5e52-4b90-b39a-c203b338acef")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "C66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 386.08 204.47) (xy 386.08 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e371a1-a3b9-4fd1-9ebc-4f4adfe9a5f3")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 386.08 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "336bda9c-19bd-4e78-bed7-baebf7e4e57b")
+		(property "Reference" "#PWR314"
+			(at 386.08 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 386.08 213.36 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 386.08 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 386.08 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ccb05fe-f22d-47da-9de2-b8a4e534f42c")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/fa729e40-a8a4-401c-b1c1-5803c97dba1b"
+					(reference "#PWR314")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "NT1-NT6: place at the shunt pads. SLSx returns at the FET source; ISxP/ISxM route as a pair to U3."
+		(exclude_from_sim no)
+		(at 185.42 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "421b7d66-13b2-4878-950f-8be2d657e416")
 	)
 	(sheet_instances
 		(path "/"

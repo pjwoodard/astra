@@ -555,7 +555,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.3,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -585,23 +585,47 @@
       },
       {
         "netclass": "Power_60A",
-        "pattern": "PGND"
+        "pattern": "PH1"
       },
       {
         "netclass": "Power_60A",
-        "pattern": "PH_*"
+        "pattern": "PH2"
+      },
+      {
+        "netclass": "Power_60A",
+        "pattern": "PH3"
+      },
+      {
+        "netclass": "Power_60A",
+        "pattern": "*SLS1"
+      },
+      {
+        "netclass": "Power_60A",
+        "pattern": "*SLS2"
+      },
+      {
+        "netclass": "Power_60A",
+        "pattern": "*SLS3"
       },
       {
         "netclass": "Gate_Drive",
-        "pattern": "GH*"
+        "pattern": "*GH?_GATE"
       },
       {
         "netclass": "Gate_Drive",
-        "pattern": "GL*"
+        "pattern": "*GL?_GATE"
       },
       {
         "netclass": "Gate_Drive",
-        "pattern": "CBS_*"
+        "pattern": "*GHS?"
+      },
+      {
+        "netclass": "Gate_Drive",
+        "pattern": "*GLS?"
+      },
+      {
+        "netclass": "Gate_Drive",
+        "pattern": "*CBS?"
       }
     ]
   },

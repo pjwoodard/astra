@@ -5,11 +5,11 @@
 	(uuid "45346ae1-cae3-48e6-b5e2-2a48fc49ef0f")
 	(paper "A3")
 	(title_block
-		(title "Astra Quad - Stage 1 Rev 1 Single-Channel 6S FOC ESC")
-		(date "2026-12-20")
+		(title "Astra Quad - Stage 1 Rev 1 Single-Channel 3S-6S FOC ESC")
+		(date "2026-12-25")
 		(rev "1.0")
 		(comment 1 "MCU: STM32G431CBU6 (UFQFPN48) | Driver: ST L9908TR (TQFP48)")
-		(comment 2 "6S VBAT (19.8-25.2V) | 50A/60A | 0.5mOhm | CAN-FD 5Mbps + USB-C")
+		(comment 2 "3S-6S VBAT (9-25.2V) | 40A cont / 60A 10s | 0.3mOhm | CAN-FD + USB-C")
 	)
 	(lib_symbols
 		(symbol "Astra:Crystal_4Pin"
@@ -4995,17 +4995,6 @@
 		)
 		(uuid "0c9e7057-c168-429b-8602-06e49e5d1b17")
 	)
-	(text "Note: PB8-BOOT0 held LOW by R3 at reset (TCAN330G RXD is Hi-Z in SHDN)"
-		(exclude_from_sim no)
-		(at 22.86 185.42 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "18f4fc64-ef50-4a20-bc93-22882e4ac0ca")
-	)
 	(text "MCU +3V3 / VDDA / VREF+ DECOUPLING"
 		(exclude_from_sim no)
 		(at 22.86 33.02 0)
@@ -5276,7 +5265,7 @@
 		(uuid "fcb6d75f-b613-4b1c-bf14-727516f6eac5")
 	)
 	(no_connect
-		(at 160.02 165.1)
+		(at 160.02 149.86)
 		(uuid "086ab3a3-63a7-4853-97be-a0550f3a45ec")
 	)
 	(no_connect
@@ -5332,7 +5321,7 @@
 		(uuid "d03a6117-8a1d-4bae-852a-8ac8c0ff2a83")
 	)
 	(no_connect
-		(at 160.02 116.84)
+		(at 195.58 134.62)
 		(uuid "d306a237-80af-44a7-bdb4-3cfb4834cc75")
 	)
 	(no_connect
@@ -6299,16 +6288,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 149.86) (xy 160.02 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92c48bdc-62b4-4469-81df-d1956022aebe")
-	)
-	(wire
-		(pts
 			(xy 195.58 101.6) (xy 203.2 101.6)
 		)
 		(stroke
@@ -6356,16 +6335,6 @@
 			(type default)
 		)
 		(uuid "99a3409c-9b33-464c-88dc-e15307c17a7f")
-	)
-	(wire
-		(pts
-			(xy 195.58 134.62) (xy 203.2 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bf67e13-6ce5-48bc-8b63-a0049dcb79ba")
 	)
 	(wire
 		(pts
@@ -7467,7 +7436,7 @@
 		)
 		(uuid "b3a145d4-b576-4f7d-9259-0fb4f326a186")
 	)
-	(label "STLINK_VCP_RX"
+	(label "STLINK_VCP_TX"
 		(at 121.92 160.02 0)
 		(effects
 			(font
@@ -7487,7 +7456,7 @@
 		)
 		(uuid "c181caff-348d-4760-9377-6778b6f23eaf")
 	)
-	(label "STLINK_VCP_TX"
+	(label "STLINK_VCP_RX"
 		(at 121.92 162.56 0)
 		(effects
 			(font
@@ -8065,17 +8034,17 @@
 	)
 	(global_label "L9908_EN_BR"
 		(shape output)
-		(at 203.2 134.62 0)
+		(at 154.94 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e4d07783-97e5-4e76-821c-8dc13cf5eb80")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.2 134.62 0)
+			(at 154.94 116.84 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8111,7 +8080,7 @@
 	)
 	(global_label "L9908_FS_FLAG"
 		(shape input)
-		(at 154.94 149.86 180)
+		(at 154.94 165.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8121,7 +8090,7 @@
 		)
 		(uuid "fb722b81-1d25-4496-931a-127bf8a3b987")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 154.94 149.86 0)
+			(at 154.94 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13588,6 +13557,992 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 154.94 165.1) (xy 160.02 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02a5d36c-e3a6-428a-9aa4-3d5b7e8bb83a")
+	)
+	(wire
+		(pts
+			(xy 154.94 116.84) (xy 160.02 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7fccfb8-6e25-4166-bb0b-eb8615ff988d")
+	)
+	(junction
+		(at 91.44 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a95f99d-7c2e-405e-b3fd-4d57e65010cf")
+	)
+	(junction
+		(at 91.44 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7827a92e-5f98-4a05-b3f4-14d971f3ab36")
+	)
+	(wire
+		(pts
+			(xy 91.44 48.26) (xy 109.22 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f783d20-ff4e-4716-a563-0bb88ffd2240")
+	)
+	(wire
+		(pts
+			(xy 109.22 48.26) (xy 109.22 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60ddc6d8-6288-4743-8a0d-d318e8bb7889")
+	)
+	(wire
+		(pts
+			(xy 91.44 68.58) (xy 109.22 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c8ec7ee-a5b6-45d2-a6f0-5c19c62865d5")
+	)
+	(wire
+		(pts
+			(xy 109.22 68.58) (xy 109.22 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0bc06cd-875b-47b2-9983-b34483ac8fbc")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 109.22 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f94036a-33d4-4f29-9911-dd128efe790d")
+		(property "Reference" "C73"
+			(at 112.014 57.15 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF_VDDA"
+			(at 112.014 59.69 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7c81e44-89ce-42d8-bda4-9a13fdda475e")
+		)
+		(pin "2"
+			(uuid "0deaa486-9cee-4790-b20a-1b65a98fc8f8")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "C73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 109.22 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff27e09f-4917-4539-a387-1e120dfe30cc")
+	)
+	(junction
+		(at 109.22 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9baaa36-0b08-4967-a60d-c7ead7c9774b")
+	)
+	(wire
+		(pts
+			(xy 109.22 48.26) (xy 127 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc2d666e-0317-4009-b741-8b21d7dc0486")
+	)
+	(wire
+		(pts
+			(xy 127 48.26) (xy 127 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbd87bed-abb6-4db0-88c7-d69cf8472117")
+	)
+	(wire
+		(pts
+			(xy 109.22 68.58) (xy 127 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d05dddb2-c917-4e6f-9e3c-8ffe188ee2b7")
+	)
+	(wire
+		(pts
+			(xy 127 68.58) (xy 127 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "372d00bc-5c0e-4d9c-8dff-fd364d36de4b")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 127 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9139f703-2aa5-4bd3-8a7b-1d6c179111a2")
+		(property "Reference" "C74"
+			(at 129.794 57.15 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF_VDDA"
+			(at 129.794 59.69 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 127 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3b73f88-5b3e-49ec-82ff-a6d7ee7cea40")
+		)
+		(pin "2"
+			(uuid "9c0225a8-e90f-4bf7-bd4a-8049e496b7e6")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "C74")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 127 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2e2cb32-66e7-464b-be22-0b174c924812")
+	)
+	(junction
+		(at 127 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30ae9d65-7fd3-41d0-b0cb-f9e8160e8e6d")
+	)
+	(wire
+		(pts
+			(xy 127 48.26) (xy 144.78 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e907a40-0c2e-4481-997c-591d73818605")
+	)
+	(wire
+		(pts
+			(xy 144.78 48.26) (xy 144.78 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0b16186-c4f5-4e12-8ac5-c6475ca8b861")
+	)
+	(wire
+		(pts
+			(xy 127 68.58) (xy 144.78 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34749f38-c38d-4502-9653-dfbeb26a6446")
+	)
+	(wire
+		(pts
+			(xy 144.78 68.58) (xy 144.78 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e025a988-c1d2-4047-a867-75417b3822f3")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 144.78 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "907b3cfd-eec9-4651-8e5a-90dff9460ea5")
+		(property "Reference" "C75"
+			(at 147.574 57.15 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF_VREF"
+			(at 147.574 59.69 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9dc94913-4733-4fe5-bed2-514bd246c84b")
+		)
+		(pin "2"
+			(uuid "9bdf7ead-f772-4523-8f0a-85e85b610a71")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "C75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 144.78 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85b6c0c3-1d5c-4685-816c-472cf1b456e2")
+	)
+	(junction
+		(at 144.78 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d4a9caf-3e05-44f6-ac5f-e636bce05384")
+	)
+	(wire
+		(pts
+			(xy 144.78 48.26) (xy 162.56 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01f161a-f622-4010-8904-71d635372015")
+	)
+	(wire
+		(pts
+			(xy 162.56 48.26) (xy 162.56 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feeb5376-55b1-445e-a171-81608c320efa")
+	)
+	(wire
+		(pts
+			(xy 144.78 68.58) (xy 162.56 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e58031f-d5bd-4079-bc9f-b23d2122bc36")
+	)
+	(wire
+		(pts
+			(xy 162.56 68.58) (xy 162.56 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0562c1e-69f8-49e6-a1e1-90b56b053b5b")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 162.56 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "818f6db9-8e8f-4757-9f67-c4e1f24bc0e6")
+		(property "Reference" "C76"
+			(at 165.354 57.15 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF_VREF"
+			(at 165.354 59.69 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 162.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39d81c58-8f10-4449-ad6f-2bea284b988d")
+		)
+		(pin "2"
+			(uuid "9f89d1aa-57c4-4c0f-9047-ba03e7167423")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "C76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 162.56) (xy 109.22 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7008baa-af3f-49bb-9fd2-1c97deb06d1a")
+	)
+	(wire
+		(pts
+			(xy 109.22 162.56) (xy 109.22 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c1f706d-6547-4b2a-b284-425389b129c5")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 109.22 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0bd4454-43bf-4459-bc99-09b96125972d")
+		(property "Reference" "C77"
+			(at 112.014 166.37 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 112.014 168.91 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 109.22 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1fa99354-db20-495e-a315-92d8ec8f46cf")
+		)
+		(pin "2"
+			(uuid "27cedec9-e4ef-4fc8-81c8-33dd86fbc7be")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "C77")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 109.22 171.45) (xy 109.22 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faa441d3-7f70-4d73-96a9-e1d19a032b76")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c58e636-a628-44f4-aa34-508eb643fcec")
+		(property "Reference" "#PWR323"
+			(at 109.22 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 179.07 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0ab5d97-2921-4b69-b3a7-4f2d6f5ad6fe")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "#PWR323")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "VBUS_SENSE ADC FILTER (AT PA0)"
+		(exclude_from_sim no)
+		(at 91.44 200.66 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d67e8185-4893-43b6-b9a8-67b13a6a78ce")
+	)
+	(global_label "VBUS_SENSE"
+		(shape input)
+		(at 101.6 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "550b62bd-1563-4e81-9606-7fcceaccd971")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 101.6 208.28) (xy 109.22 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a533019-ba22-4f87-83d5-d3a237b8bdec")
+	)
+	(wire
+		(pts
+			(xy 109.22 208.28) (xy 109.22 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1352588-6c62-435a-aa03-6e74be7bd4e2")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 109.22 214.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0de31a86-c955-4079-b0ac-28c0afe89cae")
+		(property "Reference" "C78"
+			(at 112.014 213.36 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 112.014 215.9 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 109.22 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8351acb5-025b-43bd-95a7-69be9ba72ff0")
+		)
+		(pin "2"
+			(uuid "844cf824-655d-4ac2-a4b1-eb8d67568a0f")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "C78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 109.22 218.44) (xy 109.22 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f96ce3a-e10b-4878-b2b2-b325bd201769")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "173dd67c-eca5-41b8-bf09-0b2882963191")
+		(property "Reference" "#PWR324"
+			(at 109.22 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 224.79 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87f63b3a-09b4-43ad-8f47-8e7cc60dc74f")
+		)
+		(instances
+			(project "astra_esc_rev1"
+				(path "/45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
+					(reference "#PWR324")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "WARNING: TCAN330G drives RXD HIGH in shutdown, so PB8-BOOT0 is HIGH at reset. R3 cannot hold it low."
+		(exclude_from_sim no)
+		(at 22.86 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "dacc00bd-0eda-423c-a0bc-72de517953c5")
+	)
+	(text "First flash over SWD: set option bytes nSWBOOT0=0 and nBOOT0=1, or the MCU starts in the ST bootloader."
+		(exclude_from_sim no)
+		(at 22.86 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "dfe3323c-6b93-446f-9101-533581818ade")
 	)
 	(sheet_instances
 		(path "/"
