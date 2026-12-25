@@ -3402,7 +3402,7 @@
 			(uuid "8e56df33-353d-4136-9956-e264f5fd0c46")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C36")
 					(unit 1)
@@ -3481,7 +3481,7 @@
 			(uuid "a07719ef-102d-4ba6-8d5a-86a080a7c458")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "D5")
 					(unit 1)
@@ -3562,7 +3562,7 @@
 			(uuid "2a4c7b8d-47ca-48de-a5cb-02f45a0b76ca")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR026")
 					(unit 1)
@@ -3639,7 +3639,7 @@
 			(uuid "5d07a0dd-4ec7-4201-8102-875a1dbb1223")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR033")
 					(unit 1)
@@ -3716,7 +3716,7 @@
 			(uuid "4318c34c-ecb1-444c-99b9-86cf1dab71e9")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR045")
 					(unit 1)
@@ -3793,7 +3793,7 @@
 			(uuid "17d424ba-6ff1-4ded-ac13-1f4eae45d0de")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR046")
 					(unit 1)
@@ -3872,7 +3872,7 @@
 			(uuid "b4389853-bb8e-46c7-8d7c-6ea54182f9f7")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C51")
 					(unit 1)
@@ -3953,7 +3953,7 @@
 			(uuid "78ca2346-4472-43db-9023-d47452a84d6c")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C29")
 					(unit 1)
@@ -4034,7 +4034,7 @@
 			(uuid "e4e91d77-83fa-4217-bb58-86db28be9b5e")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C53")
 					(unit 1)
@@ -4115,7 +4115,7 @@
 			(uuid "99a9374b-a161-4c75-9bc1-d746a0820764")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C35")
 					(unit 1)
@@ -4192,7 +4192,7 @@
 			(uuid "c3405b04-b961-4bdc-99c2-5f86162a035f")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR034")
 					(unit 1)
@@ -4269,7 +4269,7 @@
 			(uuid "8bbb54af-e201-41e5-86d3-bc4562162846")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR024")
 					(unit 1)
@@ -4346,7 +4346,7 @@
 			(uuid "52a91d8f-49ab-4e12-a30e-26d94f93aca1")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR043")
 					(unit 1)
@@ -4423,7 +4423,7 @@
 			(uuid "b4246f96-9147-4307-bacf-3e141c0b931c")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR025")
 					(unit 1)
@@ -4500,7 +4500,7 @@
 			(uuid "71554cdf-24b1-4c29-b644-fff06bb3ad8c")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR041")
 					(unit 1)
@@ -4577,7 +4577,7 @@
 			(uuid "9f78f27b-a753-4d86-835a-3faf307f4bd1")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR048")
 					(unit 1)
@@ -4654,7 +4654,7 @@
 			(uuid "5cb92bf4-1ec4-4791-9186-0dc28f3c8126")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR044")
 					(unit 1)
@@ -4733,7 +4733,7 @@
 			(uuid "63b3c6c7-099e-4c5e-88e0-2a328df080f1")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "J4")
 					(unit 1)
@@ -4814,7 +4814,7 @@
 			(uuid "f2eb56bc-384c-468e-9832-c14ec8d311e1")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C32")
 					(unit 1)
@@ -4893,7 +4893,7 @@
 			(uuid "09b64826-64a7-4839-94e5-39fae1de58df")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "D6")
 					(unit 1)
@@ -4993,7 +4993,7 @@
 			(uuid "f3aa4fe0-089a-405c-8512-7b7378c9ff63")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "U5")
 					(unit 1)
@@ -5070,7 +5070,7 @@
 			(uuid "25f634fe-f8dc-4ac8-b40a-fe17531ea70d")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR042")
 					(unit 1)
@@ -5151,7 +5151,7 @@
 			(uuid "42610a4a-109f-4111-8436-1c01b15de47f")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C30")
 					(unit 1)
@@ -5232,7 +5232,7 @@
 			(uuid "0db68ab7-ec1e-4b09-b2c5-747aa3ab46e2")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C52")
 					(unit 1)
@@ -5313,7 +5313,7 @@
 			(uuid "225f16e8-90c9-4a08-b427-69de0e1e7f86")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C34")
 					(unit 1)
@@ -5407,7 +5407,7 @@
 			(uuid "fb79db83-e7c6-45cf-8025-a2b52617f9d2")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "U6")
 					(unit 1)
@@ -5488,7 +5488,7 @@
 			(uuid "332a0803-eda4-4881-89c3-8d9bf7face36")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "R17")
 					(unit 1)
@@ -5565,7 +5565,7 @@
 			(uuid "5530db4b-41db-4f02-868c-ba56a4e62554")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR023")
 					(unit 1)
@@ -5644,7 +5644,7 @@
 			(uuid "c49a767d-f0e5-4f50-b3e6-ecc0539db4be")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "L2")
 					(unit 1)
@@ -5725,7 +5725,7 @@
 			(uuid "e963a70a-21b0-467d-8c04-e5d6fe7b331c")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "D3")
 					(unit 1)
@@ -5806,7 +5806,7 @@
 			(uuid "3373625a-c1f0-4203-9860-0751b3ecd686")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C33")
 					(unit 1)
@@ -5883,7 +5883,7 @@
 			(uuid "53f12d1a-3e8d-4f9b-9b30-1d1a8b7fb06b")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR047")
 					(unit 1)
@@ -5964,7 +5964,7 @@
 			(uuid "0db784b6-084c-477f-931e-f3d84dec72d7")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C31")
 					(unit 1)
@@ -6045,7 +6045,7 @@
 			(uuid "91f0685b-c719-4d8c-97e2-c29414857399")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "R18")
 					(unit 1)
@@ -6122,7 +6122,7 @@
 			(uuid "b82ffc43-6392-4a81-b0fb-9b9ee520d6ea")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR036")
 					(unit 1)
@@ -6215,7 +6215,7 @@
 			(uuid "9ee65a2b-aaa9-41f2-940e-1b8e47fe054e")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C67")
 					(unit 1)
@@ -6316,7 +6316,7 @@
 			(uuid "7e217691-80bb-4264-a8cd-2f92c8eb3504")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C68")
 					(unit 1)
@@ -6449,7 +6449,7 @@
 			(uuid "2a099ffd-3647-4ad0-838c-291bae033bd9")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C69")
 					(unit 1)
@@ -6582,7 +6582,7 @@
 			(uuid "b926b29a-8c21-41ad-ab4f-ef382241057f")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C70")
 					(unit 1)
@@ -6699,7 +6699,7 @@
 			(uuid "4f314718-01c6-40eb-bcdf-49117780c5c7")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR315")
 					(unit 1)
@@ -6776,7 +6776,7 @@
 			(uuid "af17f380-0783-4864-9ce8-12357a1b1562")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR316")
 					(unit 1)
@@ -6895,7 +6895,7 @@
 			(uuid "dae63415-2936-40bd-ba03-cd770645a85d")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C71")
 					(unit 1)
@@ -6982,7 +6982,7 @@
 			(uuid "c217228d-fee7-4960-9e9d-a14e669f11ef")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR317")
 					(unit 1)
@@ -7071,7 +7071,7 @@
 			(uuid "70d97d10-3bb0-4d39-96c0-06dd6380ea69")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR318")
 					(unit 1)
@@ -7162,7 +7162,7 @@
 			(uuid "897a48d2-81d5-4911-8750-007f85b6f7c2")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "C72")
 					(unit 1)
@@ -7249,7 +7249,7 @@
 			(uuid "7ef61bb4-a147-476c-8a16-a530665a90bf")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR319")
 					(unit 1)
@@ -7338,7 +7338,7 @@
 			(uuid "e7e2cf3a-93c1-44c0-91ce-01d84161954e")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR320")
 					(unit 1)
@@ -7435,7 +7435,7 @@
 			(uuid "443de095-e845-4775-b343-bea175594869")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#FLG01")
 					(unit 1)
@@ -7512,7 +7512,7 @@
 			(uuid "a8c392ea-a047-48ee-ae55-31322a9c5e79")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR321")
 					(unit 1)
@@ -7609,7 +7609,7 @@
 			(uuid "b6f93864-fa09-4de6-bb7c-471674ade267")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#FLG02")
 					(unit 1)
@@ -7686,7 +7686,7 @@
 			(uuid "b8afa09e-0f1b-477c-a910-b4af408ef794")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#PWR322")
 					(unit 1)
@@ -7783,7 +7783,7 @@
 			(uuid "c2fe5d2b-24eb-46bf-a174-fa42f1cfa26c")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#FLG03")
 					(unit 1)
@@ -7880,7 +7880,7 @@
 			(uuid "40198b8c-606b-4d7a-94d8-93a7d3e70a93")
 		)
 		(instances
-			(project "astra_esc_rev1"
+			(project "astra_esc"
 				(path "/99a3c4be-1956-473b-9220-bb6c9e7c66ad"
 					(reference "#FLG04")
 					(unit 1)
