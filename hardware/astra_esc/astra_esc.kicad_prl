@@ -63,7 +63,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "astra_esc_rev1.kicad_prl",
+    "filename": "astra_esc.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {

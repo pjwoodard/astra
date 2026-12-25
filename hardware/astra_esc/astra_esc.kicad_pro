@@ -510,7 +510,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "astra_esc_rev1.kicad_pro",
+    "filename": "astra_esc.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -760,7 +760,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "astra_esc_rev1.kicad_sch",
+        "filename": "astra_esc.kicad_sch",
         "name": "MCU",
         "uuid": "45346ae1-cae3-48e6-b5e2-2a48fc49ef0f"
       },
