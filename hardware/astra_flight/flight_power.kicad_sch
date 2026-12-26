@@ -3282,7 +3282,7 @@
 		)
 		(uuid "ad30c3f9-edf1-56b0-bc65-89c21a0fb9a8")
 	)
-	(text "Tap this from the pack, ahead of the ESCs. Two contacts each way, 1 A per contact.\nEstimated input at 9 V is 1.4 A with the radio transmitting 1 W and air data fitted.\nThe battery TVS is a SMAJ28A. It only sees the pack, never the 28 V rail."
+	(text "Tap this from the pack, ahead of the ESCs. Two contacts each way, 1 A per contact.\nEstimated input at 9 V is 1.4 A with the radio transmitting 1 W and air data fitted.\nThe battery TVS is a SMAJ28CA. It only sees the pack, never the 28 V rail."
 		(exclude_from_sim no)
 		(at 20.32 80 0)
 		(effects
@@ -12596,7 +12596,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ28CA"
 			(at 73.66 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)

@@ -7,7 +7,7 @@ Circuits that several Astra boards use, drawn once. Each board places them as hi
 | Block | What it does | Used by |
 |---|---|---|
 | `mcu_stm32h563` | STM32H563RIT6 with its clock, supplies, status LED and debug connector. The Ethernet pins have fixed names and every other free pin comes out under its port name | `astra_radio` |
-| `t1_phy` | DP83TC812 Ethernet PHY with its straps, clock and supplies | `astra_radio` |
+| `t1_phy` | DP83TC814 Ethernet PHY with its straps, clock and supplies | `astra_radio` |
 | `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_flight` twice |
 | `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | `astra_flight` twice |
 
@@ -37,6 +37,12 @@ So U201 is the Ethernet PHY on every board that has one. If you re-annotate a bo
 - A finished layout does not follow by itself. Run "Update PCB from Schematic" on each board.
 - After renaming or removing a sheet pin, update the sheet symbol on each board.
 
+## Part numbers to buy
+
+The parts in `mcu_stm32h563`, `t1_phy` and `podl_line` carry exact part numbers in the `MPN` and `Manufacturer` fields. `podl_source` does not yet.
+
+`D302` in `podl_line` must be the bidirectional `SMAJ30CA`. A plain `SMAJ30A` would be fitted backwards and short the 28 V.
+
 ## PoDL current
 
 The radio needs about 0.09 A from the 28 V link while sending video (estimated). The parts allow more:
@@ -59,7 +65,7 @@ Checked 2026-12-26. Stock moves, and some of these pages were stored copies, so 
 | `DP83TC814SRHARQ1` | Mouser, as listed by Findchips | 474 |
 | `DP83TC814SRHARQ1` | DigiKey | 0, with 2,407 expected 2026-12-28 |
 
-TI lists the `DP83TC814` as pin-for-pin compatible. It drops only the TC-10 sleep and wake feature, which we don't use. Its pins 8 and 10 must float, so leave off `R204` (WAKE) and `R205` (INH) when fitting it. The RMII leader straps are the same.
+TI lists the `DP83TC814` as pin-for-pin compatible. It drops only the TC-10 sleep and wake feature, which we don't use. The block now uses it, because it is the one US distributors stock. Its pins 8 and 10 must float, so `R204` (WAKE) and `R205` (INH) are marked do-not-fit. Fit both if you use a `DP83TC812R`. The RMII leader straps are the same.
 
 ## Check before layout
 

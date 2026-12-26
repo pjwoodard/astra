@@ -272,7 +272,7 @@
 		)
 		(uuid "1f7bb370-8752-5fee-b0cc-da93d6ed8834")
 	)
-	(text "STM32H563, DP83TC812 PHY\nPoDL line. Shared blocks from ../blocks"
+	(text "STM32H563, DP83TC814 PHY\nPoDL line. Shared blocks from ../blocks"
 		(exclude_from_sim no)
 		(at 30.4 56 0)
 		(effects

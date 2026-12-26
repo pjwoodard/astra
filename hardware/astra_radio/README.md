@@ -16,9 +16,11 @@ Open `astra_radio.kicad_pro` in KiCad 10. The choke and PoDL inductor footprints
 |---|---|---|
 | Radio | Morse Micro `MM8108-MF15457` | Complete FCC-approved module with its own amplifier and one 50 ohm antenna port, 11 x 10 mm |
 | Processor | `STM32H563RIT6` | Shared block. Talks to the module over 4-bit SDIO |
-| Ethernet and PoDL | `DP83TC812RRHARQ1`, `LPD5030-223` | Shared blocks. The flight computer uses the same line block |
-| 5 V | `LMR36520` | Runs from the cable or `J3` |
-| 3.3 V | `TLV75733PDRVR`, 1 A | Runs from the 5 V rail or USB |
+| Ethernet and PoDL | `DP83TC814SRHARQ1`, `LPD5030-223` | Shared blocks. The flight computer uses the same line block |
+| 5 V | `LMR36510ADDAR`, 65 V and 1 A | Runs from the cable or `J3` |
+| 3.3 V | `TLV1117LV33DCYR`, 1 A | Runs from the 5 V rail or USB |
+
+Every part has an exact part number in the schematic (`MPN` and `Manufacturer` fields). [astra_radio_bom.csv](astra_radio_bom.csv) is the parts list for a shop, with the stock seen on 2026-12-26.
 
 ## Speed and range
 
@@ -87,4 +89,6 @@ Use `J6` at one end only. This does not test the flight computer's 28 V boost or
 3. **Module footprint.** Drawn from the datasheet's figures 1, 11 and 12. Compare it with a real part.
 4. **Antenna.** The module has one port, so there is one antenna. The FCC approval covers the antenna types on the grant (`2A74O-737B5B`). Check it before choosing one.
 5. **Antenna line.** The 100 pF and 100 nH at the connector drain static and are not in the datasheet circuit.
-6. **Heat.** The 3.3 V regulator gives off about 0.5 W. Give its pad copper.
+6. **Heat.** The 3.3 V regulator gives off about 0.5 W. Give its tab copper.
+7. **Scarce parts.** Check these again before ordering boards: `STM32H563RIT6` (65 at Newark, none at DigiKey or Mouser), `DP83TC814SRHARQ1` (474 at Mouser) and `LMR36510ADDAR` (507 at DigiKey).
+8. **Surge diodes.** `D4` and `D302` must be the bidirectional `SMAJ30CA`. A plain `SMAJ30A` would be fitted backwards here and short the supply.
