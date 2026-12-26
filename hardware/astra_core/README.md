@@ -7,11 +7,11 @@
 ## How the test works
 Build two identical boards and join them with one 2-wire cable.
 
-- **Source end:** plug a 6S battery into `J2`. Its eFuse feeds the cable through the PoDL inductor.
-- **Powered end:** no battery. It runs from the cable.
-- **There is no role jumper.** Each eFuse turns on only when its own battery input is present, and it blocks reverse current.
+- **Source end:** connect 28 V to `J2`, the PoDL voltage the flight computer makes. A bench supply is easiest. A 6S battery also works, but 3S and 4S do not: the eFuse needs 15.75 V at worst to turn on. Its eFuse feeds the cable through the PoDL inductor.
+- **Powered end:** no supply. It runs from the cable.
+- **There is no role jumper.** Each eFuse turns on only when its own input is present, and it blocks reverse current.
 - **Fit `JP1` on one board only.** It makes that end the 100BASE-T1 leader.
-- **`J4`** takes a load resistor. Use 82 ohm, 15 W to stand in for the 1 W radio: about 0.28 A in total at 18 V and 0.33 A at 22.2 V.
+- **`J4`** takes a load resistor. Use 120 ohm, 10 W to stand in for the 1 W radio: about 0.28 A in total at 28 V.
 
 Pass when the link runs without errors for an hour at full load, with an ESC running from the same battery.
 
@@ -39,12 +39,13 @@ Pass when the link runs without errors for an hour at full load, with an ESC run
 ## Power for a 1 W radio
 A 1 W (30 dBm) transmitter needs about 4.8 W at the module, or 6.3 W if the amplifier draws 900 mA into a poor antenna match. The base case uses the SKY66122-11's 640 mA at 5 V, plus the processor, PHY and LR1121 at 190 mA, through an assumed 88% converter.
 
-| Battery | Expected | Worst case |
+| PoDL voltage | Expected | Worst case |
 | :--- | :--- | :--- |
-| 18 V | 0.27 A | 0.35 A |
-| 22.2 V | 0.22 A | 0.28 A |
+| **28 V, boosted on the flight computer** | **0.17 A** | **0.23 A** |
+| 18 V, direct from 6S | 0.27 A | 0.35 A |
+| 22.2 V, direct from 6S | 0.22 A | 0.28 A |
 
-Each part of the cable path covers 0.35 A:
+The flight computer boosts 3S to 6S up to 28 V, so the aircraft can use any of those packs. Each part of the cable path covers all the currents above:
 - **Source limit:** 0.45 A nominal, about 0.41 to 0.49 A with tolerance (estimated between the datasheet's 0.1 A and 1 A points).
 - **`LPD5030-223`:** loses 10% of its inductance at 0.445 A per cable and 30% at 0.49 A. Its heating limit is 0.70 A.
 - **JST GH contacts:** 1 A.

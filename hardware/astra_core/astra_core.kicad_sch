@@ -2916,7 +2916,7 @@
 		)
 		(uuid "add19771-7667-51d4-be97-a6707b279a30")
 	)
-	(text "82R 15 W here stands in for the 1 W radio:\nabout 0.28 A in total at 18 V, 0.33 A at 22.2 V"
+	(text "120R 10 W here stands in for the 1 W radio:\nabout 0.28 A in total at 28 V"
 		(exclude_from_sim no)
 		(at 220.98 257.81 0)
 		(effects
@@ -2950,7 +2950,7 @@
 		)
 		(uuid "3569c540-0e92-58f9-9d4c-5cce6bae9416")
 	)
-	(text "Build two identical boards. The board with the battery plugged in feeds the cable; the other one runs from the cable.\nThere is no role jumper: the eFuse only drives the rail when its own battery input is present, and it blocks reverse current."
+	(text "Build two identical boards. The board with the supply plugged in feeds the cable; the other one runs from the cable.\nThere is no role jumper: the eFuse only drives the rail when its own input is present, and it blocks reverse current."
 		(exclude_from_sim no)
 		(at 20.32 15.24 0)
 		(effects
@@ -2986,7 +2986,7 @@
 		)
 		(uuid "99b0f6b1-3a76-5d83-ab0f-ad5a69143360")
 	)
-	(text "Battery input and filter, 6S (18 to 25.2 V)"
+	(text "Source input and filter: 28 V bench supply, or a 6S battery"
 		(exclude_from_sim no)
 		(at 16.5 29.5 0)
 		(effects
@@ -3054,7 +3054,7 @@
 		)
 		(uuid "ebdacbbc-2bf1-591d-bef1-817eacdd8841")
 	)
-	(text "ESD part is rated 36 V because the pair carries up to 25.2 V"
+	(text "ESD part is rated 36 V because the pair carries 28 V"
 		(exclude_from_sim no)
 		(at 220.98 193.04 0)
 		(effects
@@ -5855,7 +5855,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ30A"
 			(at 378.46 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6581,7 +6581,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMAJ28A"
+		(property "Value" "SMAJ30A"
 			(at 66.04 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8707,7 +8707,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "XT30PW-M 6S"
+		(property "Value" "XT30PW-M 28V"
 			(at 20.32 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
