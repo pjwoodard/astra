@@ -39,7 +39,7 @@ So U201 is the Ethernet PHY on every board that has one. If you re-annotate a bo
 
 ## PoDL current
 
-The radio needs about 0.14 A from the 28 V link at 1 W out. An earlier estimate with a hungrier amplifier gave 0.23 A in the worst case. The parts allow more:
+The radio needs about 0.09 A from the 28 V link while sending video (estimated). The parts allow more:
 
 - **`podl_source` limit:** 0.45 A nominal, about 0.41 to 0.49 A with tolerance (estimated between the datasheet's 0.1 A and 1 A points).
 - **`LPD5030-223`:** loses 10% of its inductance at 0.445 A per cable and 30% at 0.49 A. Its heating limit is 0.70 A.

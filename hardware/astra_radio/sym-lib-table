@@ -1,5 +1,5 @@
 (sym_lib_table
   (version 7)
-  (lib (name "astra_radio")(type "KiCad")(uri "${KIPRJMOD}/astra_radio.kicad_sym")(options "")(descr "LR1121 module, front end and LDO"))
+  (lib (name "astra_radio")(type "KiCad")(uri "${KIPRJMOD}/astra_radio.kicad_sym")(options "")(descr "Wi-Fi HaLow module"))
   (lib (name "astra_blocks")(type "KiCad")(uri "${KIPRJMOD}/../blocks/astra_blocks.kicad_sym")(options "")(descr "Shared blocks"))
 )

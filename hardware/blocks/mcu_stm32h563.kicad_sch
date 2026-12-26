@@ -4103,7 +4103,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 111.76) (xy 78.74 111.76)
+			(xy 81.28 124.46) (xy 78.74 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4603,7 +4603,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 152.4) (xy 134.62 152.4)
+			(xy 132.08 154.94) (xy 134.62 154.94)
 		)
 		(stroke
 			(width 0)
@@ -4643,7 +4643,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 124.46) (xy 78.74 124.46)
+			(xy 132.08 147.32) (xy 134.62 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4673,7 +4673,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 104.14) (xy 78.74 104.14)
+			(xy 81.28 109.22) (xy 78.74 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4803,7 +4803,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 154.94) (xy 134.62 154.94)
+			(xy 81.28 104.14) (xy 78.74 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4843,7 +4843,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 147.32) (xy 134.62 147.32)
+			(xy 132.08 152.4) (xy 134.62 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4933,7 +4933,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 109.22) (xy 78.74 109.22)
+			(xy 81.28 111.76) (xy 78.74 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5292,12 +5292,12 @@
 		(uuid "95efd1a4-c4e0-55c4-aa0e-7b70684f4eda")
 	)
 	(label "LED_STAT"
-		(at 78.74 124.46 180)
+		(at 134.62 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "9fc3dcf3-e78b-5543-b00c-9f11ea4c146c")
 	)
@@ -5513,9 +5513,9 @@
 		)
 		(uuid "4d351edc-69df-57d7-b4ee-a0f09a661d0c")
 	)
-	(hierarchical_label "PB10"
+	(hierarchical_label "PB13"
 		(shape bidirectional)
-		(at 134.62 147.32 0)
+		(at 134.62 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5568,9 +5568,9 @@
 		)
 		(uuid "69ea7b7e-b34d-5edb-94b6-39a33c330528")
 	)
-	(hierarchical_label "PB13"
+	(hierarchical_label "PB14"
 		(shape bidirectional)
-		(at 134.62 152.4 0)
+		(at 134.62 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5601,9 +5601,9 @@
 		)
 		(uuid "6f46f131-4cf7-53c5-9398-c0d61cac07b3")
 	)
-	(hierarchical_label "PC0"
+	(hierarchical_label "PC2"
 		(shape bidirectional)
-		(at 78.74 104.14 180)
+		(at 78.74 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5656,20 +5656,20 @@
 		)
 		(uuid "936245d6-da3d-539d-b0e2-464fcf444cc7")
 	)
-	(hierarchical_label "PB14"
+	(hierarchical_label "PC0"
 		(shape bidirectional)
-		(at 134.62 154.94 0)
+		(at 78.74 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "988b6047-2dfd-5e60-9638-453341ed7de9")
 	)
-	(hierarchical_label "PC3"
+	(hierarchical_label "PC8"
 		(shape bidirectional)
-		(at 78.74 111.76 180)
+		(at 78.74 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5744,9 +5744,9 @@
 		)
 		(uuid "d021b014-0217-5a00-8a41-b960bae50fa3")
 	)
-	(hierarchical_label "PC2"
+	(hierarchical_label "PC3"
 		(shape bidirectional)
-		(at 78.74 109.22 180)
+		(at 78.74 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
