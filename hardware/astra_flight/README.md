@@ -14,10 +14,11 @@ Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and 
 |---|---|
 | `flight_power` | 3S to 6S input, 28 V boost, 5 V buck or USB, 3.3 V, 1.1 V |
 | `flight_mcu` | STM32H753VIT6, USB-C, STDC14 debug |
-| `flight_switch` | LAN9374, six 100BASE-T1 ports and one RMII port |
+| `flight_switch` | LAN9374, six 100BASE-T1 ports, RMII to the processor and to the camera port |
 | `flight_ports_esc` | Four data-only ESC ports |
 | `flight_ports_podl` | Radio and air data ports, with 28 V on the pair |
 | `flight_sensors` | ICM-42688-P, BMI088, LPS22DF, GPS and compass, CAN |
+| `flight_camera` | LAN8720A PHY, transformer and connector for an Ethernet camera |
 | `flight_starter` | Four DShot outputs and a receiver input, for the starter quad |
 
 ## Ports
@@ -31,11 +32,13 @@ Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and 
 | J6 | Radio | 5 | 28 V, limited to 0.45 A |
 | J7 | Air data | 3 | 28 V, limited to 0.45 A |
 
-All six are JST GH 2-pin. Pin 1 is positive for both data and power. The switch's second RMII/RGMII port is unused.
+All six are JST GH 2-pin. Pin 1 is positive for both data and power.
+
+`J42` is an ordinary 100BASE-TX port for a camera that compresses its own video and has Ethernet. It uses the switch's second RMII port. JST GH 4-pin: TX+, TX-, RX+, RX-. It carries no power, so feed the camera from its own regulator. The switch passes the video on to the radio.
 
 ## Flying it on the starter quad
 
-`J40` drives a stock 4-in-1 ESC and `J41` takes an ExpressLRS receiver, so this board can fly before the Astra ESCs and radio exist. Leave both off once they do.
+`J40` drives a stock 4-in-1 ESC and `J41` takes an ExpressLRS receiver, so this board can fly before the Astra ESCs and radio exist. Leave `J40` off once the Astra ESCs exist. Keep the receiver for control until the Astra radio has proved itself.
 
 | Pin | J40, JST SH 8-pin |
 |---|---|
@@ -62,8 +65,8 @@ The board takes 9 to 25.2 V from the pack, tapped ahead of the ESCs. The PoDL eF
 | Turns on / off | 8.6 V / 7.9 V | UVLO divider, typical |
 | Duty | 68% at 9 V, 12% at 25.2 V | Calculated |
 | Switch peak current | 1.9 A at 9 V and 12 W | Minimum limit is 3.26 A |
-| Radio current on the pair | 0.17 A, 0.23 A worst case | 1 W transmit, estimated |
-| Board input at 9 V | 1.4 A | Estimated, radio at 1 W and air data fitted |
+| Radio current on the pair | 0.09 A | Sending video, estimated |
+| Board input at 9 V | 1.4 A | Estimated with an earlier, hungrier radio and air data fitted |
 
 - With the boost off, its output sits one diode drop below the pack. The eFuses switch the ports, and both are held off until the firmware enables them.
 - A second LC stage (about 30 kHz) filters the 28 V rail before it reaches the data pairs.
@@ -90,6 +93,7 @@ The board takes 9 to 25.2 V from the pack, tapped ahead of the ESCs. The PoDL eF
 | PoDL air data | PE10 enable, PE12 fault, PA0 current |
 | Boost good, battery voltage | PE15, PC0 |
 | LEDs | PD3 status, PD4 error |
+| Camera PHY | PB7 reset, on the switch's MDIO bus at address 1 |
 | Starter ESC, TIM1 | PE9, PE11, PE13, PE14 for motors 1 to 4, PB1 current, PA8 telemetry (UART7) |
 | Receiver, USART2 | PD5 TX, PD6 RX |
 
@@ -99,7 +103,8 @@ PC8 to PC12 and PD2 are free for an SD card logger.
 
 1. **LAN9374 datasheet.** The pinout and land pattern come from the public product brief and hardware checklist. The full datasheet needs a Microchip login. It is needed for the RMII mode strap values, the strap pulls on LED_2 (IBA_DIS) and SDO (SWITCH_EN), the 1.1 V current and the supply order. The four mode strap resistors are marked DNP until then. The 3.3 V and 1.1 V supplies start together.
 2. **28 V boost loop.** The compensation is a hand calculation (about 3 kHz crossover at 9 V). Run TI's LM5158 calculator with the real inductor and capacitors.
-3. **Boost noise on the data pairs.** This needs a measurement. `astra_core` can test the link first, but it uses a bench supply, so it does not test this boost.
+3. **Boost noise on the data pairs.** This needs a measurement. Two radios can test the link first, but they use a bench supply, so that does not test this boost or the `podl_source` block.
 4. **LAN9374 supply.** DigiKey showed 18 in stock and a 21 week lead time on 2026-12-26.
 5. **GPS pin order** on J30, against the module you choose.
-6. **Reverse battery.** There is no protection beyond the keyed connector and the fuse.
+6. **Camera port.** How to set LAN9374 port 1 to RMII with its clock output on is in the same Microchip datasheet. Also confirm that nothing else on the MDIO bus answers at address 1.
+7. **Reverse battery.** There is no protection beyond the keyed connector and the fuse.

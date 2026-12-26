@@ -250,7 +250,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "LR1121 module, 1 W front end and STM32H563, on one cable carrying 100BASE-T1 and 28 V. Nets that cross sheets are global labels."
+	(text "Wi-Fi HaLow module and STM32H563 for control, telemetry and video, on one cable carrying 100BASE-T1 and 28 V. Nets that cross sheets are global labels."
 		(exclude_from_sim no)
 		(at 20.32 24 0)
 		(effects
@@ -261,7 +261,7 @@
 		)
 		(uuid "0346e89a-a1cd-5bbb-8444-abb02e568fbc")
 	)
-	(text "E80-900M2213S (LR1121)\n12 dB pad, SE2435L\nTwo SMA antennas"
+	(text "MM8108-MF15457 module\nSDIO to the processor\nOne SMA antenna"
 		(exclude_from_sim no)
 		(at 284.4 56 0)
 		(effects
@@ -272,7 +272,7 @@
 		)
 		(uuid "1f7bb370-8752-5fee-b0cc-da93d6ed8834")
 	)
-	(text "STM32H563, DP83TC812 PHY\nPoDL line. Shared blocks from ../blocks"
+	(text "STM32H563, DP83TC814 PHY\nPoDL line. Shared blocks from ../blocks"
 		(exclude_from_sim no)
 		(at 30.4 56 0)
 		(effects
@@ -283,7 +283,7 @@
 		)
 		(uuid "2b75d259-d779-59e2-8a4f-e770b4df1dec")
 	)
-	(text "Draft. Open before layout:\n1. Confirm with Ebyte that the module sends sub-GHz RF to pad 15 and not only to its own connector.\n2. Ask Skyworks for the evaluation board Gerbers. The match depends on copying that layout.\n3. Set the module power limit in firmware. The pad is the backup, not the plan.\n4. Heat: 3 W or so at 1 W out. The front end needs vias to the case."
+	(text "Draft. Settle before layout:\n1. Test range and delay with two HaLowLink 2 boxes, which use the same chip.\n2. Morse Micro's STM32 software is made for STM32U5 and H7 parts. It has to be ported to this H563.\n3. If this board is also the ground end, it must run as the access point. That software is still an alpha.\n4. Compare the module footprint with the current datasheet."
 		(exclude_from_sim no)
 		(at 25.4 125 0)
 		(effects
@@ -306,7 +306,7 @@
 		)
 		(uuid "e2b73b7f-5614-5acd-9f55-75c4bced1bd2")
 	)
-	(text "PoDL 28 V or ground station input\n4.2 V for the amplifier, 3.3 V\nUSB-C"
+	(text "PoDL 28 V or ground station input\n5 V and 3.3 V\nUSB-C"
 		(exclude_from_sim no)
 		(at 157.4 56 0)
 		(effects
@@ -486,7 +486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33e3a813-0150-5cf9-8dbe-694f0e88830b")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR066"
 			(at 342.9 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -545,7 +545,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629"
-					(reference "#PWR081")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -641,7 +641,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3dc922a-f9ce-5220-8b1b-f7506af2f2c9")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR064"
 			(at 276.86 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -700,7 +700,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629"
-					(reference "#PWR079")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -717,7 +717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd73ca34-645c-55e5-a804-e388387bc19e")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR063"
 			(at 243.84 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -776,7 +776,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629"
-					(reference "#PWR078")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -793,7 +793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f643b16b-11c7-5000-80a7-d4391e7344e6")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR065"
 			(at 309.88 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -852,7 +852,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629"
-					(reference "#PWR080")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)

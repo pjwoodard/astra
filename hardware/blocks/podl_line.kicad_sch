@@ -2156,6 +2156,28 @@
 				)
 			)
 		)
+		(property "MPN" "PESD2CANFD36VU-QX"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "596c44db-0b8d-5487-b61a-3c25e08f3c94")
 		)
@@ -2166,12 +2188,6 @@
 			(uuid "9eaab6a7-91ff-5fe3-9dd6-570c81c229ec")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "D301")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "D501")
@@ -2253,6 +2269,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM188R72A104KA35D"
+			(at 86.36 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 86.36 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "11ec8271-8f0d-5c6e-baba-a7bee1358a42")
 		)
@@ -2260,12 +2298,6 @@
 			(uuid "d7a16013-1627-552e-bbca-cf3c3c910d8a")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "C301")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "C501")
@@ -2351,6 +2383,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM188R72A104KA35D"
+			(at 68.58 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 68.58 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b94befa-467c-5ccc-8420-5fdac5a7344d")
 		)
@@ -2358,12 +2412,6 @@
 			(uuid "21a6bde4-bf3e-5b48-9130-bc3779f53a2a")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "C306")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "C506")
@@ -2456,12 +2504,6 @@
 			(uuid "cac1bdf5-90b6-5b95-977f-6d59a9bdab86")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "NT301")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "NT501")
@@ -2548,12 +2590,6 @@
 			(uuid "53de44a8-76d1-5297-a20d-d4838fe25895")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "#PWR3002")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "#PWR5002")
@@ -2594,7 +2630,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMAJ30A"
+		(property "Value" "SMAJ30CA"
 			(at 96.52 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2639,6 +2675,28 @@
 				)
 			)
 		)
+		(property "MPN" "SMAJ30CA"
+			(at 93.98 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 93.98 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "86d07add-101e-542f-ae7c-175781429fa6")
 		)
@@ -2646,12 +2704,6 @@
 			(uuid "c52fc58c-8a22-589e-8273-425b674b8a00")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "D302")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "D502")
@@ -2737,6 +2789,28 @@
 				)
 			)
 		)
+		(property "MPN" "ACT1210L-201-2P-TL00"
+			(at 58.42 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 58.42 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1bfa5dc-6044-5b57-ba69-eac315014d36")
 		)
@@ -2750,12 +2824,6 @@
 			(uuid "0068932c-c132-5bc9-aa43-a727a9badf7c")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "FL301")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "FL501")
@@ -2842,12 +2910,6 @@
 			(uuid "39ae89d4-807c-5d5a-a090-ce1d658d6622")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "#PWR3003")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "#PWR5003")
@@ -2933,6 +2995,28 @@
 				)
 			)
 		)
+		(property "MPN" "LPD5030-223MRC"
+			(at 38.1 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 38.1 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8c3afbf9-933f-550c-8d5b-c1265486af8f")
 		)
@@ -2946,12 +3030,6 @@
 			(uuid "84405310-7d30-561e-bfa7-295bfb2d4d8b")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "L301")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "L501")
@@ -3038,12 +3116,6 @@
 			(uuid "9ee84593-e4ac-5ed5-bf09-b447bde51214")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "#PWR3001")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "#PWR5001")
@@ -3130,12 +3202,6 @@
 			(uuid "e6fedc3d-4a86-5283-ab51-3b09b02315e2")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "#PWR3004")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "#PWR5004")
@@ -3221,6 +3287,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 121.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 121.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e48331cf-cc3b-56e7-a83e-df241481c9d3")
 		)
@@ -3228,12 +3316,6 @@
 			(uuid "c5cdd5ff-d0ff-5751-b320-4f767d23968e")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "R302")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "R502")
@@ -3319,6 +3401,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 96.52 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 96.52 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a02b55b7-ad0c-528b-bdfa-a3c02b760c99")
 		)
@@ -3326,12 +3430,6 @@
 			(uuid "c72df17a-ef5c-5f38-9401-109ae7279f2e")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "R301")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "R501")
@@ -3417,6 +3515,28 @@
 				)
 			)
 		)
+		(property "MPN" "CL32B106KBJNNNE"
+			(at 48.26 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 48.26 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "699525ad-b5f7-52e4-a3ee-fa831854e40a")
 		)
@@ -3424,12 +3544,6 @@
 			(uuid "bf438a6e-dfda-5e8e-8e0a-e5e6ff7420f6")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "C305")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "C505")
@@ -3515,6 +3629,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM1885C1H222JA01D"
+			(at 121.92 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 121.92 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "822b9de8-319e-5ae4-afdc-85dbcb044f31")
 		)
@@ -3522,12 +3658,6 @@
 			(uuid "74e6564a-50a4-5615-9d2d-50501057438d")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "C304")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "C504")
@@ -3613,6 +3743,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM1885C1H222JA01D"
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8812b4a2-a778-5423-83f1-a7d4791c9986")
 		)
@@ -3620,12 +3772,6 @@
 			(uuid "f073294f-6c7a-5229-95d0-ec75514c7192")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "C303")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "C503")
@@ -3707,6 +3853,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM188R72A104KA35D"
+			(at 86.36 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 86.36 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5837c860-f5d4-55ad-9bbf-b04342847649")
 		)
@@ -3714,12 +3882,6 @@
 			(uuid "f7a2e005-022d-5509-a18d-99736f4f9b05")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/18b876b3-c669-51fd-90c4-dd268f3100fc"
-					(reference "C302")
-					(unit 1)
-				)
-			)
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff/1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89"
 					(reference "C502")

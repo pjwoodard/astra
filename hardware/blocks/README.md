@@ -2,14 +2,14 @@
 
 Circuits that several Astra boards use, drawn once. Each board places them as hierarchical sheets that point to these files. Edit a block here and every board that uses it changes.
 
-**Status: draft. KiCad's electrical checks pass on all three boards. Nobody else has reviewed them and nothing has been built.**
+**Status: draft. KiCad's electrical checks pass on both boards. Nobody else has reviewed them and nothing has been built.**
 
 | Block | What it does | Used by |
 |---|---|---|
-| `mcu_stm32h563` | STM32H563RIT6 with its clock, supplies, status LED and debug connector. The Ethernet pins have fixed names and every other free pin comes out under its port name | `astra_core`, `astra_radio` |
-| `t1_phy` | DP83TC812 Ethernet PHY with its straps, clock and supplies | `astra_core`, `astra_radio` |
-| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_core`, `astra_radio`, `astra_flight` twice |
-| `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | `astra_core`, `astra_flight` twice |
+| `mcu_stm32h563` | STM32H563RIT6 with its clock, supplies, status LED and debug connector. The Ethernet pins have fixed names and every other free pin comes out under its port name | `astra_radio` |
+| `t1_phy` | DP83TC814 Ethernet PHY with its straps, clock and supplies | `astra_radio` |
+| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_flight` twice |
+| `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | `astra_flight` twice |
 
 The four ESC ports on the flight computer are not a block. They carry no power and use a different termination.
 
@@ -36,3 +36,39 @@ So U201 is the Ethernet PHY on every board that has one. If you re-annotate a bo
 - Run the electrical checks on every board in the table, not only the one you have open.
 - A finished layout does not follow by itself. Run "Update PCB from Schematic" on each board.
 - After renaming or removing a sheet pin, update the sheet symbol on each board.
+
+## Part numbers to buy
+
+The parts in `mcu_stm32h563`, `t1_phy` and `podl_line` carry exact part numbers in the `MPN` and `Manufacturer` fields. `podl_source` does not yet.
+
+`D302` in `podl_line` must be the bidirectional `SMAJ30CA`. A plain `SMAJ30A` would be fitted backwards and short the 28 V.
+
+## PoDL current
+
+The radio needs about 0.09 A from the 28 V link while sending video (estimated). The parts allow more:
+
+- **`podl_source` limit:** 0.45 A nominal, about 0.41 to 0.49 A with tolerance (estimated between the datasheet's 0.1 A and 1 A points).
+- **`LPD5030-223`:** loses 10% of its inductance at 0.445 A per cable and 30% at 0.49 A. Its heating limit is 0.70 A.
+- **JST GH contacts:** 1 A.
+
+## Ethernet termination
+TI's PoDL reference design [TIDA-020060](https://www.ti.com/tool/TIDA-020060) puts the common-mode termination on the cable side of the DC-blocking capacitors, with two 1k resistors into one shared 4.7 nF capacitor. On a 25.2 V rail that pair of resistors draws 12.6 mA continuously and each one dissipates 0.16 W.
+
+The `podl_line` block keeps TI's position but gives each 1k resistor its own 2.2 nF C0G capacitor, so no DC flows. By calculation the common-mode impedance matches TI's within 2% from 100 kHz to 66 MHz. TI's 100k bleed resistor is left out because the PoDL inductor already ties the pair to the supply. This is our change, not a published circuit, so confirm it on the bench.
+
+## PHY sourcing
+Checked 2026-12-26. Stock moves, and some of these pages were stored copies, so look again before ordering.
+
+| Part | Where | Stock |
+| :--- | :--- | :--- |
+| `DP83TC812RRHARQ1` | LCSC / JLCPCB `C3225810` | 374 / 220 |
+| `DP83TC814SRHARQ1` | Mouser, as listed by Findchips | 474 |
+| `DP83TC814SRHARQ1` | DigiKey | 0, with 2,407 expected 2026-12-28 |
+
+TI lists the `DP83TC814` as pin-for-pin compatible. It drops only the TC-10 sleep and wake feature, which we don't use. The block now uses it, because it is the one US distributors stock. Its pins 8 and 10 must float, so `R204` (WAKE) and `R205` (INH) are marked do-not-fit. Fit both if you use a `DP83TC812R`. The RMII leader straps are the same.
+
+## Check before layout
+
+1. **Pin functions:** confirm the STM32H563 pin map in CubeMX.
+2. **Choke:** TI says to keep all metal out from under `FL301`.
+3. **Footprints:** `Astra_Blocks.pretty` was drawn from the TDK and Coilcraft land patterns. Compare `FL301` and `L301` with the real parts before ordering boards.

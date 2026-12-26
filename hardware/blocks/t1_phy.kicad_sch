@@ -2655,7 +2655,7 @@
 		)
 		(uuid "95275732-0112-5017-b0be-2630a52dbe02")
 	)
-	(text "RMII leader: the PHY makes the 50 MHz clock. Address 0.\nThe DP83TC814 (R or S) also fits: leave off the WAKE and INH resistors.\nJumper on = 100BASE-T1 leader. Fit it at one end of a cable only.\nThe flight computer is always the leader."
+	(text "RMII leader: the PHY makes the 50 MHz clock. Address 0.\nThe DP83TC812R also fits: with it, fit the WAKE and INH resistors.\nJumper on = 100BASE-T1 leader. Fit it at one end of a cable only.\nThe flight computer is always the leader."
 		(exclude_from_sim no)
 		(at 297.18 160 0)
 		(effects
@@ -2700,7 +2700,7 @@
 		)
 		(uuid "af988203-ae1a-5809-91ab-703ba3e086c0")
 	)
-	(text "DP83TC812"
+	(text "DP83TC814"
 		(exclude_from_sim no)
 		(at 13.5 13.5 0)
 		(effects
@@ -4192,12 +4192,6 @@
 			(uuid "d8df981b-6853-5f94-81d7-289dd96fd994")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2021")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2021")
@@ -4274,12 +4268,6 @@
 			(uuid "8cfea189-0a55-53ea-81c9-69ddbff99eae")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2008")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2008")
@@ -4355,6 +4343,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71H103KA88D"
+			(at 266.7 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 266.7 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "986938b5-bc2e-5d29-bf5d-82101dbae847")
 		)
@@ -4362,12 +4372,6 @@
 			(uuid "d07052b7-40f2-55ef-bcde-b159c6b39bcc")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C205")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C205")
@@ -4443,6 +4447,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R61A474KE15D"
+			(at 325.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 325.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a90a823e-1f1e-5098-b4ab-f8b4927cd358")
 		)
@@ -4450,12 +4476,6 @@
 			(uuid "7f173b20-3f2f-5398-8356-1aec1b5b56b0")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C206")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C206")
@@ -4486,7 +4506,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DP83TC812RRHARQ1"
+		(property "Value" "DP83TC814SRHARQ1"
 			(at 137.16 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4523,6 +4543,28 @@
 		)
 		(property "Description" ""
 			(at 127 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DP83TC814SRHARQ1"
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 127 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4643,12 +4685,6 @@
 			(uuid "5a4ee68c-6af6-5a66-9a8f-d8dfc21a1f8c")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "U201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "U201")
@@ -4724,6 +4760,28 @@
 				)
 			)
 		)
+		(property "MPN" "LTST-C191KGKT"
+			(at 345.44 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 345.44 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3699878a-7483-58ef-b839-e86ac0cc156f")
 		)
@@ -4731,12 +4789,6 @@
 			(uuid "842dacde-22d7-5870-b6f0-de29243ad847")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "D201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "D201")
@@ -4813,12 +4865,6 @@
 			(uuid "6d99c3e5-43eb-5e19-a80d-ec9a45610117")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2001")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2001")
@@ -4894,6 +4940,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-074K7L"
+			(at 256.54 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 256.54 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f6c31862-914a-5224-a600-25c3e4ef4437")
 		)
@@ -4901,12 +4969,6 @@
 			(uuid "a718f609-871f-5026-a7cf-a7c75afb309b")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R203")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R203")
@@ -4983,12 +5045,6 @@
 			(uuid "3247a0ae-8b8d-5899-af1c-01ed3e7ba444")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#FLG2006")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#FLG2006")
@@ -5064,6 +5120,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM188R61E225KA12D"
+			(at 165.1 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 165.1 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "50ecc9a2-a67a-5337-9379-b80c59d5b967")
 		)
@@ -5071,12 +5149,6 @@
 			(uuid "b512cb5d-30c3-58cc-bf0c-a473793d628b")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C201")
@@ -5152,6 +5224,28 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B105KA8NNNC"
+			(at 368.3 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 368.3 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c6373526-7b87-5567-a125-619d389efa71")
 		)
@@ -5159,12 +5253,6 @@
 			(uuid "ecaab025-093e-57a7-98c6-1055989c5f8f")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C208")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C208")
@@ -5240,6 +5328,28 @@
 				)
 			)
 		)
+		(property "MPN" "ABM8-25.000MHZ-10-D1G-T"
+			(at 256.54 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Abracon"
+			(at 256.54 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d146432c-12e2-5eed-bda7-6cdd50b692f5")
 		)
@@ -5253,12 +5363,6 @@
 			(uuid "cf5027a0-54ec-590e-8c5a-bd684c0fe5c7")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "Y201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "Y201")
@@ -5335,12 +5439,6 @@
 			(uuid "548e41a9-086d-5716-9de5-70867c70eced")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2003")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2003")
@@ -5417,12 +5515,6 @@
 			(uuid "5aee5f33-b797-5eae-a2b6-b7bf3c836809")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2010")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2010")
@@ -5498,6 +5590,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-072K49L"
+			(at 241.3 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 241.3 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc347a94-f1b7-5ccf-beaf-3b4b05c0d287")
 		)
@@ -5505,12 +5619,6 @@
 			(uuid "b159e3e2-58e4-5c49-a0d3-1ed3b61ef286")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R202")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R202")
@@ -5582,6 +5690,28 @@
 				)
 			)
 		)
+		(property "MPN" "BLM18AG102SN1D"
+			(at 226.06 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 226.06 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "95ceba99-8c82-542d-8625-c05825c315ad")
 		)
@@ -5589,12 +5719,6 @@
 			(uuid "4f8e3944-cf20-517b-a7ee-126e8e792486")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "FB201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "FB201")
@@ -5671,12 +5795,6 @@
 			(uuid "2566e9aa-063c-5354-9a86-ee665ed9b9fd")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2012")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2012")
@@ -5753,12 +5871,6 @@
 			(uuid "a2729655-e8d6-55e3-affc-f697d3e8ab45")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2011")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2011")
@@ -5834,6 +5946,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71H103KA88D"
+			(at 337.82 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 337.82 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0588fb39-3f10-5584-ac58-037d40fe4007")
 		)
@@ -5841,12 +5975,6 @@
 			(uuid "a3add917-3596-535d-ba84-dbfe273e7016")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C207")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C207")
@@ -5922,6 +6050,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-072K49L"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92ace1ae-65a0-5d1d-9755-49d67126d4fb")
 		)
@@ -5929,12 +6079,6 @@
 			(uuid "045340cb-ba02-5a66-ae4a-b8acaa5097f1")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R201")
@@ -6011,12 +6155,6 @@
 			(uuid "b1821295-e4b7-55b3-b40e-62c55c1c30a1")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2020")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2020")
@@ -6093,12 +6231,6 @@
 			(uuid "7719fbab-bd80-5806-b81f-c78a10f577a3")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2019")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2019")
@@ -6174,6 +6306,28 @@
 				)
 			)
 		)
+		(property "MPN" "61300211121"
+			(at 309.88 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 309.88 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "09b5c1b1-7423-5882-aab0-ec5a363834a0")
 		)
@@ -6181,12 +6335,6 @@
 			(uuid "67566020-64c1-56bc-93e4-7237a5f95a92")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "JP201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "JP201")
@@ -6263,12 +6411,6 @@
 			(uuid "85f46c88-c810-5d09-9df5-aed3484ca1c0")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2013")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2013")
@@ -6340,6 +6482,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-07100RL"
+			(at 237.49 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 237.49 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f9e5c028-cf4c-586f-8192-a9353a5c03d4")
 		)
@@ -6347,12 +6511,6 @@
 			(uuid "c6a3859c-1f4d-5163-a454-83526c9f68bf")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R208")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R208")
@@ -6429,12 +6587,6 @@
 			(uuid "d7f74de4-35f0-52eb-a315-a651ef67217c")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2005")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2005")
@@ -6511,12 +6663,6 @@
 			(uuid "8c90b885-8cc2-5550-9823-799c74cac726")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2007")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2007")
@@ -6592,6 +6738,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 345.44 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 345.44 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c063ecad-f657-5ff8-a974-77c5b0691b24")
 		)
@@ -6599,12 +6767,6 @@
 			(uuid "cd5ed4d7-bd91-5ccf-b01b-1a4352be7308")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R207")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R207")
@@ -6681,12 +6843,6 @@
 			(uuid "29f89ffe-37d4-5ff2-9f8d-1a8f2e815158")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2017")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2017")
@@ -6762,6 +6918,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 177.8 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 177.8 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f7e80b2d-cea3-5c73-b21b-d906f60bc031")
 		)
@@ -6769,12 +6947,6 @@
 			(uuid "c35e9203-dba7-5b63-a5ce-74e70e2a38b4")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C202")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C202")
@@ -6851,12 +7023,6 @@
 			(uuid "9b032151-6a9b-5337-8f73-0f28664d9f54")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#FLG2009")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#FLG2009")
@@ -6874,7 +7040,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "acd67560-9890-5f7a-968b-f64213e21e1b")
 		(property "Reference" "R205"
 			(at 289.56 123.19 0)
@@ -6932,6 +7098,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 287.02 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 287.02 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2d8d6c28-a1bf-5750-af54-cc3514976e58")
 		)
@@ -6939,12 +7127,6 @@
 			(uuid "08a03190-66cf-5467-899d-9d36796fbb75")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R205")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R205")
@@ -7021,12 +7203,6 @@
 			(uuid "c00f3e3b-c69b-55a7-84b0-78eadc1a6d2a")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2002")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2002")
@@ -7102,6 +7278,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 393.7 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 393.7 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a1ba0da9-2834-5062-998a-dc800b9f8638")
 		)
@@ -7109,12 +7307,6 @@
 			(uuid "678cc1ea-c900-5c29-8161-95e8b84e530c")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C210")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C210")
@@ -7191,12 +7383,6 @@
 			(uuid "14e6e6fa-ffd2-5fd9-81b7-9387adebce76")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2004")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2004")
@@ -7273,12 +7459,6 @@
 			(uuid "8196c411-3dbe-5593-8ca8-b74c2df7b15b")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2016")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2016")
@@ -7354,6 +7534,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R71H103KA88D"
+			(at 254 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 254 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4039a72c-7f01-5f9c-b07a-d953ade96970")
 		)
@@ -7361,12 +7563,6 @@
 			(uuid "0d4df7ad-0f7e-5285-ad19-4c76e6437063")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C204")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C204")
@@ -7442,6 +7638,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM155R61A474KE15D"
+			(at 241.3 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 241.3 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e841fb9c-c27a-59ff-8619-8161bac9f17b")
 		)
@@ -7449,12 +7667,6 @@
 			(uuid "10b2db64-89bd-5673-9153-a63b79fe056e")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C203")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C203")
@@ -7472,7 +7684,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "dae18a8a-fb81-544c-8270-adb9c197bad4")
 		(property "Reference" "R204"
 			(at 274.32 123.19 0)
@@ -7530,6 +7742,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 271.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 271.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ed782f88-15b3-5339-ab49-6f7e2095ba04")
 		)
@@ -7537,12 +7771,6 @@
 			(uuid "6ccf8a05-c801-5563-b2d4-4373ebe286ba")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R204")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R204")
@@ -7614,6 +7842,28 @@
 				)
 			)
 		)
+		(property "MPN" "BLM18AG102SN1D"
+			(at 309.88 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 309.88 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "07d556ff-3a30-5ca0-97fe-f020791ca556")
 		)
@@ -7621,12 +7871,6 @@
 			(uuid "5ca75231-c4bf-5e03-8dde-18f64eb9e661")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "FB202")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "FB202")
@@ -7702,6 +7946,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM1555C1H120JA01D"
+			(at 246.38 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 246.38 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d48fbe47-4ca0-5481-a6d4-c92a6b82f6fe")
 		)
@@ -7709,12 +7975,6 @@
 			(uuid "24747ab4-3a9e-543f-9090-68a8619e1be2")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C211")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C211")
@@ -7791,12 +8051,6 @@
 			(uuid "c8aaf468-6268-51dd-acc5-13d2406b5577")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2018")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2018")
@@ -7872,6 +8126,28 @@
 				)
 			)
 		)
+		(property "MPN" "CL10B105KA8NNNC"
+			(at 381 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 381 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "28d3421c-035f-5005-be93-0dcd057f7634")
 		)
@@ -7879,12 +8155,6 @@
 			(uuid "0950bf6e-84e4-5845-b044-d5cdb7244ace")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C209")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C209")
@@ -7960,6 +8230,28 @@
 				)
 			)
 		)
+		(property "MPN" "RC0402FR-072K49L"
+			(at 309.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 309.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a676190d-882f-5a47-a702-64f547591c6a")
 		)
@@ -7967,12 +8259,6 @@
 			(uuid "1357ba36-9bdc-5ec4-92b5-3e6adc06b4d5")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "R206")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "R206")
@@ -8048,6 +8334,28 @@
 				)
 			)
 		)
+		(property "MPN" "GRM1555C1H120JA01D"
+			(at 266.7 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 266.7 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b8795ff4-192b-514f-9d74-b5cc72b884fa")
 		)
@@ -8055,12 +8363,6 @@
 			(uuid "77e69fa9-1413-5e56-ab0f-d5a553591987")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "C212")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "C212")
@@ -8132,6 +8434,28 @@
 				)
 			)
 		)
+		(property "MPN" "YC124-JR-0722RL"
+			(at 50.8 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 50.8 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc892504-02d3-5dda-9092-a88a33c9cf3d")
 		)
@@ -8157,12 +8481,6 @@
 			(uuid "bcd78ccd-934a-578a-b3a7-c51d97b7ba32")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "RN201")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "RN201")
@@ -8239,12 +8557,6 @@
 			(uuid "6c0aaf47-f15e-5aa6-9809-8e4db77bc656")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2015")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2015")
@@ -8321,12 +8633,6 @@
 			(uuid "1deaca06-7461-5227-8b45-def6fc41fdb5")
 		)
 		(instances
-			(project "astra_core"
-				(path "/ba279d9d-ce5b-5c79-9757-4853d21880b2/31e4fe9e-50ac-5ba2-8bbe-4d333b861014/b11bfb46-3bd2-5877-80b5-90868b2d2492"
-					(reference "#PWR2014")
-					(unit 1)
-				)
-			)
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/268dea80-535b-5b49-a3be-86dd4b201e7b"
 					(reference "#PWR2014")
