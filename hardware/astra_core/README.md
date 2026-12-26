@@ -11,7 +11,7 @@ Build two identical boards and join them with one 2-wire cable.
 - **Powered end:** no battery. It runs from the cable.
 - **There is no role jumper.** Each eFuse turns on only when its own battery input is present, and it blocks reverse current.
 - **Fit `JP1` on one board only.** It makes that end the 100BASE-T1 leader.
-- **`J4`** takes a load resistor to bring the powered end up to the 3 W class 5 limit.
+- **`J4`** takes a load resistor. Use 82 ohm, 15 W to stand in for the 1 W radio: about 0.28 A in total at 18 V and 0.33 A at 22.2 V.
 
 Pass when the link runs without errors for an hour at full load, with an ESC running from the same battery.
 
@@ -21,7 +21,7 @@ Pass when the link runs without errors for an hour at full load, with an ESC run
 | Processor | `STM32H563RIT6` | Pins leave TIM1 and FDCAN1 free, so the ESC can reuse the block |
 | PHY | `DP83TC812R-Q1` | RMII leader: the PHY supplies the 50 MHz clock from a 25 MHz crystal |
 | PoDL inductor | `LPD5030-223` | Windings add for the data signal, about 88 uH |
-| Source switch | `TPS26600PWP` | 0.40 A limit, automatic retry, current monitor to the processor |
+| Source switch | `TPS26600PWP` | 0.45 A limit, automatic retry, current monitor to the processor |
 | Supplies | `LMR36506R5RPER`, `LD39050PU33R` | Same parts as `astra_esc` |
 | Cable connector | JST GH 2-pin, `SM02B-GHS-TB` | Pin 1 positive, pin 2 return |
 
@@ -35,6 +35,23 @@ Pass when the link runs without errors for an hour at full load, with an ESC run
 | Source switch | `PC13` fault, `PB8` enable (open drain only, never drive high) |
 | Debug | `PA13`, `PA14`, `PB3`, `PB6` TX, `PB7` RX, on the same STDC14 pinout as `astra_esc` |
 | LED | `PC8` |
+
+## Power for a 1 W radio
+A 1 W (30 dBm) transmitter needs about 4.8 W at the module, or 6.3 W if the amplifier draws 900 mA into a poor antenna match. The base case uses the SKY66122-11's 640 mA at 5 V, plus the processor, PHY and LR1121 at 190 mA, through an assumed 88% converter.
+
+| Battery | Expected | Worst case |
+| :--- | :--- | :--- |
+| 18 V | 0.27 A | 0.35 A |
+| 22.2 V | 0.22 A | 0.28 A |
+
+Each part of the cable path covers 0.35 A:
+- **Source limit:** 0.45 A nominal, about 0.41 to 0.49 A with tolerance (estimated between the datasheet's 0.1 A and 1 A points).
+- **`LPD5030-223`:** loses 10% of its inductance at 0.445 A per cable and 30% at 0.49 A. Its heating limit is 0.70 A.
+- **JST GH contacts:** 1 A.
+
+The `SE2435L` amplifier is a cooler choice: 550 mA at 4 V for 1 W, which brings the module down to about 3.7 W.
+
+**The supply on this board does not cover the radio.** `LMR36506` is a 0.6 A part and the radio needs 0.8 to 1.1 A at 5 V. The radio board needs its own larger converter for the amplifier.
 
 ## Ethernet termination
 TI's PoDL reference design [TIDA-020060](https://www.ti.com/tool/TIDA-020060) puts the common-mode termination on the cable side of the DC-blocking capacitors, with two 1k resistors into one shared 4.7 nF capacitor. On a 25.2 V rail that pair of resistors draws 12.6 mA continuously and each one dissipates 0.16 W.

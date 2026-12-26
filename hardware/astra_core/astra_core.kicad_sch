@@ -2916,7 +2916,7 @@
 		)
 		(uuid "add19771-7667-51d4-be97-a6707b279a30")
 	)
-	(text "Use a resistor here to bring the powered\nboard to the 3 W class 5 limit"
+	(text "82R 15 W here stands in for the 1 W radio:\nabout 0.28 A in total at 18 V, 0.33 A at 22.2 V"
 		(exclude_from_sim no)
 		(at 220.98 257.81 0)
 		(effects
@@ -2927,7 +2927,7 @@
 		)
 		(uuid "03189bd5-73ea-548b-a476-c92311be04cd")
 	)
-	(text "Limit = 12 / 30.1k = 0.40 A, automatic retry. Default thresholds: on above\n14.9 V, off above 32.6 V. 47k gives about 1.5 V at 0.4 A.\nPSE_EN: leave the pin open to enable, pull low (open drain) to cycle power.\nRTN is tied to GND, so the eFuse has no reverse-battery protection.\nThe keyed XT30 is what prevents a reversed battery."
+	(text "Limit = 12 / 26.7k = 0.45 A for a 1 W radio, automatic retry.\nDefault thresholds: on above 14.9 V, off above 32.6 V. 47k gives about 1.7 V at 0.45 A.\nPSE_EN: leave the pin open to enable, pull low (open drain) to cycle power.\nRTN is tied to GND, so the eFuse has no reverse-battery protection.\nThe keyed XT30 is what prevents a reversed battery."
 		(exclude_from_sim no)
 		(at 325.12 95.25 0)
 		(effects
@@ -2974,7 +2974,7 @@
 		)
 		(uuid "64fc65f7-8c40-57a6-91ac-8594ac2edd6d")
 	)
-	(text "PoDL source: current-limited switch, 0.4 A"
+	(text "PoDL source: current-limited switch, 0.45 A"
 		(exclude_from_sim no)
 		(at 206.5 29.5 0)
 		(effects
@@ -7917,7 +7917,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "30.1k 1%"
+		(property "Value" "26.7k 1%"
 			(at 220.98 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
