@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "astra_core")(type "KiCad")(uri "${KIPRJMOD}/astra_core.kicad_sym")(options "")(descr "PHY, eFuse, PoDL inductor and regulators"))
+)
