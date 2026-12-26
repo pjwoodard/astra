@@ -1,94 +1,120 @@
-# astra_radio, revision 2
+# astra_radio, revision 3
 
-Radio for the Astra avionics set. It carries control, telemetry and video over Wi-Fi HaLow (802.11ah, Wi-Fi in the 900 MHz band) and connects with one cable that carries 100BASE-T1 data and 28 V power.
+Radio for the Astra avionics set. It has two radios on one board and one cable to the flight computer, which carries 100BASE-T1 data and 28 V power.
+
+- **Control and telemetry:** a frequency hopping radio at 902 to 928 MHz.
+- **Video:** a 5 GHz Wi-Fi radio that sends raw packets and changes channel many times a second.
 
 **Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been simulated or measured, and there is no layout.**
 
-`astra_radio.kicad_pcb` and the older sheets (`mcu`, `mcu_io`, `mcu_power`, `connectors`, `power_connectors`, `power_generation`, `sensing_rf`) belong to the ESP32-C3 revision and are not part of this one. That revision's root sheet is in the history at commit `08c39b8`.
+`astra_radio.kicad_pcb` and the older sheets (`mcu`, `mcu_io`, `mcu_power`, `connectors`, `power_connectors`, `power_generation`, `sensing_rf`) belong to the ESP32-C3 revision and are not part of this one.
 
-An earlier version of revision 2 used an LR1121 with a 1 W amplifier. It could not carry video. It is in the history at commit `55432fc`.
+The Wi-Fi HaLow version of this board is in the history at commit `406c439`. To get it back: `git checkout 406c439 -- hardware/astra_radio`.
 
-Open `astra_radio.kicad_pro` in KiCad 10. The choke and PoDL inductor footprints come from `../blocks`, along with the shared processor, Ethernet and PoDL circuits. See [its README](../blocks/README.md).
+Open `astra_radio.kicad_pro` in KiCad 10. The processor, Ethernet and PoDL circuits are the shared blocks. See [their README](../blocks/README.md).
 
 ## Parts
 
 | Job | Part | Why |
 |---|---|---|
-| Radio | Morse Micro `MM8108-MF15457` | Complete FCC-approved module with its own amplifier and one 50 ohm antenna port, 11 x 10 mm |
-| Processor | `STM32H563RIT6` | Shared block. Talks to the module over 4-bit SDIO |
-| Ethernet and PoDL | `DP83TC814SRHARQ1`, `LPD5030-223` | Shared blocks. The flight computer uses the same line block |
-| 5 V | `LMR36510ADDAR`, 65 V and 1 A | Runs from the cable or `J3` |
-| 3.3 V | `TLV1117LV33DCYR`, 1 A | Runs from the 5 V rail or USB |
+| Control radio | Ebyte `E80-900M2213S` (LR1121) and Skyworks `SE2435L` | Changes frequency in firmware, on the processor. Up to 1 W |
+| Video radio | B-Link `BL-M8812EU2` (RTL8812EU) | 5.15 to 5.85 GHz, 27 to 29 dBm at low data rates. An open driver sends raw packets and changes channel quickly |
+| Video processor | Luckfox `Core1106` (RV1106) | Small Linux module with the USB host the Wi-Fi module needs |
+| Main processor | `STM32H563RIT6` | Shared block. Runs the control radio and the Ethernet cable |
+| Control supply | `LMR36520ADDAR` at 4.16 V, then `LD39050PU33R` | Runs from the cable or `J3` |
+| Video supply | `LMR36520ADDAR` at 5 V, two `TPS2553` switches | Separate, with a current limit for each module |
 
-Every part has an exact part number in the schematic (`MPN` and `Manufacturer` fields). [astra_radio_bom.csv](astra_radio_bom.csv) is the parts list for a shop, with the stock seen on 2026-12-26.
+[astra_radio_bom.csv](astra_radio_bom.csv) is the parts list for a shop.
 
-## Speed and range
+## What each radio can do
 
-| Channel | Rate on air | Sensitivity | Power out | Calculated range |
-|---|---|---|---|---|
-| 8 MHz | 20 Mb/s | -87 dBm | 22 dBm | 1.3 km |
-| 8 MHz | 9.8 Mb/s | -93 dBm | 22 dBm | 2.6 km |
-| 4 MHz | 4.5 Mb/s | -97 dBm | 22.5 dBm | 4.4 km |
+| | Control | Video |
+|---|---|---|
+| Bands | 902 to 928 MHz | 5.15 to 5.25 and 5.725 to 5.85 GHz |
+| Hopping | Every packet, 50 or more channels | Every 10 to 50 ms, about nine 20 MHz channels |
+| Time to change channel | Set by the LR1121 and firmware | About 2 ms (measured by the driver's authors on other computers) |
+| Data | Tens to hundreds of kb/s | About 7 to 10 Mb/s (estimated) |
 
-Sensitivity and power are typical values from the datasheet (v4). The range is free space with 0 dBi antennas and 15 dB in reserve. It is a calculation, not a measurement, and real results can be much shorter. Expect a bit over half the on-air rate as usable data.
+- The video radio is not a per-packet hopper like ExpressLRS. It is a Wi-Fi chip changing channel on a schedule both ends know. In the driver authors' test, hopping over four channels with one of them jammed still delivered about 95% of the slots that a fixed channel lost entirely. See [devourer](https://github.com/OpenIPC/devourer).
+- **That driver has not been shown on this Linux module.** Test it on the bench before layout.
+- The LR1121 module also has a 2.4 GHz port on its own connector, up to 13 dBm. This board does not route it.
+- 5.25 to 5.725 GHz is left out. Radar detection there means listening for 60 seconds before using a channel, which does not suit hopping. 5.925 GHz and above is not allowed on drones in the US.
 
-Morse Micro measured 24 to 30 Mb/s of UDP with this chip on SDIO, using an STM32U5 against a Linux access point (MM-IoT-SDK 2.15).
+## US rules, as read on 2026-12-22
 
-- The camera has to lower its bit rate when the link slows down.
-- Send control and telemetry ahead of video in the queue. They share one radio link.
-- For the first flights, keep control on an ExpressLRS receiver (`J41` on the flight computer).
-- USB on this board is full speed, 12 Mb/s, which is tight for video on the ground. A HaLowLink 2 has real Ethernet and avoids that.
+This is a reading of the rules, not legal advice.
+
+- **Control:** 47 CFR 15.247 allows 1 W when hopping over at least 50 channels at 902 to 928 MHz, at most 0.4 s on each.
+- **Video at 5.725 to 5.85 GHz:** true hopping channels are limited to 1 MHz wide, which is too narrow. A 20 MHz signal qualifies as wideband digital modulation instead, up to 1 W total. I found no rule against changing channels.
+- **Video at 5.15 to 5.25 GHz:** 15.407 limits a client device to 250 mW.
+- **Home-built units:** 15.23 allows up to five for personal use without authorization, built to meet the limits as best you can.
 
 ## Power
 
-- About 2.5 W while transmitting video, or 0.09 A from the 28 V link (estimated from datasheet currents). The flight computer's port allows 0.45 A.
-- `J3` takes 12 to 28 V for ground use without a flight computer.
-- USB runs the whole board, radio included, if the port supplies at least 0.6 A.
+One cable is enough, and the flight computer does not change. This is an estimate from datasheets, so measure it.
+
+| | At 28 V |
+|---|---|
+| Average, about 7.4 W | 0.26 A |
+| Peak | 0.33 to 0.39 A |
+| Guaranteed by the flight computer port | 0.41 A |
+
+It holds only with two firmware limits while on cable power:
+
+1. **One Wi-Fi transmit chain.** Two chains draw up to 1.5 A at 5 V, and the current limit cuts them off.
+2. **Control radio capped at 250 mW.**
+
+If it turns out too tight, `J3` takes 12 to 28 V from the battery. It is rated 1 A, so use 16 V or more for full power on both radios. USB-C runs the processor and Ethernet only.
+
+## If video or Linux crashes
+
+The control radio, main processor and Ethernet do not depend on the video side. They have their own supply, and Linux never touches the control radio. The main processor can reset Linux, or cut power to Linux and the Wi-Fi module separately. Both switches are off until the processor turns them on.
+
+A short on the video side is limited by its switches. A failed video converter could still pull down the shared 28 V input.
+
+## Camera
+
+Connect the camera to the flight computer's Ethernet camera port, not to this board. Video then reaches the radio over the same cable as everything else, for about 1 to 2 ms of extra delay (estimated). The camera has to encode its own video.
+
+The Linux module does have camera pins. They are not brought out, because a camera there would need a second cable to the radio.
+
+## Interference between the two radios
+
+- Harmonics of 902 to 928 MHz miss both video bands. The 5th is 4.51 to 4.64 GHz and the 6th is 5.41 to 5.57 GHz.
+- Each 900 MHz output has a low-pass filter.
+- Keep the 900 MHz and 5 GHz antennas about 15 cm apart where the frame allows.
 
 ## Processor pins
 
 | Function | Pins |
 |---|---|
-| Module SDIO (SDMMC1) | PC8 to PC11 data 0 to 3, PC12 clock, PD2 command |
-| Module control | PB8 reset, PB0 wake, PB1 busy |
-| USB | PA11, PA12, PA3 VBUS sense |
-| Sensing | PC3 5 V rail, PC0 input, PC2 PoDL |
-| Radio LED | PB14 |
-| Ethernet data | PA1 clock, PA5 TX_EN, PA7 CRS_DV, PB12 and PB15 TXD, PC4 and PC5 RXD |
-| Ethernet control | PA2 MDIO, PC1 MDC, PC6 reset, PC7 interrupt, PB5 1588 pulse |
-| Debug | PA13, PA14, PB3, PB6 TX and PB7 RX, on the STDC14 pinout |
-| Status LED | PB10 |
+| LR1121 SPI3 | PC10 SCK, PC11 MISO, PC12 MOSI, PA15 CS |
+| LR1121 control | PD2 busy, PB8 interrupt, PC9 reset |
+| Amplifier | PA8 CSD, PA9 CPS, PA10 antenna select, PB1 reads CTX |
+| Linux SPI2, processor is the slave | PB13 SCK, PC3 MOSI, PC2 MISO, PA3 CS, PC8 ready |
+| Linux and Wi-Fi power | PC13 and PC14 enable, PB2 and PB4 fault, PC15 Linux reset |
+| USB | PA11, PA12, PA6 VBUS sense |
+| Sensing | PA0 4.16 V rail, PB0 amplifier temperature, PC0 input, PA4 PoDL |
+| Control link LED | PB14 |
 
-Drive the module's reset and wake pins push-pull. Its datasheet says open-drain outputs cause incorrect behavior.
+Keep MISO on PC2. On PB14 the processor's output is too slow for this link (33 ns against 11.5 ns, and 6 MHz against 43 MHz). Keep PC2 off while Linux has no power.
 
-## Firmware
+The module's DIO7 turns the 900 MHz amplifier on, so firmware must add it to the LR1121's RF switch table for transmit.
 
-- Morse Micro's STM32 software (MM-IoT-SDK) supports the STM32U5 best and the STM32H7 less well. **It has to be ported to this STM32H563.** Morse Micro has published the source.
-- One end of a HaLow link is the access point and the other is the station. Station mode is the mature one, so use it on the aircraft.
-- Access point mode is still an alpha in SDK 2.15. A [HaLowLink 2](https://www.morsemicro.com/2026/01/08/morse-micro-announces-general-availability-of-halowlink-2/) at the ground end runs Linux and avoids it.
-- The bridge between Ethernet and HaLow needs 4-address frames, which Morse Micro says the SDK supports.
+## Loading software on the Linux module
 
-## Tests
-
-Before any layout, test the radio link itself with two HaLowLink 2 boxes and an Ethernet camera. They use the same chip. Measure the range and the video delay where you will fly.
-
-Then two of these boards test the rest, with no flight computer:
-
-1. **Each board alone.** Power it from USB. Check 3.3 V and load firmware.
-2. **Ethernet.** Fit jumper `JP201` on one board only, join the `J2` connectors with a twisted pair, pin 1 to pin 1, and run both from USB. Count errors for an hour.
-3. **Power on the pair.** Remove both USB cables. With the supply off, connect it to `J6` of one board, then turn it on at 28 V, limited to 0.4 A. The other board should start from the cable. Repeat the error count, reading it through the debug connector.
-4. **Radio link.** Fit an antenna or a 50 ohm load first. Connect one board to a HaLowLink 2 as its station.
-5. **Everything at once.** Send full-rate data over the radio while counting Ethernet errors.
-
-Use `J6` at one end only. This does not test the flight computer's 28 V boost or its `podl_source` switch, because the bench supply replaces both.
+Plug a computer into `J21`. That switches the module's only USB port from the Wi-Fi module to the computer. For the first load, fit a jumper on `J23` and turn the board on. `J22` is the serial console.
 
 ## Check before layout
 
-1. **Range test.** Finish it first. It decides whether this module is the right one.
-2. **Module supply.** On 2026-12-26 DigiKey had none (12 week lead time). Mouser had 433 on order, due from 2027-01-01.
-3. **Module footprint.** Drawn from the datasheet's figures 1, 11 and 12. Compare it with a real part.
-4. **Antenna.** The module has one port, so there is one antenna. The FCC approval covers the antenna types on the grant (`2A74O-737B5B`). Check it before choosing one.
-5. **Antenna line.** The 100 pF and 100 nH at the connector drain static and are not in the datasheet circuit.
-6. **Heat.** The 3.3 V regulator gives off about 0.5 W. Give its tab copper.
-7. **Scarce parts.** Check these again before ordering boards: `STM32H563RIT6` (65 at Newark, none at DigiKey or Mouser), `DP83TC814SRHARQ1` (474 at Mouser) and `LMR36510ADDAR` (507 at DigiKey).
-8. **Surge diodes.** `D4` and `D302` must be the bidirectional `SMAJ30CA`. A plain `SMAJ30A` would be fitted backwards here and short the supply.
+1. **Video hopping on the bench**, with a Luckfox RV1106 board and the real Wi-Fi modules.
+2. **Wi-Fi module current** with one transmit chain, and the whole 28 V budget.
+3. **SPI link speed** between the Linux module and the processor. It has to carry the full video rate.
+4. **Control radio antenna path.** Ebyte's manual lists both a connector and pad 15. Confirm parts ship with the signal on pad 15.
+5. **Amplifier layout.** Matching values come from Skyworks' 915 MHz evaluation board and depend on its layout.
+6. **Flat cable to the Wi-Fi module.** The wrong cable type reverses the pins and puts 5 V on ground.
+7. **Heat.** The Wi-Fi module must not go through a reflow oven and needs a thermal pad to the case. The 900 MHz amplifier needs vias to the case.
+8. **Linux module footprint.** `Core1106-SMT` is the maker's own file. Compare it with a real part.
+9. **Scarce parts:** `STM32H563RIT6`, `DP83TC814SRHARQ1`, `LMR36520ADDAR` and `E80-900M2213S`.
+
+For the first flights, keep control on an ExpressLRS receiver (`J41` on the flight computer).
