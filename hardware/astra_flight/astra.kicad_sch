@@ -519,7 +519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ccd8de5-2430-5715-9323-3de80ff7114e")
-		(property "Reference" "#PWR222"
+		(property "Reference" "#PWR198"
 			(at 342.9 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -578,7 +578,7 @@
 		(instances
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR222")
+					(reference "#PWR198")
 					(unit 1)
 				)
 			)
@@ -595,7 +595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c367579-61be-5c48-bd9f-5cb013eac99c")
-		(property "Reference" "#PWR221"
+		(property "Reference" "#PWR197"
 			(at 309.88 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -654,7 +654,7 @@
 		(instances
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR221")
+					(reference "#PWR197")
 					(unit 1)
 				)
 			)
@@ -671,7 +671,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a30ec4e9-a6a1-5043-b693-35d22f98233c")
-		(property "Reference" "#PWR219"
+		(property "Reference" "#PWR195"
 			(at 243.84 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -730,7 +730,7 @@
 		(instances
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR219")
+					(reference "#PWR195")
 					(unit 1)
 				)
 			)
@@ -747,7 +747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d87a85fd-03ed-5f97-ad4f-96e6b715a518")
-		(property "Reference" "#PWR220"
+		(property "Reference" "#PWR196"
 			(at 276.86 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -806,7 +806,7 @@
 		(instances
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR220")
+					(reference "#PWR196")
 					(unit 1)
 				)
 			)

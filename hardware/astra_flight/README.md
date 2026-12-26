@@ -6,7 +6,7 @@ Flight computer for the Astra avionics set. It holds the processor, the Ethernet
 
 `astra.kicad_pcb` is still the revision 1 board and does not match this schematic. Revision 1's schematic is on `main`.
 
-Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and PoDL inductor footprints come from `../astra_core`.
+Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and PoDL inductor footprints come from `../blocks`, along with the shared circuit for the two PoDL ports. See [its README](../blocks/README.md).
 
 ## Sheets
 

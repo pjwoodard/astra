@@ -4028,7 +4028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Astra_Core:L_CommonModeChoke_TDK_ACT1210L"
+		(property "Footprint" "Astra_Blocks:L_CommonModeChoke_TDK_ACT1210L"
 			(at 256.54 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -4695,7 +4695,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Astra_Core:L_CommonModeChoke_TDK_ACT1210L"
+		(property "Footprint" "Astra_Blocks:L_CommonModeChoke_TDK_ACT1210L"
 			(at 58.42 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5974,7 +5974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Astra_Core:L_CommonModeChoke_TDK_ACT1210L"
+		(property "Footprint" "Astra_Blocks:L_CommonModeChoke_TDK_ACT1210L"
 			(at 256.54 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6062,7 +6062,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Astra_Core:L_CommonModeChoke_TDK_ACT1210L"
+		(property "Footprint" "Astra_Blocks:L_CommonModeChoke_TDK_ACT1210L"
 			(at 58.42 53.34 0)
 			(hide yes)
 			(show_name no)

@@ -6,7 +6,7 @@ Long-range radio for the Astra avionics set. It transmits up to 1 W in the 902 t
 
 `astra_radio.kicad_pcb` and the older sheets (`mcu`, `mcu_io`, `mcu_power`, `connectors`, `power_connectors`, `power_generation`, `sensing_rf`) belong to the ESP32-C3 revision and are not part of this one.
 
-Open `astra_radio.kicad_pro` in KiCad 10. The choke and PoDL inductor footprints come from `../astra_core`.
+Open `astra_radio.kicad_pro` in KiCad 10. The choke and PoDL inductor footprints come from `../blocks`, along with the shared processor, Ethernet and PoDL circuits. See [its README](../blocks/README.md).
 
 ## Parts
 
@@ -14,8 +14,8 @@ Open `astra_radio.kicad_pro` in KiCad 10. The choke and PoDL inductor footprints
 |---|---|---|
 | Radio | Ebyte `E80-900M2213S`, an LR1121 module | 850 to 930 MHz matching, TCXO and RF switch are already on it, behind one 50 ohm port |
 | Amplifier | Skyworks `SE2435L` | 1 W transmit amplifier, receive amplifier and two antenna ports in one part |
-| Processor | `STM32H563RIT6` | Same as `astra_core` |
-| Ethernet and PoDL | `DP83TC812RRHARQ1`, `LPD5030-223` | Copied from `astra_core` |
+| Processor | `STM32H563RIT6` | Shared block, also in `astra_core` |
+| Ethernet and PoDL | `DP83TC812RRHARQ1`, `LPD5030-223` | Shared blocks, also in `astra_core` |
 | Amplifier supply | `LMR36520`, 4.16 V | The amplifier allows 4.8 V |
 | 3.3 V | `LD39050PU33R` | Runs from the 4.2 V rail or USB |
 

@@ -2,7 +2,7 @@
 
 **Status: first draft (rev 0.1).** It passes KiCad's electrical rules check. Nobody has reviewed it, there is no layout, and nothing has been built.
 
-`core_node.kicad_sch` is the block that every Astra module except the flight computer reuses: processor, 100BASE-T1 PHY and PoDL coupling. `core_supply.kicad_sch` is its 5 V and 3.3 V supply. The root sheet wraps both in a small board for proving the link before any module is laid out.
+The processor, Ethernet PHY, PoDL line and PoDL source are shared blocks from [`../blocks`](../blocks/README.md). The radio and the flight computer load the same files, so this board tests the circuits they use. `core_node.kicad_sch` wires three of them together, and the source sits on the root sheet. `core_supply.kicad_sch` is the 5 V and 3.3 V supply for this board only.
 
 ## How the test works
 Build two identical boards and join them with one 2-wire cable.
@@ -10,7 +10,7 @@ Build two identical boards and join them with one 2-wire cable.
 - **Source end:** connect 28 V to `J2`, the PoDL voltage the flight computer makes. A bench supply is easiest. A 6S battery also works, but 3S and 4S do not: the eFuse needs 15.75 V at worst to turn on. Its eFuse feeds the cable through the PoDL inductor.
 - **Powered end:** no supply. It runs from the cable.
 - **There is no role jumper.** Each eFuse turns on only when its own input is present, and it blocks reverse current.
-- **Fit `JP1` on one board only.** It makes that end the 100BASE-T1 leader.
+- **Fit `JP201` on one board only.** It makes that end the 100BASE-T1 leader.
 - **`J4`** takes a load resistor. Use 120 ohm, 10 W to stand in for the 1 W radio: about 0.28 A in total at 28 V.
 
 Pass when the link runs without errors for an hour at full load, with an ESC running from the same battery.
@@ -68,13 +68,13 @@ Checked 2026-12-26. Stock moves, and some of these pages were stored copies, so 
 | `DP83TC814SRHARQ1` | Mouser, as listed by Findchips | 474 |
 | `DP83TC814SRHARQ1` | DigiKey | 0, with 2,407 expected 2026-12-28 |
 
-TI lists the `DP83TC814` as pin-for-pin compatible. It drops only the TC-10 sleep and wake feature, which we don't use. Its pins 8 and 10 must float, so leave off `R8` (WAKE) and `R9` (INH) when fitting it. The RMII leader straps are the same.
+TI lists the `DP83TC814` as pin-for-pin compatible. It drops only the TC-10 sleep and wake feature, which we don't use. Its pins 8 and 10 must float, so leave off `R204` (WAKE) and `R205` (INH) when fitting it. The RMII leader straps are the same.
 
 ## Check before layout
 1. **Pin functions:** confirm the STM32 pin map in CubeMX.
 2. **Input filter:** the corner is an estimate. Check it against the ESC switching frequency.
 3. **Reverse battery:** only the keyed XT30 protects against it. The eFuse's own protection is off because its `RTN` pin is tied to ground.
-4. **Choke layout:** TI says to keep all metal out from under `FL1`.
+4. **Choke layout:** TI says to keep all metal out from under `FL301`.
 5. **No isolation:** both ends share ground through the cable. The ESC still needs its isolated supply, which this board does not test.
 
-`Astra_Core.pretty` holds the footprints for `FL1` and `L1`, drawn from the TDK and Coilcraft land patterns. Compare them with the real parts before ordering boards.
+`../blocks/Astra_Blocks.pretty` holds the footprints for `FL301` and `L301`, drawn from the TDK and Coilcraft land patterns. Compare them with the real parts before ordering boards.
