@@ -1,0 +1,45 @@
+Send multicast data at a chosen speed
+
+Lets a video link send unacknowledged multicast at one MCS, set at
+/sys/module/morse/parameters/fixed_mcast_mcs. Applies to morse_driver mm8108-2.3.1.
+
+diff --git a/rc.c b/rc.c
+index 19b31dd..85c76f8 100644
+--- a/rc.c
++++ b/rc.c
+@@ -42,6 +42,12 @@ static int fixed_guard __read_mostly;
+ module_param(fixed_guard, int, 0644);
+ MODULE_PARM_DESC(fixed_guard, "Fixed guard interval (only used when enable_fixed_rate is on)");
+ 
++/* Send multicast data at one MCS on the full channel width, with one attempt per frame */
++static int fixed_mcast_mcs __read_mostly = -1;
++module_param(fixed_mcast_mcs, int, 0644);
++MODULE_PARM_DESC(fixed_mcast_mcs,
++		 "Fixed MCS (0-9) for multicast data, not broadcast (-1 to disable)");
++
+ #define MORSE_RC_MMRC_BW_TO_FLAGS(X)				\
+ 	(((X) == MMRC_BW_1MHZ) ? MORSE_SKB_RATE_FLAGS_1MHZ :	\
+ 	((X) == MMRC_BW_2MHZ) ? MORSE_SKB_RATE_FLAGS_2MHZ :	\
+@@ -726,6 +732,22 @@ void morse_rc_sta_fill_tx_rates(struct morse *mors,
+ 	memset(&info->status.rates, 0, sizeof(info->status.rates));
+ 	morse_rc_sta_fill_basic_rates(tx_info, info, tx_bw);
+ 
++	/* Unlike multicast rate control, this needs no associated station, so it also works in
++	 * ad-hoc mode. Broadcast (ARP, DHCP) keeps the basic rate.
++	 */
++	if (fixed_mcast_mcs >= 0 && fixed_mcast_mcs <= 9 &&
++	    ieee80211_is_data(hdr->frame_control) &&
++	    is_multicast_ether_addr(da) && !is_broadcast_ether_addr(da)) {
++		int bw_mhz = mors->custom_configs.channel_info.op_bw_mhz;
++
++		morse_rc_sta_fill_basic_rates(tx_info, info, bw_mhz);
++		morse_ratecode_mcs_index_set(&tx_info->rates[0].morse_ratecode, fixed_mcast_mcs);
++		tx_info->rates[0].count = 1;
++		info->control.rates[0].idx = fixed_mcast_mcs;
++		info->control.rates[0].count = 1;
++		return;
++	}
++
+ 	if ((is_broadcast_ether_addr(da) || is_multicast_ether_addr(da)) &&
+ 	    mors_vif->enable_multicast_rate_control &&
+ 	    mors_vif->mcast_tx_rate_throughput) {
