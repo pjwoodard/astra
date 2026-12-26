@@ -295,17 +295,6 @@
 		)
 		(uuid "287467c3-667f-508b-bf2b-256df282e06d")
 	)
-	(text "Draft. Open before layout:\n1. LAN9374: strap values, core current and supply sequencing need the full datasheet (Microchip login).\n2. 28 V boost: check the loop with TI's calculator, then measure ripple on the data pairs.\n3. Clearance and case: the radio and air data ports carry 28 V at up to 0.45 A."
-		(exclude_from_sim no)
-		(at 25.4 218.44 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-			)
-			(justify left top)
-		)
-		(uuid "42a60be3-9bc9-5b8c-88d7-4e9d2e7ed95d")
-	)
 	(text "4 x GH 2-pin, data only\nESC1 to 4 = switch ports 1, 2, 4, 6"
 		(exclude_from_sim no)
 		(at 157.4 139.54 0)
@@ -317,6 +306,17 @@
 		)
 		(uuid "90f5edfc-de5c-524e-b9d6-43fd14a78be8")
 	)
+	(text "Draft. Open before layout:\n1. LAN9374: strap values, core current and supply sequencing need the full datasheet (Microchip login).\n2. 28 V boost: check the loop with TI's calculator, then measure ripple on the data pairs.\n3. Clearance and case: the radio and air data ports carry 28 V at up to 0.45 A.\n4. Starter ESC cable: meter it before plugging in, ground on pin 8 and battery on pin 7."
+		(exclude_from_sim no)
+		(at 152.4 210.82 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "d2ac172b-fe00-5750-8ee4-badaaeaf1c6b")
+	)
 	(text "2 x GH 2-pin, data and 28 V\nRadio = switch port 5\nAir data = switch port 3"
 		(exclude_from_sim no)
 		(at 284.4 139.54 0)
@@ -327,6 +327,17 @@
 			(justify left top)
 		)
 		(uuid "e2777a01-3a3c-5839-bd48-87768a650765")
+	)
+	(text "4 x DShot for a stock 4-in-1 ESC\nCRSF receiver"
+		(exclude_from_sim no)
+		(at 30.4 223.36 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "e339666d-3d75-5440-8aff-dcd04263d346")
 	)
 	(text "Boxes are the schematic sheets. Nets that cross sheets are global labels, so the boxes have no pins."
 		(exclude_from_sim no)
@@ -351,8 +362,8 @@
 		(uuid "fe4c793b-9465-5ab7-aada-27550e068013")
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 307.34 243.84 0)
+		(lib_id "power:GND")
+		(at 274.32 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -361,30 +372,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "070904ca-8e48-558b-9cd7-f7a9476de76e")
-		(property "Reference" "H3"
-			(at 309.88 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 309.88 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 307.34 243.84 0)
+		(property "Reference" "#PWR204"
+			(at 276.86 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -392,11 +381,31 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 274.32 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 243.84 0)
+			(at 274.32 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -404,11 +413,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Description" ""
-			(at 307.34 243.84 0)
+			(at 274.32 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -423,7 +431,83 @@
 		(instances
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "H3")
+					(reference "#PWR204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 307.34 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42b789c9-2dbd-5885-bc9c-dcc711715a3f")
+		(property "Reference" "#PWR205"
+			(at 309.88 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 307.34 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 307.34 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 307.34 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "617b0bc5-fa1b-5a1a-b512-2c1a2af0f2aa")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
+					(reference "#PWR205")
 					(unit 1)
 				)
 			)
@@ -439,7 +523,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "42b789c9-2dbd-5885-bc9c-dcc711715a3f")
+		(uuid "5ccd8de5-2430-5715-9323-3de80ff7114e")
 		(property "Reference" "H4"
 			(at 342.9 241.3 0)
 			(show_name no)
@@ -497,7 +581,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "617b0bc5-fa1b-5a1a-b512-2c1a2af0f2aa")
+			(uuid "e6de824a-cdb9-5132-a1dc-880b6cbe14b6")
 		)
 		(instances
 			(project "astra"
@@ -509,84 +593,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 340.36 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5ccd8de5-2430-5715-9323-3de80ff7114e")
-		(property "Reference" "#PWR198"
-			(at 342.9 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 340.36 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 340.36 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e6de824a-cdb9-5132-a1dc-880b6cbe14b6")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR198")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 307.34 246.38 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 307.34 243.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -595,8 +603,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c367579-61be-5c48-bd9f-5cb013eac99c")
-		(property "Reference" "#PWR197"
-			(at 309.88 245.11 0)
+		(property "Reference" "H3"
+			(at 309.88 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 309.88 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 307.34 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -604,31 +634,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "GND"
-			(at 307.34 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 307.34 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 246.38 0)
+			(at 307.34 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -636,10 +646,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" ""
-			(at 307.34 246.38 0)
+			(at 307.34 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -654,238 +665,7 @@
 		(instances
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR197")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 241.3 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a30ec4e9-a6a1-5043-b693-35d22f98233c")
-		(property "Reference" "#PWR195"
-			(at 243.84 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 241.3 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 241.3 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 241.3 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "42dc0130-79fa-5b75-bb9a-d1eecedde966")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR195")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 274.32 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d87a85fd-03ed-5f97-ad4f-96e6b715a518")
-		(property "Reference" "#PWR196"
-			(at 276.86 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 274.32 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 274.32 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 274.32 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 274.32 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ada4248-9f74-5836-b687-820c201ea505")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "#PWR196")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 274.32 243.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "da4ba62e-7376-55df-ae28-03c05746ab7b")
-		(property "Reference" "H2"
-			(at 276.86 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 276.86 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 274.32 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 274.32 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 274.32 243.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd802967-a67b-5711-83a4-53b01fe97e91")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
-					(reference "H2")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -901,7 +681,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e339666d-3d75-5440-8aff-dcd04263d346")
+		(uuid "a30ec4e9-a6a1-5043-b693-35d22f98233c")
 		(property "Reference" "H1"
 			(at 243.84 241.3 0)
 			(show_name no)
@@ -959,13 +739,289 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2ac172b-fe00-5750-8ee4-badaaeaf1c6b")
+			(uuid "42dc0130-79fa-5b75-bb9a-d1eecedde966")
 		)
 		(instances
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
 					(reference "H1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 274.32 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d87a85fd-03ed-5f97-ad4f-96e6b715a518")
+		(property "Reference" "H2"
+			(at 276.86 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 276.86 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 274.32 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 274.32 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ada4248-9f74-5836-b687-820c201ea505")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 241.3 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da4ba62e-7376-55df-ae28-03c05746ab7b")
+		(property "Reference" "#PWR203"
+			(at 243.84 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd802967-a67b-5711-83a4-53b01fe97e91")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
+					(reference "#PWR203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 340.36 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc7c7c24-46b6-57fc-afc7-6b2aa5ad2c46")
+		(property "Reference" "#PWR206"
+			(at 342.9 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "547eb39f-a8df-515f-9741-68c903e96594")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
+					(reference "#PWR206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 213.36)
+		(size 101.6 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "42a60be3-9bc9-5b8c-88d7-4e9d2e7ed95d")
+		(property "Sheetname" "Starter quad"
+			(at 25.4 212.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "flight_starter.kicad_sch"
+			(at 25.4 259.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8"
+					(page "8")
 				)
 			)
 		)

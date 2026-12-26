@@ -18,6 +18,7 @@ Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and 
 | `flight_ports_esc` | Four data-only ESC ports |
 | `flight_ports_podl` | Radio and air data ports, with 28 V on the pair |
 | `flight_sensors` | ICM-42688-P, BMI088, LPS22DF, GPS and compass, CAN |
+| `flight_starter` | Four DShot outputs and a receiver input, for the starter quad |
 
 ## Ports
 
@@ -31,6 +32,24 @@ Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and 
 | J7 | Air data | 3 | 28 V, limited to 0.45 A |
 
 All six are JST GH 2-pin. Pin 1 is positive for both data and power. The switch's second RMII/RGMII port is unused.
+
+## Flying it on the starter quad
+
+`J40` drives a stock 4-in-1 ESC and `J41` takes an ExpressLRS receiver, so this board can fly before the Astra ESCs and radio exist. Leave both off once they do.
+
+| Pin | J40, JST SH 8-pin |
+|---|---|
+| 1 | ESC telemetry in |
+| 2 | Current sensor in |
+| 3 to 6 | Motor 4, 3, 2, 1 |
+| 7 | Battery, not connected on this board |
+| 8 | Ground |
+
+- **Check the cable first.** The order matches the SpeedyBee F405 V4 stack, worked out from the photos in its manual. With the ESC powered and nothing plugged in at this end, confirm ground on pin 8 and pack voltage on pin 7. A reversed cable puts pack voltage on the current sensor input.
+- **Power:** this board still needs its own lead from the pack. The ESC cable does not power it.
+- **Current sensor:** about 40 mV per amp on the SpeedyBee BLS 55A, so the reading tops out near 80 A in total. That ESC sends no telemetry.
+- **J41**, JST GH 4-pin: 5 V, TX out, RX in, ground. The rail is about 4.6 V, so check that the receiver accepts it.
+- **No video overlay port.** PE0 and PE1 (UART8) are free if you want one for the goggles.
 
 ## Power
 
@@ -67,10 +86,12 @@ The board takes 9 to 25.2 V from the pack, tapped ahead of the ESCs. The PoDL eF
 | CAN, FDCAN1 | PD0 RX, PD1 TX |
 | USB | PA11, PA12, PA9 VBUS sense |
 | Debug | PA13, PA14, PB3, PD8 and PD9 serial |
-| PoDL radio | PE9 enable, PE11 fault, PA3 current |
+| PoDL radio | PD15 enable, PB2 fault, PA3 current |
 | PoDL air data | PE10 enable, PE12 fault, PA0 current |
 | Boost good, battery voltage | PE15, PC0 |
-| LEDs | PE13 status, PE14 error |
+| LEDs | PD3 status, PD4 error |
+| Starter ESC, TIM1 | PE9, PE11, PE13, PE14 for motors 1 to 4, PB1 current, PA8 telemetry (UART7) |
+| Receiver, USART2 | PD5 TX, PD6 RX |
 
 PC8 to PC12 and PD2 are free for an SD card logger.
 
