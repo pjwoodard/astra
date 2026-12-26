@@ -662,7 +662,7 @@
 		)
 		(uuid "a5005a0b-b0ce-503a-8b32-bd06207e2287")
 	)
-	(text "Shared blocks from ../blocks, the same ones astra_core uses. The source needs about 15 V, so it is fed from the 28 V boost and never straight from the pack."
+	(text "Shared blocks from ../blocks. The line block is the same one the radio uses. The source needs about 15 V, so it is fed from the 28 V boost and never straight from the pack."
 		(exclude_from_sim no)
 		(at 20.32 14 0)
 		(effects

@@ -14,8 +14,8 @@ Open `astra_radio.kicad_pro` in KiCad 10. The choke and PoDL inductor footprints
 |---|---|---|
 | Radio | Ebyte `E80-900M2213S`, an LR1121 module | 850 to 930 MHz matching, TCXO and RF switch are already on it, behind one 50 ohm port |
 | Amplifier | Skyworks `SE2435L` | 1 W transmit amplifier, receive amplifier and two antenna ports in one part |
-| Processor | `STM32H563RIT6` | Shared block, also in `astra_core` |
-| Ethernet and PoDL | `DP83TC812RRHARQ1`, `LPD5030-223` | Shared blocks, also in `astra_core` |
+| Processor | `STM32H563RIT6` | Shared block |
+| Ethernet and PoDL | `DP83TC812RRHARQ1`, `LPD5030-223` | Shared blocks. The flight computer uses the same line block |
 | Amplifier supply | `LMR36520`, 4.16 V | The amplifier allows 4.8 V |
 | 3.3 V | `LD39050PU33R` | Runs from the 4.2 V rail or USB |
 
@@ -51,9 +51,24 @@ In the US, FCC rule 15.247 limits this band to 1 W with an antenna of 6 dBi or l
 | USB | PA11, PA12, PA3 VBUS sense |
 | Sensing | PC3 4.2 V rail, PB0 amplifier temperature, PC0 input, PC2 PoDL |
 | Transmit LED | PB14 |
-| Ethernet, debug | Same as `astra_core` |
+| Ethernet data | PA1 clock, PA5 TX_EN, PA7 CRS_DV, PB12 and PB15 TXD, PC4 and PC5 RXD |
+| Ethernet control | PA2 MDIO, PC1 MDC, PC6 reset, PC7 interrupt, PB5 1588 pulse |
+| Debug | PA13, PA14, PB3, PB6 TX and PB7 RX, on the STDC14 pinout |
+| Status LED | PC8 |
 
 The module's DIO7 turns the amplifier on, so firmware must add it to the LR1121's RF switch table for transmit. DIO5 and DIO6 already drive the switch inside the module.
+
+## Proving the link with two radios
+
+Two of these boards test the Ethernet link, the 28 V on the pair and the radio link, with no flight computer. They later become the aircraft radio and the ground station.
+
+1. **Each board alone.** Power it from USB. Check 3.3 V and load firmware. USB does not power the amplifier.
+2. **Ethernet.** Fit jumper `JP201` on one board only, join the `J2` connectors with a twisted pair, pin 1 to pin 1, and run both from USB. Count errors for an hour.
+3. **Power on the pair.** Remove both USB cables. With the supply off, connect it to `J6` of one board, then turn it on at 28 V, limited to 0.4 A. The other board should start from the cable. Repeat the error count, reading it through the debug connector.
+4. **Radio link.** Fit an antenna or a 50 ohm load to every antenna connector. Start at low power, then check the output on a power meter before going up to 1 W.
+5. **Everything at once.** Transmit at 1 W into a load while counting Ethernet errors.
+
+Use `J6` at one end only. This does not test the flight computer's 28 V boost or its `podl_source` switch, because the bench supply replaces both.
 
 ## Check before layout
 

@@ -4740,7 +4740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "067e6905-36d0-5ef0-b9c2-4b90b9431475")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR076"
 			(at 331.47 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -4799,7 +4799,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR075")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -4894,7 +4894,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0afee598-edda-5cf0-8bfc-3507ba265867")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR057"
 			(at 368.3 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4953,7 +4953,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR056")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -4970,7 +4970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1296462c-fe20-50ba-8a11-31face99a99a")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR069"
 			(at 147.32 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -5029,7 +5029,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR068")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -5128,7 +5128,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1896db57-69ce-555b-8126-d09f75a6fa46")
-		(property "Reference" "#FLG067"
+		(property "Reference" "#FLG068"
 			(at 132.08 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -5187,7 +5187,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#FLG067")
+					(reference "#FLG068")
 					(unit 1)
 				)
 			)
@@ -5204,7 +5204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "233eb328-71be-5332-9e4a-a041f87d0909")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR072"
 			(at 195.58 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -5263,7 +5263,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR071")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -5440,7 +5440,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28ccebae-7d99-50e7-8f09-7a87bceb20d2")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR061"
 			(at 261.62 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -5499,7 +5499,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR060")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -5516,7 +5516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2927366d-42ae-5548-b7c0-a1bcc8f04865")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR045"
 			(at 27.94 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5575,7 +5575,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR044")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -5592,7 +5592,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29a27d62-c902-5847-bf49-f546f45ffcb6")
-		(property "Reference" "#FLG074"
+		(property "Reference" "#FLG075"
 			(at 243.84 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -5651,7 +5651,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#FLG074")
+					(reference "#FLG075")
 					(unit 1)
 				)
 			)
@@ -5880,7 +5880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33413270-2e6d-5646-ba9e-6742b6f65d6f")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR065"
 			(at 27.94 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -5939,7 +5939,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR064")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -5956,7 +5956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34418d93-a39d-56cf-bcff-ec5bafe13fee")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR073"
 			(at 200.66 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -6015,7 +6015,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR072")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -6332,7 +6332,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c27875a-1eea-5e41-b87a-6cfe1cae1dbe")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR077"
 			(at 358.14 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -6391,7 +6391,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR076")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -6490,7 +6490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42fa95e5-a28b-594a-ab44-d57f832efccc")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR048"
 			(at 182.88 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6549,7 +6549,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR047")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -6566,7 +6566,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "440b651a-56d9-5c0a-b6c4-f4f873b64323")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR042"
 			(at 73.66 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6625,7 +6625,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR041")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -6806,7 +6806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53fca154-d39a-5c0d-98c4-ef47894bed78")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR063"
 			(at 322.58 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -6865,7 +6865,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR062")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -6964,7 +6964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56a7ae5e-721a-5a11-94ba-6fe54d889fa3")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR047"
 			(at 101.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7023,7 +7023,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR046")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -7204,7 +7204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62eb6e53-fa2e-5d6e-b0c4-ccbba6bf2916")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR078"
 			(at 378.46 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -7263,7 +7263,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR077")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -7280,7 +7280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c1bd90d-8859-5ad3-a53f-55f983b3c3a4")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR054"
 			(at 314.96 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7339,7 +7339,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR053")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -7356,7 +7356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "743f3541-b226-594e-bad3-536d777dc48c")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR055"
 			(at 332.74 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7415,7 +7415,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR054")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -7432,7 +7432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75569d38-e5ee-5800-a49e-98c1c4c56180")
-		(property "Reference" "#FLG070"
+		(property "Reference" "#FLG071"
 			(at 180.34 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -7491,7 +7491,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#FLG070")
+					(reference "#FLG071")
 					(unit 1)
 				)
 			)
@@ -7586,7 +7586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76bca067-ba10-5630-a2fe-efe46711b3a5")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR046"
 			(at 78.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7645,7 +7645,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR045")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -7822,7 +7822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e745649-3189-5164-9a2d-bc471e2625fd")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR059"
 			(at 106.68 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -7881,7 +7881,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR058")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -7980,7 +7980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82273af0-d7f7-5f78-b194-cc08d0539fb3")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR053"
 			(at 350.52 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8039,7 +8039,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR052")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -8056,7 +8056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82a29362-dc79-57d2-85ae-57236c499ae0")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR056"
 			(at 350.52 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8115,7 +8115,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR055")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -8292,7 +8292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c91adff-848e-5ae2-80df-f094ddfee3f9")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR070"
 			(at 167.64 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -8351,7 +8351,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR069")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -8446,7 +8446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "916701a4-e00d-5105-8812-00e696dddeb4")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR049"
 			(at 205.74 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8505,7 +8505,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR048")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -8522,7 +8522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9218cb33-9e48-50b5-94fc-72a16efea684")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR044"
 			(at 27.94 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8581,7 +8581,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR043")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -9008,7 +9008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a508beaf-6ffe-585a-a64b-63e9eab8e30a")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR067"
 			(at 119.38 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -9067,7 +9067,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR066")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -9326,7 +9326,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b46369e9-8e63-5915-9e02-08f334669c19")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR066"
 			(at 99.06 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -9385,7 +9385,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR065")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -9964,7 +9964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c20915bd-b077-5fe3-8650-317567141af5")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR052"
 			(at 327.66 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10023,7 +10023,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR051")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -10368,7 +10368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d83540d7-0b6b-5b39-be1b-5d8954b40b6f")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR058"
 			(at 66.04 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10427,7 +10427,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR057")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -10444,7 +10444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8b9577a-c8f1-5007-b2ae-58fb8cfa8343")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR050"
 			(at 269.24 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10503,7 +10503,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR049")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -10520,7 +10520,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcdfaae0-9167-54fe-936f-1d166505b0b8")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR060"
 			(at 127 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -10579,7 +10579,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR059")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -10596,7 +10596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e045a705-1fe6-5863-bfde-91f2f65300a6")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR064"
 			(at 27.94 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -10655,7 +10655,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR063")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -10672,7 +10672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e22802b6-67f4-5fd2-97e4-690711d49edd")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR051"
 			(at 312.42 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10731,7 +10731,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR050")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -10830,7 +10830,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e380e312-53c4-568e-94d9-acf9d6f14f40")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR074"
 			(at 218.44 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -10889,7 +10889,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR073")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -11230,7 +11230,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecd5c907-5674-516b-afcb-24acfce132ca")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR043"
 			(at 73.66 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11289,7 +11289,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR042")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -11384,7 +11384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f29bd107-6e7b-5f81-85b7-561e048dec7a")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR062"
 			(at 302.26 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -11443,7 +11443,7 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/b5f9e469-0909-5bba-927b-fc6cfdfb19ec"
-					(reference "#PWR061")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)

@@ -468,7 +468,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Leave jumper JP201 off: the flight computer is the leader."
+	(text "Jumper JP201 off with a flight computer, which is always the leader.\nTesting two radios back to back: fit it on one of them only."
 		(exclude_from_sim no)
 		(at 78.74 137.16 0)
 		(effects
@@ -479,7 +479,7 @@
 		)
 		(uuid "d320ad42-5df2-5e25-ba2a-966910c7bc0e")
 	)
-	(text "Three shared blocks from ../blocks, wired together. Astra core uses the same three."
+	(text "Three shared blocks from ../blocks, wired together."
 		(exclude_from_sim no)
 		(at 20.32 20.32 0)
 		(effects

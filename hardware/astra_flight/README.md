@@ -99,7 +99,7 @@ PC8 to PC12 and PD2 are free for an SD card logger.
 
 1. **LAN9374 datasheet.** The pinout and land pattern come from the public product brief and hardware checklist. The full datasheet needs a Microchip login. It is needed for the RMII mode strap values, the strap pulls on LED_2 (IBA_DIS) and SDO (SWITCH_EN), the 1.1 V current and the supply order. The four mode strap resistors are marked DNP until then. The 3.3 V and 1.1 V supplies start together.
 2. **28 V boost loop.** The compensation is a hand calculation (about 3 kHz crossover at 9 V). Run TI's LM5158 calculator with the real inductor and capacitors.
-3. **Boost noise on the data pairs.** This needs a measurement. `astra_core` can test the link first, but it uses a bench supply, so it does not test this boost.
+3. **Boost noise on the data pairs.** This needs a measurement. Two radios can test the link first, but they use a bench supply, so that does not test this boost or the `podl_source` block.
 4. **LAN9374 supply.** DigiKey showed 18 in stock and a 21 week lead time on 2026-12-26.
 5. **GPS pin order** on J30, against the module you choose.
 6. **Reverse battery.** There is no protection beyond the keyed connector and the fuse.

@@ -1,5 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "astra_core")(type "KiCad")(uri "${KIPRJMOD}/astra_core.kicad_sym")(options "")(descr "Regulators"))
-  (lib (name "astra_blocks")(type "KiCad")(uri "${KIPRJMOD}/../blocks/astra_blocks.kicad_sym")(options "")(descr "Shared blocks"))
-)
