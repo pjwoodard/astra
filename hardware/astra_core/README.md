@@ -36,12 +36,27 @@ Pass when the link runs without errors for an hour at full load, with an ESC run
 | Debug | `PA13`, `PA14`, `PB3`, `PB6` TX, `PB7` RX, on the same STDC14 pinout as `astra_esc` |
 | LED | `PC8` |
 
+## Ethernet termination
+TI's PoDL reference design [TIDA-020060](https://www.ti.com/tool/TIDA-020060) puts the common-mode termination on the cable side of the DC-blocking capacitors, with two 1k resistors into one shared 4.7 nF capacitor. On a 25.2 V rail that pair of resistors draws 12.6 mA continuously and each one dissipates 0.16 W.
+
+This board keeps TI's position but gives each 1k resistor its own 2.2 nF C0G capacitor, so no DC flows. By calculation the common-mode impedance matches TI's within 2% from 100 kHz to 66 MHz. TI's 100k bleed resistor is left out because the PoDL inductor already ties the pair to the supply. This is our change, not a published circuit, so confirm it on the bench.
+
+## PHY sourcing
+Checked 2026-12-26. Stock moves, and some of these pages were stored copies, so look again before ordering.
+
+| Part | Where | Stock |
+| :--- | :--- | :--- |
+| `DP83TC812RRHARQ1` | LCSC / JLCPCB `C3225810` | 374 / 220 |
+| `DP83TC814SRHARQ1` | Mouser, as listed by Findchips | 474 |
+| `DP83TC814SRHARQ1` | DigiKey | 0, with 2,407 expected 2026-12-28 |
+
+TI lists the `DP83TC814` as pin-for-pin compatible. It drops only the TC-10 sleep and wake feature, which we don't use. Its pins 8 and 10 must float, so leave off `R8` (WAKE) and `R9` (INH) when fitting it. The RMII leader straps are the same.
+
 ## Check before layout
-1. **Footprints missing:** `FL1` (common-mode choke) and `L1` (PoDL inductor) have none yet. Confirm the winding pin numbers of `FL1` against the TDK drawing.
-2. **Common-mode termination:** TI's figure puts it on the cable side of the DC-blocking capacitors. Here it is on the PHY side, because the PoDL voltage would otherwise drive about 12 mA through the two 1k resistors. Ask TI or confirm on the bench.
-3. **PHY pad:** check the 4.1 mm exposed pad of the stock KiCad footprint against TI's drawing.
-4. **Pin functions:** confirm the STM32 pin map in CubeMX.
-5. **Input filter:** the corner is an estimate. Check it against the ESC switching frequency.
-6. **Reverse battery:** only the keyed XT30 protects against it. The eFuse's own protection is off because its `RTN` pin is tied to ground.
-7. **PHY supply:** DigiKey showed none of the `DP83TC812RRHARQ1` until June 2027 when checked on 2026-12-25.
-8. **No isolation:** both ends share ground through the cable. The ESC still needs its isolated supply, which this board does not test.
+1. **Pin functions:** confirm the STM32 pin map in CubeMX.
+2. **Input filter:** the corner is an estimate. Check it against the ESC switching frequency.
+3. **Reverse battery:** only the keyed XT30 protects against it. The eFuse's own protection is off because its `RTN` pin is tied to ground.
+4. **Choke layout:** TI says to keep all metal out from under `FL1`.
+5. **No isolation:** both ends share ground through the cable. The ESC still needs its isolated supply, which this board does not test.
+
+`Astra_Core.pretty` holds the footprints for `FL1` and `L1`, drawn from the TDK and Coilcraft land patterns. Compare them with the real parts before ordering boards.
