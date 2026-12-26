@@ -3893,6 +3893,26 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 240.03) (xy 132.08 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fdbe8f2-3825-4f1a-9ec7-3c8a01eca577")
+	)
+	(wire
+		(pts
+			(xy 132.08 232.41) (xy 132.08 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4984a11-443e-4a96-bd6b-3e72ee3fd0a2")
+	)
+	(wire
+		(pts
 			(xy 236.22 55.88) (xy 233.68 55.88)
 		)
 		(stroke
@@ -5060,6 +5080,16 @@
 			(justify left bottom)
 		)
 		(uuid "61019e8f-980d-58ce-a5f0-bccde8eb2ed5")
+	)
+	(label "USB_VBUS"
+		(at 132.08 229.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0414bff6-e873-41fe-a83d-039ddee5f3be")
 	)
 	(label "VNODE"
 		(at 238.76 246.38 90)
@@ -9979,6 +10009,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 132.08 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d25c8bcb-3214-47e1-98cb-da43ebd5a7d5")
+		(property "Reference" "#PWR901"
+			(at 134.62 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b3f0810-5bcf-4147-8e20-b0c4823b54f2")
+		)
+		(instances
+			(project "astra_radio"
+				(path "/f48214ed-799b-576f-9424-943e6dce0629/aba1cce3-be52-572c-a12d-e82a9fb305fe"
+					(reference "#PWR901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 25.4 236.22 0)
 		(unit 1)
@@ -11936,6 +12042,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 132.08 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04671abf-c76a-45b6-90a9-a613ac20f356")
+		(property "Reference" "R23"
+			(at 134.62 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 134.62 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 132.08 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 132.08 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 132.08 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da21927b-136c-440d-850f-d38a58373a68")
+		)
+		(pin "2"
+			(uuid "1f175677-957e-465a-b701-7ba1d3fbd5fe")
+		)
+		(instances
+			(project "astra_radio"
+				(path "/f48214ed-799b-576f-9424-943e6dce0629/aba1cce3-be52-572c-a12d-e82a9fb305fe"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 165.1 58.42 180)
 		(unit 1)
@@ -12916,7 +13126,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PMEG2010 20V 1A"
+		(property "Value" "PMEG6010ELR"
 			(at 176.53 177.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12927,7 +13137,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323F"
+		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
 			(at 175.26 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -12961,7 +13171,7 @@
 				)
 			)
 		)
-		(property "MPN" "PMEG2010EJ,115"
+		(property "MPN" "PMEG6010ELRX"
 			(at 175.26 180.34 0)
 			(hide yes)
 			(show_name no)

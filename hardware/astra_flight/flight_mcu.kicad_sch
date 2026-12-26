@@ -6064,10 +6064,6 @@
 		(uuid "27afec77-26f2-5a4b-ba9f-dc593b641563")
 	)
 	(no_connect
-		(at 83.82 68.58)
-		(uuid "2b7b1e08-cca9-53c5-9c54-fbc643767650")
-	)
-	(no_connect
 		(at 289.56 227.33)
 		(uuid "338ec11c-b4da-5bcd-8cfe-7faeb6ce233c")
 	)
@@ -6100,10 +6096,6 @@
 		(uuid "be49eed9-41fd-59f1-b7d8-c2b3995eadb2")
 	)
 	(no_connect
-		(at 83.82 71.12)
-		(uuid "c572bcd2-fcbd-5d15-acad-6e46ac1a8bdf")
-	)
-	(no_connect
 		(at 129.54 170.18)
 		(uuid "c6ebff52-cdb6-51a7-b8a1-cc64ecfcabd7")
 	)
@@ -6130,6 +6122,46 @@
 	(no_connect
 		(at 129.54 137.16)
 		(uuid "fb510f26-4e6b-529c-9376-24616f166dbc")
+	)
+	(wire
+		(pts
+			(xy 83.82 71.12) (xy 81.28 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62d6292b-54f8-4b49-9329-551e6e6aeb0e")
+	)
+	(wire
+		(pts
+			(xy 83.82 68.58) (xy 81.28 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f50520e-1c65-46a1-b6e7-035d6e2d46dc")
+	)
+	(wire
+		(pts
+			(xy 368.3 181.61) (xy 368.3 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02835c75-e9b7-4c85-92bd-98599073cacc")
+	)
+	(wire
+		(pts
+			(xy 368.3 173.99) (xy 368.3 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a642a841-d9db-447a-964e-0e56c716721a")
 	)
 	(wire
 		(pts
@@ -8507,6 +8539,28 @@
 			)
 		)
 	)
+	(global_label "USB_VBUS"
+		(shape bidirectional)
+		(at 368.3 171.45 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "854cc7b6-8520-44e5-b84f-197eef6e0b31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "MAC_CRS_DV"
 		(shape bidirectional)
 		(at 132.08 63.5 0)
@@ -8563,6 +8617,50 @@
 		(uuid "40597ffc-6590-5b1c-bbb0-80326f88943a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.28 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_MDC"
+		(shape bidirectional)
+		(at 81.28 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c9f09420-5b68-4b18-bea1-c18149eb1df1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_MDIO"
+		(shape bidirectional)
+		(at 81.28 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dfe63edd-65d1-4a57-87ad-4faa9845b429")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.28 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9956,6 +10054,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samtec"
+			(at 294.64 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FTSH-107-01-L-DV-K"
+			(at 294.64 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c3ee586e-c4ce-5835-b09c-c33de7f181c0")
 		)
@@ -10558,6 +10678,82 @@
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/85b01a23-afbf-57cd-b7e1-0aaac0304780"
 					(reference "#PWR133")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 368.3 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64379083-ced6-4b4b-bf89-77a1e07a6fdb")
+		(property "Reference" "#PWR902"
+			(at 370.84 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 368.3 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 368.3 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4a1fecf-2e2b-45bf-80d7-2fa4a08bcef0")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8/85b01a23-afbf-57cd-b7e1-0aaac0304780"
+					(reference "#PWR902")
 					(unit 1)
 				)
 			)
@@ -12963,6 +13159,88 @@
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/85b01a23-afbf-57cd-b7e1-0aaac0304780"
 					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 368.3 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3171b1a2-d83f-4503-bdac-54cbab972a2d")
+		(property "Reference" "R87"
+			(at 370.84 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 370.84 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 368.3 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 368.3 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14dbdac1-1047-4a91-a17d-02556c186222")
+		)
+		(pin "2"
+			(uuid "19e9fce2-475f-46bd-be33-0268ea579d5b")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8/85b01a23-afbf-57cd-b7e1-0aaac0304780"
+					(reference "R87")
 					(unit 1)
 				)
 			)
