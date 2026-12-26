@@ -4,7 +4,7 @@ Long-range radio for the Astra avionics set. It transmits up to 1 W in the 902 t
 
 **Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been simulated or measured, and there is no layout.**
 
-`astra_radio.kicad_pcb` and the older sheets (`mcu`, `mcu_io`, `mcu_power`, `connectors`, `power_connectors`, `power_generation`, `sensing_rf`) belong to the ESP32-C3 revision and are not part of this one.
+`astra_radio.kicad_pcb` and the older sheets (`mcu`, `mcu_io`, `mcu_power`, `connectors`, `power_connectors`, `power_generation`, `sensing_rf`) belong to the ESP32-C3 revision and are not part of this one. That revision's root sheet is in the history at commit `08c39b8`.
 
 Open `astra_radio.kicad_pro` in KiCad 10. The choke and PoDL inductor footprints come from `../blocks`, along with the shared processor, Ethernet and PoDL circuits. See [its README](../blocks/README.md).
 
