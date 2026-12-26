@@ -6824,7 +6824,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SS34"
+		(property "Value" "PMEG6030ELP"
 			(at 358.2 55.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6835,7 +6835,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SOD-128"
 			(at 356.87 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6861,6 +6861,28 @@
 		)
 		(property "Description" ""
 			(at 356.87 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 356.87 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PMEG6030ELPX"
+			(at 356.87 58.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

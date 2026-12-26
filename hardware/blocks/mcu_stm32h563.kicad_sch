@@ -6588,7 +6588,7 @@
 				)
 			)
 		)
-		(property "MPN" "FTSH-107-01-L-DV-K-A"
+		(property "MPN" "FTSH-107-01-L-DV-K"
 			(at 106.68 241.3 0)
 			(hide yes)
 			(show_name no)

@@ -93,7 +93,7 @@ The board takes 9 to 25.2 V from the pack, tapped ahead of the ESCs. The PoDL eF
 | PoDL air data | PE10 enable, PE12 fault, PA0 current |
 | Boost good, battery voltage | PE15, PC0 |
 | LEDs | PD3 status, PD4 error |
-| Camera PHY | PB7 reset, on the switch's MDIO bus at address 1 |
+| Camera PHY | PB7 reset, PE0 MDIO, PE1 MDC. Firmware drives this bus in software, at address 1 |
 | Starter ESC, TIM1 | PE9, PE11, PE13, PE14 for motors 1 to 4, PB1 current, PA8 telemetry (UART7) |
 | Receiver, USART2 | PD5 TX, PD6 RX |
 
@@ -106,5 +106,5 @@ PC8 to PC12 and PD2 are free for an SD card logger.
 3. **Boost noise on the data pairs.** This needs a measurement. Two radios can test the link first, but they use a bench supply, so that does not test this boost or the `podl_source` block.
 4. **LAN9374 supply.** DigiKey showed 18 in stock and a 21 week lead time on 2026-12-26.
 5. **GPS pin order** on J30, against the module you choose.
-6. **Camera port.** How to set LAN9374 port 1 to RMII with its clock output on is in the same Microchip datasheet. Also confirm that nothing else on the MDIO bus answers at address 1.
+6. **Camera port.** How to set LAN9374 port 1 to RMII with its clock output on is in the same Microchip datasheet.
 7. **Reverse battery.** There is no protection beyond the keyed connector and the fuse.

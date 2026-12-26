@@ -3368,7 +3368,7 @@
 		)
 		(uuid "09381190-d4ab-5b13-8d4c-f612c3ce6171")
 	)
-	(text "Straps: address 1, all speeds with auto-negotiation, internal 1.2 V regulator.\nThe clock comes from the switch (50 MHz in), so there is no crystal.\nFirmware sets up the switch first, then releases CAM_RESET_N: the PHY needs its clock during reset."
+	(text "Management bus: its own pins (PE0, PE1), not shared with the switch.\nStraps: address 1, all speeds with auto-negotiation, internal 1.2 V regulator.\nThe clock comes from the switch (50 MHz in), so there is no crystal.\nFirmware sets up the switch first, then releases CAM_RESET_N: the PHY needs its clock during reset."
 		(exclude_from_sim no)
 		(at 20.32 184.15 0)
 		(effects
@@ -3579,6 +3579,26 @@
 	(no_connect
 		(at 86.36 109.22)
 		(uuid "ff705226-6bc0-5713-afdf-e13a8293ab30")
+	)
+	(wire
+		(pts
+			(xy 165.1 161.29) (xy 165.1 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66c8e643-111b-46dc-8e3d-cc3bf9154337")
+	)
+	(wire
+		(pts
+			(xy 165.1 153.67) (xy 165.1 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89edf52e-91fd-41de-a049-0f3143287f47")
 	)
 	(wire
 		(pts
@@ -5372,7 +5392,7 @@
 			)
 		)
 	)
-	(global_label "SW_MDC"
+	(global_label "CAM_MDC"
 		(shape bidirectional)
 		(at 81.28 101.6 180)
 		(effects
@@ -5438,7 +5458,7 @@
 			)
 		)
 	)
-	(global_label "SW_MDIO"
+	(global_label "CAM_MDIO"
 		(shape bidirectional)
 		(at 81.28 99.06 180)
 		(effects
@@ -5472,6 +5492,28 @@
 		(uuid "ecd110ad-3cb6-5357-b935-fd3884f1616a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 66.04 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_MDIO"
+		(shape bidirectional)
+		(at 165.1 163.83 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90112387-1925-46e7-9c1b-d899d7922ee9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8393,6 +8435,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 165.1 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd8b97be-9f77-48ee-9163-8999c61052a2")
+		(property "Reference" "#PWR903"
+			(at 167.64 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 165.1 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7c8617e-5559-42a8-a765-13ec4450c56e")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8/d2ac172b-fe00-5750-8ee4-badaaeaf1c6b"
+					(reference "#PWR903")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 320.04 233.68 0)
 		(unit 1)
@@ -9039,6 +9157,88 @@
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/d2ac172b-fe00-5750-8ee4-badaaeaf1c6b"
 					(reference "R78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 165.1 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b71b1be-8063-401d-bbe5-c6e5c206a337")
+		(property "Reference" "R86"
+			(at 167.64 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 167.64 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 165.1 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a57c21ad-e834-497c-95cb-785882d216c4")
+		)
+		(pin "2"
+			(uuid "78cd1e65-e6b2-4f99-a0f8-68362a488e68")
+		)
+		(instances
+			(project "astra"
+				(path "/d4198688-d623-513e-abc9-8c28113e76e8/d2ac172b-fe00-5750-8ee4-badaaeaf1c6b"
+					(reference "R86")
 					(unit 1)
 				)
 			)
