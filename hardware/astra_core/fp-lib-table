@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Astra_Footprints")(type "KiCad")(uri "${KIPRJMOD}/../astra_esc/Astra_Footprints.pretty")(options "")(descr "Shared with astra_esc"))
+  (lib (name "Astra_Blocks")(type "KiCad")(uri "${KIPRJMOD}/../blocks/Astra_Blocks.pretty")(options "")(descr "Shared blocks"))
+)

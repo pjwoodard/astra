@@ -1,4 +1,6 @@
 (fp_lib_table
   (version 7)
-  (lib (name "astra_parts_library")(type "KiCad")(uri "${KIPRJMOD}/astra_parts_library/astra_parts_library.pretty")(options "")(descr ""))
+  (lib (name "astra_parts_library")(type "KiCad")(uri "${KIPRJMOD}/astra_parts_library/astra_parts_library.pretty")(options "")(descr "Revision 1 parts"))
+  (lib (name "Astra_Flight")(type "KiCad")(uri "${KIPRJMOD}/Astra_Flight.pretty")(options "")(descr "LAN9374 footprint"))
+  (lib (name "Astra_Blocks")(type "KiCad")(uri "${KIPRJMOD}/../blocks/Astra_Blocks.pretty")(options "")(descr "Shared blocks"))
 )

@@ -1,0 +1,84 @@
+# astra_flight, revision 2
+
+Flight computer for the Astra avionics set. It holds the processor, the Ethernet switch, the sensors and the 28 V supply for the radio and air data links.
+
+**Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been simulated, and there is no layout.**
+
+`astra.kicad_pcb` is still the revision 1 board and does not match this schematic. Revision 1's schematic is in the history at commit `08c39b8`.
+
+Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and PoDL inductor footprints come from `../blocks`, along with the shared circuit for the two PoDL ports. See [its README](../blocks/README.md).
+
+## Sheets
+
+| Sheet | What is on it |
+|---|---|
+| `flight_power` | 3S to 6S input, 28 V boost, 5 V buck or USB, 3.3 V, 1.1 V |
+| `flight_mcu` | STM32H753VIT6, USB-C, STDC14 debug |
+| `flight_switch` | LAN9374, six 100BASE-T1 ports and one RMII port |
+| `flight_ports_esc` | Four data-only ESC ports |
+| `flight_ports_podl` | Radio and air data ports, with 28 V on the pair |
+| `flight_sensors` | ICM-42688-P, BMI088, LPS22DF, GPS and compass, CAN |
+
+## Ports
+
+| Connector | Use | Switch port | Power on the pair |
+|---|---|---|---|
+| J2 | ESC1 | 1 | No |
+| J3 | ESC2 | 2 | No |
+| J4 | ESC3 | 4 | No |
+| J5 | ESC4 | 6 | No |
+| J6 | Radio | 5 | 28 V, limited to 0.45 A |
+| J7 | Air data | 3 | 28 V, limited to 0.45 A |
+
+All six are JST GH 2-pin. Pin 1 is positive for both data and power. The switch's second RMII/RGMII port is unused.
+
+## Power
+
+The board takes 9 to 25.2 V from the pack, tapped ahead of the ESCs. The PoDL eFuse needs about 15 V to turn on, so 3S and 4S cannot feed it directly. An LM5158 boost makes 28 V from any pack.
+
+| Quantity | Value | Basis |
+|---|---|---|
+| 28 V rail | 28.3 V, 27.4 to 29.1 V | Reference and 1% resistor tolerance |
+| Switching frequency | 435 kHz | RT = 49.9k |
+| Turns on / off | 8.6 V / 7.9 V | UVLO divider, typical |
+| Duty | 68% at 9 V, 12% at 25.2 V | Calculated |
+| Switch peak current | 1.9 A at 9 V and 12 W | Minimum limit is 3.26 A |
+| Radio current on the pair | 0.17 A, 0.23 A worst case | 1 W transmit, estimated |
+| Board input at 9 V | 1.4 A | Estimated, radio at 1 W and air data fitted |
+
+- With the boost off, its output sits one diode drop below the pack. The eFuses switch the ports, and both are held off until the firmware enables them.
+- A second LC stage (about 30 kHz) filters the 28 V rail before it reaches the data pairs.
+- USB runs the processor, switch and sensors. It does not power the PoDL ports.
+- The +5V rail is about 4.6 V because it comes through a diode. Check that the GPS accepts that.
+
+## Processor pins
+
+| Function | Pins |
+|---|---|
+| Ethernet RMII | PA1 clock, PA7 CRS_DV, PC4 and PC5 RXD, PB11 TX_EN, PB12 and PB13 TXD |
+| Switch management | PA2 MDIO, PC1 MDC |
+| Switch SPI4 | PE2 SCK, PE4 CS, PE5 MISO, PE6 MOSI, PE3 IRQ, PC13 reset (open drain) |
+| 1588 pulse | PB5 |
+| IMU 1, SPI1 | PA5 SCK, PA6 MISO, PD7 MOSI, PA4 CS, PB0 INT |
+| IMU 2, SPI2 | PB10 SCK, PB14 MISO, PB15 MOSI, PD10 accel CS, PD11 gyro CS, PE7 and PE8 INT |
+| Barometer, I2C4 | PD12 SCL, PD13 SDA, PD14 INT |
+| GPS, USART6 | PC6 TX, PC7 RX |
+| Compass, I2C1 | PB8 SCL, PB9 SDA |
+| CAN, FDCAN1 | PD0 RX, PD1 TX |
+| USB | PA11, PA12, PA9 VBUS sense |
+| Debug | PA13, PA14, PB3, PD8 and PD9 serial |
+| PoDL radio | PE9 enable, PE11 fault, PA3 current |
+| PoDL air data | PE10 enable, PE12 fault, PA0 current |
+| Boost good, battery voltage | PE15, PC0 |
+| LEDs | PE13 status, PE14 error |
+
+PC8 to PC12 and PD2 are free for an SD card logger.
+
+## Check before layout
+
+1. **LAN9374 datasheet.** The pinout and land pattern come from the public product brief and hardware checklist. The full datasheet needs a Microchip login. It is needed for the RMII mode strap values, the strap pulls on LED_2 (IBA_DIS) and SDO (SWITCH_EN), the 1.1 V current and the supply order. The four mode strap resistors are marked DNP until then. The 3.3 V and 1.1 V supplies start together.
+2. **28 V boost loop.** The compensation is a hand calculation (about 3 kHz crossover at 9 V). Run TI's LM5158 calculator with the real inductor and capacitors.
+3. **Boost noise on the data pairs.** This needs a measurement. `astra_core` can test the link first, but it uses a bench supply, so it does not test this boost.
+4. **LAN9374 supply.** DigiKey showed 18 in stock and a 21 week lead time on 2026-12-26.
+5. **GPS pin order** on J30, against the module you choose.
+6. **Reverse battery.** There is no protection beyond the keyed connector and the fuse.
