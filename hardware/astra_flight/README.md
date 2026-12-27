@@ -48,9 +48,10 @@ All six are JST GH 2-pin. Pin 1 is positive for both data and power.
 | 7 | Battery, not connected on this board |
 | 8 | Ground |
 
-- **Check the cable first.** The order matches the SpeedyBee F405 V4 stack, worked out from the photos in its manual. With the ESC powered and nothing plugged in at this end, confirm ground on pin 8 and pack voltage on pin 7. A reversed cable puts pack voltage on the current sensor input.
+- **Cable for the SkyStars KO50.** `J40` follows the SpeedyBee F405 V4 stack, which is discontinued. The starter quad uses the SkyStars F405 HD2 stack with the KO50 50A ESC instead. Its plug runs current, not connected, motor 4, 3, 2, 1, battery, ground, read from [the seller's diagram](https://www.racedayquads.com/products/skystarsrc-fly-stack-f405-hd2-3-6s-30x30-stack-combo-f405-fc-ko50-32bit-50a-4in1-esc). Swap the first two wires at one end of the cable, so the ESC's current signal reaches pin 2. Pin 1 stays unused.
+- **Check the cable before plugging it in.** The diagram does not settle which end is pin 1 or whether the cable is mirrored. With the ESC powered and nothing plugged in at this end, confirm ground on pin 8 and pack voltage on pin 7. A reversed cable puts pack voltage on the current sensor input.
 - **Power:** this board still needs its own lead from the pack. The ESC cable does not power it.
-- **Current sensor:** about 40 mV per amp on the SpeedyBee BLS 55A, so the reading tops out near 80 A in total. That ESC sends no telemetry.
+- **Current sensor:** the diagram gives a Betaflight scale of 290, or 29 mV per amp on the KO50, so the reading tops out near 110 A in total. The KO50 sends no telemetry on this plug.
 - **J41**, JST GH 4-pin: 5 V, TX out, RX in, ground. The rail is about 4.6 V, so check that the receiver accepts it.
 - **No video overlay port.** PE0 and PE1 (UART8) are free if you want one for the goggles.
 
