@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Astra_LoRa")(type "KiCad")(uri "${KIPRJMOD}/Astra_LoRa.pretty")(options "")(descr "Clock, filter and surge diode footprints"))
+)
