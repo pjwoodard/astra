@@ -32,6 +32,8 @@ Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are
 
 **Filters:** `FL21`, `FL31` and `FL431` keep each radio's transmitter out of the other's receiver, by about 40 dB (datasheets). They cost 0.3 dB at 900 MHz and 1.0 dB at 2.4 GHz. Keep the antennas apart as well. How well both radios work together has to be measured.
 
+**Surge diodes:** `D21`, `D31` and `D431` guard the antenna jacks against static. Semtech fits the same `RClamp2271ZC` on its board. It adds at most 0.2 pF. The board works without them.
+
 ## Parts
 
 | Job | Part | Why |
@@ -152,6 +154,6 @@ Never transmit on a band without its antenna or a 50 ohm load. For the first fli
 ## Check before ordering
 
 1. **Stock.** Look again on the day. The counts are from 26 and 27 December 2026, and some pages were stored copies.
-2. **Footprints.** `Epson_TG2016SMN` and the two TDK filters are drawn from datasheets. Compare them with real parts.
+2. **Footprints.** `Epson_TG2016SMN`, `Semtech_DFN_0.6x0.3mm` and the two TDK filters are drawn from datasheets. Compare them with real parts.
 3. **Pin functions.** Confirm the STM32F407 pin map in CubeMX.
 4. **Leader jumper.** `JP201` off with a flight computer, which is always the leader.

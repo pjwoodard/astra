@@ -452,6 +452,172 @@
 (property "Reference" "FL" (at 0 10.16 0) (effects (font (size 1.27 1.27)))) (property "Value" "DEA202450BT" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Astra_LoRa:TDK_DEA202450BT-1294D1" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://xonstorage.z8.web.core.windows.net/pdf/tdk_dea202450bt1294d1h_apr22_xonlink.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Band-pass filter, 2.4 to 2.5 GHz, 1 dB loss, about 40 dB down below 1 GHz" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "ki_keywords" "band pass filter" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 (symbol "DEA202450BT_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
 (symbol "DEA202450BT_1_1" (pin passive line (at -10.16 0 0) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 0 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin power_in line (at -2.54 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin power_in line (at 2.54 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))))
+(symbol "Device:D_TVS"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode TVS thyrector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_TVS_0_1"
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_TVS_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 (symbol "Connector:Conn_Coaxial"
 		(pin_names
 			(offset 1.016)
@@ -691,12 +857,17 @@
 (symbol (lib_id "power:GND") (at 160.02 73.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "36f7f510-672b-5357-a4e8-d2ee75bf4b09") (property "Reference" "#PWR8005" (at 162.56 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 160.02 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 160.02 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 160.02 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 160.02 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "6bc9ec8c-3cdf-564f-96de-3d1416328794")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8005") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8405") (unit 1)))))
 (wire (pts (xy 160.02 63.5) (xy 170.18 63.5)) (stroke (width 0) (type default)) (uuid "f8ecf661-34db-51d5-9478-288f16b5db2a"))
 (symbol (lib_id "astra_lora:DEA202450BT") (at 180.34 63.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "57fe5ad1-a3ed-59e3-9821-0988d30e1b3f") (property "Reference" "FL31" (at 173.99 54.61 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "DEA202450BT-1294D1-H" (at 173.99 57.15 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Astra_LoRa:TDK_DEA202450BT-1294D1" (at 180.34 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 180.34 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 180.34 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "DEA202450BT-1294D1-H" (at 180.34 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "TDK" (at 180.34 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "808a5280-1a6c-5549-b049-84008d1528e0")) (pin "3" (uuid "13d54d12-ffe4-5a0d-afcd-595b4b92c3cb")) (pin "2" (uuid "e0b731fa-cac7-5772-923c-8299a85bb02d")) (pin "4" (uuid "c4d71bc6-ef78-59e7-9799-ee494c4c8062")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "FL31") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "FL431") (unit 1)))))
-(wire (pts (xy 190.5 63.5) (xy 200.66 63.5)) (stroke (width 0) (type default)) (uuid "e3ef9409-a0b2-540f-a99e-4bafb3761227"))
+(wire (pts (xy 190.5 63.5) (xy 194.31 63.5)) (stroke (width 0) (type default)) (uuid "4b9d7d3f-bb51-59ab-b306-a7ce32878f9f"))
+(wire (pts (xy 194.31 63.5) (xy 200.66 63.5)) (stroke (width 0) (type default)) (uuid "8343248b-4512-5c33-8d52-8acc4afa3689"))
+(junction (at 194.31 63.5) (diameter 0) (color 0 0 0 0) (uuid "50434887-5cdf-5ace-bf71-4ffe5ee91024"))
+(symbol (lib_id "Device:D_TVS") (at 194.31 69.85 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ad764f29-0336-510d-a4cd-4784ae34cb16") (property "Reference" "D31" (at 191.77 77.47 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "22V 0.2pF" (at 191.77 80.01 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Astra_LoRa:Semtech_DFN_0.6x0.3mm" (at 194.31 69.85 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 194.31 69.85 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 194.31 69.85 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "RCLAMP2271ZC.F" (at 194.31 69.85 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Semtech" (at 194.31 69.85 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "24e0f7ba-282e-5b03-a948-19569a10ce3f")) (pin "2" (uuid "73cec8d7-25ee-550b-b629-c475d3e0df2f")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "D31") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "D431") (unit 1)))))
+(wire (pts (xy 194.31 63.5) (xy 194.31 66.04)) (stroke (width 0) (type default)) (uuid "218b1349-f450-5a0d-96d0-df6a709fc3e8"))
+(symbol (lib_id "power:GND") (at 194.31 73.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "298d1234-ba68-50be-9d3e-97e07e73bb17") (property "Reference" "#PWR8006" (at 196.85 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 194.31 78.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 194.31 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 194.31 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 194.31 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "5398f7b6-f544-5043-834f-d1dcc6a4f4d3")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8006") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8406") (unit 1)))))
 (wire (pts (xy 177.8 71.12) (xy 180.34 71.12)) (stroke (width 0) (type default)) (uuid "ce5b398f-e1d3-5026-8f2d-6e7353873505"))
 (wire (pts (xy 180.34 71.12) (xy 182.88 71.12)) (stroke (width 0) (type default)) (uuid "6e9a2e7a-c4f3-5fcc-b6a2-5336cef0f26e"))
-(symbol (lib_id "power:GND") (at 180.34 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "298d1234-ba68-50be-9d3e-97e07e73bb17") (property "Reference" "#PWR8006" (at 182.88 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 180.34 76.2 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 180.34 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 180.34 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 180.34 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "5398f7b6-f544-5043-834f-d1dcc6a4f4d3")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8006") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8406") (unit 1)))))
+(symbol (lib_id "power:GND") (at 180.34 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9b69928d-3155-511c-8718-c8d7fd252bbf") (property "Reference" "#PWR8007" (at 182.88 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 180.34 76.2 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 180.34 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 180.34 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 180.34 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "92ad2f3f-82f9-5a34-a109-f4cbc3be3a4b")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8007") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8407") (unit 1)))))
 (symbol (lib_id "Connector:Conn_Coaxial") (at 205.74 63.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f9e22ea2-c614-5a19-ac77-5cf861cf7a5a") (property "Reference" "J5" (at 208.28 57.15 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "2.4 GHz SMA" (at 198.12 53.34 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount" (at 205.74 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 205.74 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 205.74 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "132289" (at 205.74 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Amphenol RF" (at 205.74 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "49c4bd2d-4a75-53a8-b076-bf1fd04e2a08")) (pin "2" (uuid "eb2528a0-bcf3-59e8-867b-6a9bac205bb5")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "J5") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "J405") (unit 1)))))
-(symbol (lib_id "power:GND") (at 205.74 68.58 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9b69928d-3155-511c-8718-c8d7fd252bbf") (property "Reference" "#PWR8007" (at 208.28 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 205.74 73.66 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 205.74 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 205.74 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 205.74 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "92ad2f3f-82f9-5a34-a109-f4cbc3be3a4b")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8007") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8407") (unit 1)))))
+(symbol (lib_id "power:GND") (at 205.74 68.58 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8e55a514-c4ba-5ebb-ac18-db37e42872b7") (property "Reference" "#PWR8008" (at 208.28 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 205.74 73.66 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 205.74 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 205.74 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 205.74 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "d9882abd-270d-538f-8a84-617cab3f69a0")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8008") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8408") (unit 1)))))
 (text "2.4 GHz receive" (exclude_from_sim no) (at 43.18 93.98 0) (effects (font (size 1.8 1.8) (thickness 0.3) (bold yes)) (justify left bottom)) (uuid "5c7730b0-c134-5966-81a3-c9f59a37dea2"))
 (hierarchical_label "RFI_HF" (shape passive) (at 43.18 104.14 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "10607856-2c24-5a7d-b8ed-d5a838b7a1e8"))
 (wire (pts (xy 43.18 104.14) (xy 48.26 104.14)) (stroke (width 0) (type default)) (uuid "7456e987-9f35-521b-9544-25f545acb6dd"))
@@ -706,9 +877,9 @@
 (junction (at 63.5 104.14) (diameter 0) (color 0 0 0 0) (uuid "69f7bfe3-ad52-52cd-a46b-bcb8620d10f8"))
 (symbol (lib_id "Device:C") (at 63.5 110.49 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "8e58db05-7065-58fa-9573-7bfe5f16fea4") (property "Reference" "C37" (at 66.04 109.22 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "DNP" (at 66.04 111.76 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 63.5 110.49 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 63.5 110.49 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 63.5 110.49 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "57fd2666-0624-5e17-a47c-f63cda560a03")) (pin "2" (uuid "4b62d42b-f9d2-5c74-a939-8468f9930c70")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "C37") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "C437") (unit 1)))))
 (wire (pts (xy 63.5 104.14) (xy 63.5 106.68)) (stroke (width 0) (type default)) (uuid "4f023c9d-67f1-5708-8fc6-8410f49e0779"))
-(symbol (lib_id "power:GND") (at 63.5 114.3 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "8e55a514-c4ba-5ebb-ac18-db37e42872b7") (property "Reference" "#PWR8008" (at 66.04 113.03 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 63.5 119.38 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 63.5 114.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 63.5 114.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 63.5 114.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "d9882abd-270d-538f-8a84-617cab3f69a0")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8008") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8408") (unit 1)))))
+(symbol (lib_id "power:GND") (at 63.5 114.3 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "59458f84-b679-54a8-ba11-d8549cbfcf86") (property "Reference" "#PWR8009" (at 66.04 113.03 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 63.5 119.38 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 63.5 114.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 63.5 114.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 63.5 114.3 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "808c0d2f-d30d-5abb-ae82-30f938193fcb")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "#PWR8009") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "#PWR8409") (unit 1)))))
 (symbol (lib_id "Device:C") (at 77.47 104.14 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "6ea919d0-acba-5ba9-8895-e4c27c229082") (property "Reference" "C38" (at 77.47 99.06 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "18pF" (at 77.47 101.6 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 77.47 104.14 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 77.47 104.14 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 77.47 104.14 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "GRM0335C1H180GA01D" (at 77.47 104.14 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Murata" (at 77.47 104.14 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "7be3366c-ad69-5c6a-b895-9cf37db21e4c")) (pin "2" (uuid "e5c23dc0-d7b5-5e39-8a0e-bf7bbe99926c")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/19493c26-bb19-5791-8d3d-4842976ff842" (reference "C38") (unit 1)) (path "/a845a836-2ec6-5210-bbf0-51911936ca74/b5f9e469-0909-5bba-927b-fc6cfdfb19ec/0632350b-226f-519d-92ab-ed6575895e4c" (reference "C438") (unit 1)))))
 (wire (pts (xy 81.28 104.14) (xy 86.36 104.14)) (stroke (width 0) (type default)) (uuid "97f4f9e4-dd3a-5b2b-b089-8c40417f817c"))
 (label "HF_RX" (at 86.36 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4ee02b96-c51c-5483-87af-d82b4300f699"))
-(text "No antenna switch: the receive path joins the transmit path after the filter.\nEvery value up to L35 is from Semtech's own board (LR2021 module e788v01a). Copy its layout too, or the values will need tuning.\nFL31 keeps the other radio's signal out and cuts harmonics again.\nNever transmit without the antenna or a 50 ohm load." (exclude_from_sim no) (at 43.18 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "97de4c97-3f7d-50b2-9e61-630a31a3eed0"))
+(text "No antenna switch: the receive path joins the transmit path after the filter.\nEvery value up to L35 is from Semtech's own board (LR2021 module e788v01a). Copy its layout too, or the values will need tuning.\nFL31 keeps the other radio's signal out and cuts harmonics again. D31 guards the jack against static.\nNever transmit without the antenna or a 50 ohm load." (exclude_from_sim no) (at 43.18 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "97de4c97-3f7d-50b2-9e61-630a31a3eed0"))
 )
