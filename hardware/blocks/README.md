@@ -2,13 +2,13 @@
 
 Circuits that several Astra boards use, drawn once. Each board places them as hierarchical sheets that point to these files. Edit a block here and every board that uses it changes.
 
-**Status: draft. KiCad's electrical checks pass on both boards. Nobody else has reviewed them and nothing has been built.**
+**Status: draft. KiCad's electrical checks pass on all three boards. Nobody else has reviewed them and nothing has been built.**
 
 | Block | What it does | Used by |
 |---|---|---|
-| `mcu_stm32h563` | STM32H563RIT6 with its clock, supplies, status LED and debug connector. The Ethernet pins have fixed names and every other free pin comes out under its port name | `astra_radio` |
-| `t1_phy` | DP83TC814 Ethernet PHY with its straps, clock and supplies | `astra_radio` |
-| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_flight` twice |
+| `mcu_stm32h563` | STM32H563RIT6 with its clock, supplies, status LED and debug connector. The Ethernet pins have fixed names and every other free pin comes out under its port name | `astra_radio`, `astra_lora` |
+| `t1_phy` | DP83TC814 Ethernet PHY with its straps, clock and supplies | `astra_radio`, `astra_lora` |
+| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_lora`, `astra_flight` twice |
 | `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | `astra_flight` twice |
 
 The four ESC ports on the flight computer are not a block. They carry no power and use a different termination.
