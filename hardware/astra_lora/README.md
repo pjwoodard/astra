@@ -112,7 +112,7 @@ The 900 MHz band is 26 MHz wide. That gives about 12 channels at FLRC 1.3 Mb/s w
 ## Firmware notes
 
 - Set VTCXO to 3.0 V and start the TCXO before anything else (`SetTcxoMode`, tune 6).
-- Use the datasheet's power tables 7-16 and 7-18. Other amplifier settings can damage the chip.
+- Use the power tables in datasheet rev 2.2: 7-19 for 915 MHz and 7-21 for 2.4 GHz. Semtech changed these values in July 2026, so do not copy older ones. Other amplifier settings can damage the chip.
 - Run the processor at 120 MHz. That gives 48 MHz for USB and 15 MHz for both SPI ports. The LR2021 allows 16 MHz.
 - Turn off USB VBUS sensing on PA9. USB presence is on PA3.
 - The Ethernet chip starts in managed mode, address 0. Firmware starts the link over MDIO.
