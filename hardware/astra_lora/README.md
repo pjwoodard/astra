@@ -31,7 +31,9 @@ The height and weight are estimates. Every part was checked to fit with 0.3 mm a
 
 **Why not one board?** Everything also fits on one 46.9 x 35 mm board with parts on both sides. But ground vias packed along every antenna path would come out among the parts on the back, so Semtech's layout could not be copied cleanly. Two boards also let you change one without the other.
 
-**Mounting:** the target is too narrow for the 30.5 mm stack holes. Two M2 screws and the connector join the boards, and a ledge in the case holds the far edge of the radio board. The case then goes on the frame. The TBS Source One V5 has 22 mm standoffs at the back, just over the 20.7 mm target. Its width there is not published, so measure it. The Walksnail video transmitter wants the same spot.
+**Mounting:** the radio sits on top of the flight stack, long side front to back. The 30.5 mm stack holes fall under the boards, so the boards have none. Four flat-head M3 screws go through a 3 mm case floor into standoffs on the flight computer. Two M2 screws and the connector join the boards, and a ledge in the case holds the far edge of the radio board.
+
+The TBS Source One V5 needs a taller body for this. Its stack stands on the middle plate, where the room is 22 mm, not the 30 mm of the front standoffs. The plan is 45 mm standoffs at the back and 50 mm plus a 3 mm spacer at the front, with a printed camera mount in place of the carbon camera plates. Estimated, not measured: ESC and flight controller 21 mm, gap 3 mm, radio in its case 19 mm, 2 mm spare.
 
 Open each project in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). `astra_radio` is a separate, larger design and is unchanged.
 
