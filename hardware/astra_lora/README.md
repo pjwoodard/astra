@@ -38,7 +38,7 @@ The TBS Source One V5 needs a taller body for this. Its stack stands on the midd
 From the 3D model of the quad:
 
 - **Antenna cables:** 120 mm for 900 MHz, about 90 mm for the 2.4 GHz antenna on the tail.
-- **USB:** the floor plan puts `J20` on a short edge, where the frame's front posts block it. Load firmware before mounting the radio, or move `J20` before layout.
+- **USB:** the floor plan now has `J20` on the long edge, opposite the antenna jacks, because the frame's front posts blocked the short edge. This is a proposal that Parker can still turn down. The circuit is the same.
 
 Open each project in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). `astra_radio` is a separate, larger design and is unchanged.
 
