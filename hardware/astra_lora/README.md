@@ -23,22 +23,19 @@ Each is 44 x 32 mm. `J10` and `J11` join them, 4 mm apart, with matching pin num
 
 | | Target | This design |
 |---|---|---|
-| Boards | | 44 x 32 mm, about 14 mm tall |
-| In a printed case | 46.9 x 35 x 20.7 mm | 46.9 x 42.4 mm, about 19 mm tall. The stack screw heads stick out past the boards |
-| Weight with shields and case | 41 g | About 30 g, estimated before the case was widened |
+| Overall | 46.9 x 35 x 20.7 mm in its case | 44 x 32 x 14 mm bare, plus the tray |
+| Weight | 41 g with its case | Under 30 g without a case (estimated) |
 
 The height and weight are estimates. Every part was checked to fit with 0.3 mm around it, leaving over half of the main board's top and a third of its bottom free for tracks.
 
 **Why not one board?** Everything also fits on one 46.9 x 35 mm board with parts on both sides. But ground vias packed along every antenna path would come out among the parts on the back, so Semtech's layout could not be copied cleanly. Two boards also let you change one without the other.
 
-**Mounting:** the radio sits on top of the flight stack, long side front to back. The 30.5 mm stack holes fall under the boards, so the boards have none. Four flat-head M3 screws go through a 3 mm case floor into standoffs on the flight computer. Two M2 screws and the connector join the boards, and a ledge in the case holds the far edge of the radio board.
+**Mounting on the 5 inch quad:** no case. The boards sit on a small printed tray in the tail bay, antenna jacks toward the tail, so the frame keeps its stock posts. Four M2 holes hold the main board. `H1`, `H2` and the connector hold the radio board. Its other long edge has no room for screws beside the shields, so the tray must support it.
 
-The TBS Source One V5 needs a taller body for this. Its stack stands on the middle plate, where the room is 22 mm, not the 30 mm of the front standoffs. The plan is 45 mm standoffs at the back and 50 mm plus a 3 mm spacer at the front, with a printed camera mount in place of the carbon camera plates. Estimated, not measured: ESC and flight controller 21 mm, gap 3 mm, radio in its case 19 mm, 2 mm spare.
-
-From the 3D model of the quad:
-
-- **Antenna cables:** 120 mm for 900 MHz, about 90 mm for the 2.4 GHz antenna on the tail.
-- **USB:** the floor plan now has `J20` on the long edge, opposite the antenna jacks, because the frame's front posts blocked the short edge. This is a proposal that Parker can still turn down. The circuit is the same.
+- **USB:** `J20` is on the short edge, next to `J2`. A plug fits there with the radio mounted. Take the props off first.
+- **Height underneath:** the tray floor runs under the middle 26 mm of the main board. The tallest part there is `C305`, up to 2.7 mm.
+- **Debug pads:** the tray covers `J101`. Take the radio off the quad to use a debugger.
+- **Protection:** coat the bare boards against dirt and water, and mask the connectors first. Clamp the antenna cables.
 
 Open each project in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). `astra_radio` is a separate, larger design and is unchanged.
 
@@ -73,7 +70,7 @@ Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are
 | Processor | `STM32F407VET6` | Replaces the scarce STM32H563. Two free SPI ports and Ethernet |
 | Ethernet | NXP `TJA1101BHN/0Z` | Replaces the scarce DP83TC814 |
 | 5 V converter | `LMR16010PDDAR` | Replaces the scarce LMR36510 |
-| Antenna jacks | Hirose `U.FL-R-SMT-1` | Small and light. ExpressLRS and Crossfire T antennas come with this plug. Clamp the cables in the case: vibration can shake the plug off, and it is rated for only about 30 connections |
+| Antenna jacks | Hirose `U.FL-R-SMT-1` | Small and light. ExpressLRS and Crossfire T antennas come with this plug. Clamp the cables to the tray: vibration can shake the plug off, and it is rated for only about 30 connections |
 | Board connector | Hirose `DF40`, 40 pins, 4 mm | 16 signals, 6 pins of 3.3 V, 18 of ground |
 
 [astra_lora_bom.csv](astra_lora_bom.csv) and [astra_lora_rf_bom.csv](../astra_lora_rf/astra_lora_rf_bom.csv) list every part with stock, price, seller and date. The second has a column for the extra parts radio B needs.
