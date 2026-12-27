@@ -132,7 +132,7 @@ About 1.9 W with one radio transmitting and 2.0 W with both, or 0.07 A from the 
 3. Give radio B the same RF layout as radio A's 2.4 GHz side.
 4. 50 ohm lines from the filters to the SMA connectors. Get the width from the board maker's calculator.
 5. Put the two radios at opposite ends of the board, with the 5 V converter and Ethernet away from both.
-6. The matching parts are 0201 size. Have the board shop fit them.
+6. The matching parts and the resistors on the radio control lines are 0201 size (0.6 x 0.3 mm). Have the board shop fit them. The radio supply capacitors are 0402, the same as on Semtech's board, so its positions fit.
 7. Send the schematic and layout to Semtech. They offer a design review.
 
 ## Bring-up
