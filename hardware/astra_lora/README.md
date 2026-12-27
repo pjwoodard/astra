@@ -166,7 +166,7 @@ The 5 V converter has a flat 1.8 mm inductor to save height. It saturates at 0.9
 
 ## Flying before the flight computer is ready
 
-`TP103` (serial out), `TP104` (serial in), `TP7` (5 V in) and `TP2` (ground) can be wired to a stock flight controller such as the SpeedyBee. The radio would then act as a control receiver, once its firmware speaks the CRSF protocol. Video would still need the Ethernet cable.
+`TP103` (serial out), `TP104` (serial in), `TP7` (5 V in) and `TP2` (ground) can be wired to a stock flight controller. The radio would then act as a control receiver, once its firmware speaks the CRSF protocol. Video would still need the Ethernet cable.
 
 ## Layout
 
