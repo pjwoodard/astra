@@ -2,13 +2,15 @@
 
 Circuits that several Astra boards use, drawn once. Each board places them as hierarchical sheets that point to these files. Edit a block here and every board that uses it changes.
 
-**Status: draft. KiCad's electrical checks pass on both boards. Nobody else has reviewed them and nothing has been built.**
+**Status: draft. KiCad's electrical checks pass on all three boards. Nobody else has reviewed them and nothing has been built.**
 
 | Block | What it does | Used by |
 |---|---|---|
 | `mcu_stm32h563` | STM32H563RIT6 with its clock, supplies, status LED and debug connector. The Ethernet pins have fixed names and every other free pin comes out under its port name | `astra_radio` |
+| `mcu_stm32f407` | The same job with an STM32F407VET6, which is far easier to buy | `astra_lora` |
 | `t1_phy` | DP83TC814 Ethernet PHY with its straps, clock and supplies | `astra_radio` |
-| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_flight` twice |
+| `t1_phy_tja1101` | The same job with an NXP TJA1101B, which is far easier to buy. Same sheet pins as `t1_phy` | `astra_lora` |
+| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_lora`, `astra_flight` twice |
 | `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | `astra_flight` twice |
 
 The four ESC ports on the flight computer are not a block. They carry no power and use a different termination.
@@ -24,8 +26,8 @@ The four ESC ports on the flight computer are not a block. They carry no power a
 
 | Block | Numbers |
 |---|---|
-| `mcu_stm32h563` | 101 up |
-| `t1_phy` | 201 up |
+| `mcu_stm32h563`, `mcu_stm32f407` | 101 up |
+| `t1_phy`, `t1_phy_tja1101` | 201 up |
 | `podl_line` | 301 up, second copy 501 up |
 | `podl_source` | 401 up, second copy 601 up |
 
@@ -39,7 +41,7 @@ So U201 is the Ethernet PHY on every board that has one. If you re-annotate a bo
 
 ## Part numbers to buy
 
-The parts in `mcu_stm32h563`, `t1_phy` and `podl_line` carry exact part numbers in the `MPN` and `Manufacturer` fields. `podl_source` does not yet.
+The parts in the processor, Ethernet and `podl_line` blocks carry exact part numbers in the `MPN` and `Manufacturer` fields. `podl_source` does not yet.
 
 `D302` in `podl_line` must be the bidirectional `SMAJ30CA`. A plain `SMAJ30A` would be fitted backwards and short the 28 V.
 
@@ -67,8 +69,19 @@ Checked 2026-12-26. Stock moves, and some of these pages were stored copies, so 
 
 TI lists the `DP83TC814` as pin-for-pin compatible. It drops only the TC-10 sleep and wake feature, which we don't use. The block now uses it, because it is the one US distributors stock. Its pins 8 and 10 must float, so `R204` (WAKE) and `R205` (INH) are marked do-not-fit. Fit both if you use a `DP83TC812R`. The RMII leader straps are the same.
 
+### The easier parts
+
+`mcu_stm32f407` and `t1_phy_tja1101` were drawn for `astra_lora` because the STM32H563 and DP83TC814 are hard to buy. Seen on 2026-12-26 and 27, some on stored pages:
+
+| Part | Stock |
+| :--- | :--- |
+| `STM32F407VET6` | Newark 11,472, Mouser 2,282, JLCPCB 657 |
+| `TJA1101BHN/0Z` | Mouser 4,482, NXP direct 6,973, Avnet 32,000 (4,000 minimum) |
+
+`t1_phy_tja1101` can replace `t1_phy` on another board without changing its sheet pins. The firmware driver differs, and the link LED goes away because the chip has no LED pin. The processors differ more: `mcu_stm32f407` offers PB9, PB10 and PB15 where `mcu_stm32h563` offers PB2, PB4 and PB13, and it is slower.
+
 ## Check before layout
 
-1. **Pin functions:** confirm the STM32H563 pin map in CubeMX.
+1. **Pin functions:** confirm the STM32H563 and STM32F407 pin maps in CubeMX.
 2. **Choke:** TI says to keep all metal out from under `FL301`.
 3. **Footprints:** `Astra_Blocks.pretty` was drawn from the TDK and Coilcraft land patterns. Compare `FL301` and `L301` with the real parts before ordering boards.
