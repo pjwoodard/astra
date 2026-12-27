@@ -2778,267 +2778,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:LMR33640ADDA"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LMR33640ADDA"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmr33640.pdf"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Simple Switcher Synchronous Buck Regulator, Vin=3.8-36V, Iout=4A, F=400kHz, Adjustable output voltage, HSOP-8"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "simple-switcher synchronous buck step-down voltage-regulator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Texas*HSOP*1EP*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LMR33640ADDA_0_1"
-				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "LMR33640ADDA_1_1"
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -5.08 180)
-					(length 2.54)
-					(name "PG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at -10.16 -5.08 0)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "BOOT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+		(symbol "astra_lora:LMR16010P" (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27)))) (property "Value" "LMR16010P" (at 0 10.16 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr16010.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "Step-down converter, 4.3 to 60 V in, 1 A, power good" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "ki_keywords" "buck converter" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "LMR16010P_0_1" (rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "LMR16010P_1_1" (pin power_in line (at -10.16 5.08 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -10.16 0 0) (length 2.54) (name "EN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -10.16 -5.08 0) (length 2.54) (name "RT" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at 10.16 5.08 180) (length 2.54) (name "BOOT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin output line (at 10.16 2.54 180) (length 2.54) (name "SW" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin input line (at 10.16 -2.54 180) (length 2.54) (name "FB" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 10.16 -5.08 180) (length 2.54) (name "PG" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin power_in line (at 2.54 -10.16 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))))
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -3643,7 +3386,7 @@
 		)
 		(uuid "679ae629-dc77-5868-8eb5-60852af483fd")
 	)
-	(text "About 270 mA while transmitting at 22 dBm (estimated):\n120 mA radio, the rest processor and Ethernet.\nThe regulator is rated 1 A and gives off about 0.4 W. Give its tab copper.\nUSB runs the whole board, radio included."
+	(text "About 320 mA with radio A transmitting at 22 dBm (estimated), about 345 mA\nwith radio B as well: 105 mA radio A, 105 mA Ethernet, the rest processor.\nThe regulator is rated 1 A and gives off about 0.5 W. Give its tab copper.\nUSB runs the whole board, radio included."
 		(exclude_from_sim no)
 		(at 317.5 160.02 0)
 		(effects
@@ -3689,7 +3432,7 @@
 		)
 		(uuid "c08eac81-0713-5d7f-9cc5-585441e0a9c1")
 	)
-	(text "5.0 V, with the values from TI's 5 V example. The 3.3 V regulator runs from it.\nWhole board: about 1.6 W while transmitting, or 0.06 A from 28 V (estimated)."
+	(text "5.0 V at about 500 kHz, with values from TI's datasheet. The 3.3 V regulator runs from it.\nWhole board: about 1.9 W with one radio transmitting, 2.0 W with both, or 0.07 A from 28 V (estimated)."
 		(exclude_from_sim no)
 		(at 157.48 118 0)
 		(effects
@@ -5251,7 +4994,7 @@
 		)
 		(uuid "e66deef5-6fa6-5134-b17c-efe8bebbbbc1")
 	)
-	(label "BK_VCC"
+	(label "BK_RT"
 		(at 205.74 90.17 90)
 		(effects
 			(font
@@ -5261,7 +5004,7 @@
 		)
 		(uuid "fa2f0e8b-88ab-5efa-a3cb-9d4e74509f42")
 	)
-	(label "BK_VCC"
+	(label "BK_RT"
 		(at 233.68 55.88 180)
 		(effects
 			(font
@@ -7029,110 +6772,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 205.74 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f5c5b40-f669-52ee-960f-870af1514325")
-		(property "Reference" "C7"
-			(at 208.28 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF 16V"
-			(at 208.28 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 205.74 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B105KA8NNNC"
-			(at 205.74 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 205.74 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cde84f9f-d79a-5b1c-ae03-7085186517e1")
-		)
-		(pin "2"
-			(uuid "b3d8d1fb-630d-52e5-a005-ba7e2c361fc5")
-		)
-		(instances
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 50.8 109.22 0)
 		(unit 1)
@@ -8296,110 +7935,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 243.84 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b402ffb-f323-5e5e-9266-290c66cff489")
-		(property "Reference" "R3"
-			(at 246.38 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "24.9k 1%"
-			(at 246.38 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 243.84 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 243.84 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0402FR-0724K9L"
-			(at 243.84 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 243.84 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "27a4cd80-cbf6-56f8-927c-ff93d0db68da")
-		)
-		(pin "2"
-			(uuid "a40a17ed-b0cc-5518-8012-10f4a3ee9d09")
-		)
-		(instances
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 284.48 160.02 0)
 		(unit 1)
@@ -9474,131 +9009,6 @@
 			(project "astra_lora"
 				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Switching:LMR33640ADDA")
-		(at 246.38 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8db7ec5e-6c31-56ed-a0bd-8939f88cdab1")
-		(property "Reference" "U4"
-			(at 237.49 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LMR36510ADDAR"
-			(at 246.38 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
-			(at 246.38 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 246.38 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LMR36510ADDAR"
-			(at 246.38 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 246.38 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8de4a19d-f3d3-5214-9081-09f3b2031463")
-		)
-		(pin "2"
-			(uuid "e274a731-3d0d-5e05-b88d-2107de1de76c")
-		)
-		(pin "3"
-			(uuid "72fcb848-79a3-5a6f-a4c9-4f15d4505177")
-		)
-		(pin "4"
-			(uuid "a9efe3b6-cd76-57e2-9f26-89bb887d976c")
-		)
-		(pin "5"
-			(uuid "f1dece3c-4437-52e1-b7ee-ce5ca08a6fc9")
-		)
-		(pin "6"
-			(uuid "77195c17-8e23-5032-b584-718fc1a55e03")
-		)
-		(pin "7"
-			(uuid "419c12b5-b9e5-5eca-8cea-d7ea02707fb1")
-		)
-		(pin "8"
-			(uuid "1750c526-90de-5d44-a163-1427ded1a317")
-		)
-		(pin "9"
-			(uuid "7edb9947-3227-59d2-ba2e-f0f96f577b34")
-		)
-		(instances
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -13619,4 +13029,12 @@
 			)
 		)
 	)
+(symbol (lib_id "astra_lora:LMR16010P") (at 246.38 50.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "255b48d8-0ffc-54e4-9883-aaba30ed9f15") (property "Reference" "U4" (at 237.49 39.37 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "LMR16010PDDAR" (at 246.38 39.37 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias" (at 246.38 50.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr16010.pdf" (at 246.38 50.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 246.38 50.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "LMR16010PDDAR" (at 246.38 50.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Texas Instruments" (at 246.38 50.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "2" (uuid "07a4e028-143b-5304-9760-a00fb42561ca")) (pin "3" (uuid "f3ed6da7-ad5b-542f-a9d3-504d59281f9d")) (pin "4" (uuid "8bc58f81-bc9f-597e-b4a0-75d68066f3f3")) (pin "1" (uuid "272a5495-5664-579d-99f8-87d446c0695a")) (pin "8" (uuid "78f70cc3-4ef1-5b70-bed3-91660c5c3c59")) (pin "5" (uuid "1ef7d545-63e7-5326-9009-e20f6b6fa6ba")) (pin "6" (uuid "7378c8d7-2e65-5b48-b2e7-62a9f3b75fae")) (pin "7" (uuid "fc0602c4-3efc-557b-8a88-82ed3320fdb0")) (pin "9" (uuid "4a38ea0f-b6c1-55e2-a845-5d14bae3aae0")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe" (reference "U4") (unit 1)))))
+(wire (pts (xy 248.92 60.96) (xy 246.38 60.96)) (stroke (width 0) (type default)) (uuid "c3e4a64b-bd08-5a7d-a117-36d12df574f5"))
+(symbol (lib_id "Device:R") (at 205.74 96.52 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ec76bd69-18ba-552e-9b48-01844aacf758") (property "Reference" "R14" (at 208.28 95.25 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "49.9k 1%" (at 208.28 97.79 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 205.74 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 205.74 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 205.74 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "RC0402FR-0749K9L" (at 205.74 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "YAGEO" (at 205.74 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "979e73d5-2b0c-535a-afad-d871b5c886fe")) (pin "2" (uuid "cbc4e52a-7f13-5c8d-92e6-1dea7a03a189")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe" (reference "R14") (unit 1)))))
+(symbol (lib_id "Device:R") (at 243.84 96.52 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2708e07d-fc1c-5a48-aa91-14ca797ac1da") (property "Reference" "R3" (at 246.38 95.25 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "17.8k 1%" (at 246.38 97.79 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 243.84 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 243.84 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 243.84 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "RC0402FR-0717K8L" (at 243.84 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "YAGEO" (at 243.84 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "b0075406-38e5-527b-be60-ae7bcfce7eed")) (pin "2" (uuid "cab98c00-a441-511d-a1ac-ca91797dd4bd")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe" (reference "R3") (unit 1)))))
+(symbol (lib_id "Device:D_Schottky") (at 271.78 54.61 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b851e3aa-b9b2-531d-9b64-80cfd6d5a3e7") (property "Reference" "D9" (at 273.685 53.34 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "B160 60V 1A" (at 273.685 55.88 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Diode_SMD:D_SMA" (at 271.78 54.61 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 271.78 54.61 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 271.78 54.61 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "B160-13-F" (at 271.78 54.61 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Diodes Incorporated" (at 271.78 54.61 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "7a7dbfeb-c804-5658-beea-a7764a955e93")) (pin "2" (uuid "02ebff00-68b6-52a4-9591-61a1999fcc18")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe" (reference "D9") (unit 1)))))
+(wire (pts (xy 271.78 48.26) (xy 271.78 50.8)) (stroke (width 0) (type default)) (uuid "e2efdda2-12a0-5e74-8756-4246ccf6c337"))
+(wire (pts (xy 271.78 58.42) (xy 271.78 60.96)) (stroke (width 0) (type default)) (uuid "09798abc-269a-56f4-a7bb-a4108f416bd9"))
+(symbol (lib_id "power:GND") (at 271.78 60.96 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a58cbc63-68e4-5ca8-92a4-c837c556b1bb") (property "Reference" "#PWR94001" (at 274.32 59.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 271.78 66.04 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 271.78 60.96 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 271.78 60.96 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 271.78 60.96 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "8f577da2-a2b9-5698-ab28-ff8f26182db8")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/aba1cce3-be52-572c-a12d-e82a9fb305fe" (reference "#PWR94001") (unit 1)))))
 )

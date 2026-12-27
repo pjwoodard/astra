@@ -250,7 +250,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Control and telemetry at 902 to 928 MHz, up to 22 dBm. One cable to the flight computer carries 100BASE-T1 and 28 V. The same board is the ground station, on USB. Nets that cross sheets are global labels."
+	(text "Long-range LoRa and fast FLRC (up to 2.6 Mb/s) at 902 to 928 MHz, 22 dBm, and at 2.4 GHz, 12 dBm. One cable to the flight computer carries 100BASE-T1 and 28 V. The same board is the ground station, on USB. Nets that cross sheets are global labels."
 		(exclude_from_sim no)
 		(at 20.32 24 0)
 		(effects
@@ -261,7 +261,7 @@
 		)
 		(uuid "0346e89a-a1cd-5bbb-8444-abb02e568fbc")
 	)
-	(text "SX1262 with our own matching network\nTCXO and antenna switch\nOne SMA antenna"
+	(text "Two LR2021 radios, B not fitted at first\nSemtech's own RF values\nThree SMA antennas"
 		(exclude_from_sim no)
 		(at 284.4 56 0)
 		(effects
@@ -272,7 +272,7 @@
 		)
 		(uuid "1f7bb370-8752-5fee-b0cc-da93d6ed8834")
 	)
-	(text "STM32H563, DP83TC814 PHY\nPoDL line. Shared blocks from ../blocks"
+	(text "STM32F407, TJA1101B Ethernet PHY\nPoDL line. Shared blocks from ../blocks"
 		(exclude_from_sim no)
 		(at 30.4 56 0)
 		(effects
@@ -283,7 +283,7 @@
 		)
 		(uuid "2b75d259-d779-59e2-8a4f-e770b4df1dec")
 	)
-	(text "Draft. Settle before ordering boards:\n1. The RF values are calculated starting points. Tune them on the first board.\n2. Copy the RF part of the layout from Semtech AN1200.40, on four layers.\n3. Never transmit without an antenna or a 50 ohm load."
+	(text "Draft. Settle before ordering boards:\n1. Copy the RF layout from Semtech's LR2021 module, on four layers.\n2. Send the schematic and layout to Semtech for their design review.\n3. Never transmit without an antenna or a 50 ohm load."
 		(exclude_from_sim no)
 		(at 25.4 125 0)
 		(effects
@@ -294,7 +294,7 @@
 		)
 		(uuid "d51a4f3c-7c5e-5035-a17a-d0316fa320fc")
 	)
-	(text "Astra LoRa radio, revision 1"
+	(text "Astra LoRa radio, revision 2"
 		(exclude_from_sim no)
 		(at 20.32 15.24 0)
 		(effects

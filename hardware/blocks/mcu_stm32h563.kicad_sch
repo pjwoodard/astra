@@ -5923,12 +5923,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C105")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6029,12 +6023,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C112")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "C112")
 					(unit 1)
 				)
@@ -6143,12 +6131,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C107")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6249,12 +6231,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C111")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "C111")
 					(unit 1)
 				)
@@ -6363,12 +6339,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "D101")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6441,12 +6411,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1008")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1008")
 					(unit 1)
 				)
@@ -6551,12 +6515,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C108")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "C108")
 					(unit 1)
 				)
@@ -6701,12 +6659,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "J101")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6807,12 +6759,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C114")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "C114")
 					(unit 1)
 				)
@@ -6921,12 +6867,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C102")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -6999,12 +6939,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1004")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1004")
 					(unit 1)
 				)
@@ -7113,12 +7047,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C109")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7195,12 +7123,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1007")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7273,12 +7195,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#FLG1013")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#FLG1013")
 					(unit 1)
 				)
@@ -7383,12 +7299,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "FB101")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7461,12 +7371,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1015")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1015")
 					(unit 1)
 				)
@@ -7575,12 +7479,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C106")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7653,12 +7551,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1005")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1005")
 					(unit 1)
 				)
@@ -7739,12 +7631,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1009")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7817,12 +7703,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1001")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1001")
 					(unit 1)
 				)
@@ -7903,12 +7783,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1012")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -7985,12 +7859,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1011")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -8063,12 +7931,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1010")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1010")
 					(unit 1)
 				)
@@ -8177,12 +8039,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C113")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -8283,12 +8139,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C110")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "C110")
 					(unit 1)
 				)
@@ -8583,12 +8433,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "U101")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -8693,12 +8537,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "R101")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -8771,12 +8609,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1014")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1014")
 					(unit 1)
 				)
@@ -8891,12 +8723,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "Y101")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -9001,12 +8827,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C104")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -9079,12 +8899,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1016")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1016")
 					(unit 1)
 				)
@@ -9164,12 +8978,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "TP101")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "TP101")
 					(unit 1)
 				)
@@ -9278,12 +9086,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "R102")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -9356,12 +9158,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1003")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1003")
 					(unit 1)
 				)
@@ -9442,12 +9238,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1006")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -9524,12 +9314,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1002")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -9602,12 +9386,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "#PWR1017")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "#PWR1017")
 					(unit 1)
 				)
@@ -9716,12 +9494,6 @@
 					(unit 1)
 				)
 			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C101")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -9822,12 +9594,6 @@
 		(instances
 			(project "astra_radio"
 				(path "/f48214ed-799b-576f-9424-943e6dce0629/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
-					(reference "C103")
-					(unit 1)
-				)
-			)
-			(project "astra_lora"
-				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded"
 					(reference "C103")
 					(unit 1)
 				)

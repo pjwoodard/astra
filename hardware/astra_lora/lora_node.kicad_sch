@@ -511,40 +511,12 @@
 		(uuid "0d3e2691-1e1e-5ff1-9a5c-7f8eb2056421")
 	)
 	(no_connect
-		(at 78.74 99.06)
-		(uuid "13b000b7-29e6-51b4-b3e9-a27225e7c3d1")
-	)
-	(no_connect
-		(at 78.74 71.12)
-		(uuid "36b7dabd-ff1c-5a1b-99ab-a11ef982890a")
-	)
-	(no_connect
-		(at 78.74 104.14)
-		(uuid "43694e11-c892-50e1-aa1e-d83b6f096bf5")
-	)
-	(no_connect
-		(at 78.74 96.52)
-		(uuid "4c55b8bd-dbc1-5366-9d61-089d957c4247")
-	)
-	(no_connect
-		(at 78.74 88.9)
-		(uuid "57861110-d879-59e3-bed7-78a5376bdd2b")
-	)
-	(no_connect
 		(at 78.74 76.2)
 		(uuid "5a7137e7-ea31-5f2e-a813-5e4bde3cce09")
 	)
 	(no_connect
 		(at 137.16 116.84)
 		(uuid "82eb0efd-219f-56f9-ac5b-7ca03d8649de")
-	)
-	(no_connect
-		(at 137.16 114.3)
-		(uuid "87094b32-054b-5970-a9d2-bd4feb018344")
-	)
-	(no_connect
-		(at 78.74 73.66)
-		(uuid "a97e455a-fd0e-529f-bf43-5f3b183d8efd")
 	)
 	(no_connect
 		(at 137.16 119.38)
@@ -714,10 +686,6 @@
 		)
 		(uuid "7c5ba9a3-3119-5cbf-a124-17b82a08b8d5")
 	)
-	(no_connect
-		(at 78.74 93.98)
-		(uuid "04db4a66-1a1e-5b61-8056-492921da1d7a")
-	)
 	(wire
 		(pts
 			(xy 137.16 88.9) (xy 162.56 88.9)
@@ -747,10 +715,6 @@
 			(type default)
 		)
 		(uuid "9f72c16e-f3b8-5b96-9a8e-2eb515947511")
-	)
-	(no_connect
-		(at 78.74 91.44)
-		(uuid "deaea384-12dd-52be-9cae-be8468156f4c")
 	)
 	(wire
 		(pts
@@ -902,7 +866,7 @@
 		)
 		(uuid "f394ff24-9970-5c54-92bb-07c450968375")
 	)
-	(global_label "RF_MISO"
+	(global_label "RFA_MISO"
 		(shape bidirectional)
 		(at 142.24 109.22 0)
 		(effects
@@ -1034,7 +998,7 @@
 			)
 		)
 	)
-	(global_label "RF_DIO1"
+	(global_label "RFA_DIO8"
 		(shape bidirectional)
 		(at 73.66 101.6 180)
 		(effects
@@ -1100,7 +1064,7 @@
 			)
 		)
 	)
-	(global_label "RF_RESET_N"
+	(global_label "RFA_RESET_N"
 		(shape bidirectional)
 		(at 142.24 104.14 0)
 		(effects
@@ -1166,7 +1130,7 @@
 			)
 		)
 	)
-	(global_label "RF_NSS"
+	(global_label "RFA_NSS"
 		(shape bidirectional)
 		(at 142.24 101.6 0)
 		(effects
@@ -1188,7 +1152,7 @@
 			)
 		)
 	)
-	(global_label "RF_MOSI"
+	(global_label "RFA_MOSI"
 		(shape bidirectional)
 		(at 142.24 111.76 0)
 		(effects
@@ -1210,7 +1174,7 @@
 			)
 		)
 	)
-	(global_label "RF_SCK"
+	(global_label "RFA_SCK"
 		(shape bidirectional)
 		(at 142.24 106.68 0)
 		(effects
@@ -1232,7 +1196,7 @@
 			)
 		)
 	)
-	(global_label "RF_BUSY"
+	(global_label "RFA_BUSY"
 		(shape bidirectional)
 		(at 142.24 121.92 0)
 		(effects
@@ -1564,7 +1528,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../blocks/t1_phy.kicad_sch"
+		(property "Sheetfile" "../blocks/t1_phy_tja1101.kicad_sch"
 			(at 162.56 102.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1739,7 +1703,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../blocks/mcu_stm32h563.kicad_sch"
+		(property "Sheetfile" "../blocks/mcu_stm32f407.kicad_sch"
 			(at 78.74 125.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1870,7 +1834,7 @@
 				(justify left)
 			)
 		)
-		(pin "PB2" bidirectional
+		(pin "PB14" bidirectional
 			(at 78.74 96.52 180)
 			(uuid "0d973322-0e45-502d-b018-9e7a6b1548e3")
 			(effects
@@ -1880,7 +1844,7 @@
 				(justify left)
 			)
 		)
-		(pin "PB4" bidirectional
+		(pin "PB10" bidirectional
 			(at 78.74 99.06 180)
 			(uuid "95966a95-b6f1-52f0-be78-54a110694cf8")
 			(effects
@@ -1900,7 +1864,7 @@
 				(justify left)
 			)
 		)
-		(pin "PB13" bidirectional
+		(pin "PB15" bidirectional
 			(at 78.74 104.14 180)
 			(uuid "a1e9b359-1061-56a8-ab6f-dd2d669c29df")
 			(effects
@@ -1910,7 +1874,7 @@
 				(justify left)
 			)
 		)
-		(pin "PB14" bidirectional
+		(pin "PB9" bidirectional
 			(at 78.74 106.68 180)
 			(uuid "df1722b8-6bce-5636-93d3-fd9b1e99a63f")
 			(effects
@@ -2253,4 +2217,23 @@
 			)
 		)
 	)
+(wire (pts (xy 78.74 91.44) (xy 73.66 91.44)) (stroke (width 0) (type default)) (uuid "6dfb1121-7075-5d52-81c9-3a7df00ac34d"))
+(global_label "RFA_DIO7" (shape bidirectional) (at 73.66 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c05cffd2-de81-5c14-a241-4cfbda0df4df") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 91.44 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 78.74 71.12) (xy 73.66 71.12)) (stroke (width 0) (type default)) (uuid "a527dc18-8163-55af-8c66-2ebb7eba8e5c"))
+(global_label "RFB_NSS" (shape bidirectional) (at 73.66 71.12 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0b02c288-3547-5c6f-a874-c2768c779a2e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 71.12 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 78.74 73.66) (xy 73.66 73.66)) (stroke (width 0) (type default)) (uuid "75b2330f-2c69-55cd-a167-a944576e0332"))
+(global_label "RFB_DIO8" (shape bidirectional) (at 73.66 73.66 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f1440179-fd6b-596c-ad41-07b856ab1418") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 73.66 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 78.74 88.9) (xy 73.66 88.9)) (stroke (width 0) (type default)) (uuid "f0790e53-b93b-57fc-9767-ff83521a9a78"))
+(global_label "RFB_BUSY" (shape bidirectional) (at 73.66 88.9 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "211105d6-38ad-58a2-9efc-deadf342b3e7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 88.9 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 78.74 93.98) (xy 73.66 93.98)) (stroke (width 0) (type default)) (uuid "c3e0782e-c70a-5a6c-9cbc-9d85c71a0975"))
+(global_label "RFB_DIO7" (shape bidirectional) (at 73.66 93.98 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3ab7d01b-67bb-5f3b-b87d-015205d4a002") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 93.98 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 78.74 99.06) (xy 73.66 99.06)) (stroke (width 0) (type default)) (uuid "c36034f2-5b9f-55cd-9bd9-efba777b4a02"))
+(global_label "RFB_SCK" (shape bidirectional) (at 73.66 99.06 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "264f4ae3-3261-5bb3-b011-5d1ebe277679") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 99.06 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 78.74 96.52) (xy 73.66 96.52)) (stroke (width 0) (type default)) (uuid "1640086d-90a8-5fc6-bcea-812dc0f56125"))
+(global_label "RFB_MISO" (shape bidirectional) (at 73.66 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b9c6f01b-37af-5671-8305-ba8be79f1697") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 96.52 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 78.74 104.14) (xy 73.66 104.14)) (stroke (width 0) (type default)) (uuid "a4b2aad1-8934-5e83-b548-7ec7985bdcc5"))
+(global_label "RFB_MOSI" (shape bidirectional) (at 73.66 104.14 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "aa4c8afe-e8c0-5afc-8ab9-f4a01f059433") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 104.14 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(wire (pts (xy 137.16 114.3) (xy 142.24 114.3)) (stroke (width 0) (type default)) (uuid "67412725-d53c-5841-9844-ab965591a8cc"))
+(global_label "RFB_RESET_N" (shape bidirectional) (at 142.24 114.3 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7cb21b35-610d-5485-ac86-909a010258ca") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 142.24 114.3 0) (hide yes) (effects (font (size 1.27 1.27)))))
+(text "RFA_ is radio A on SPI3. RFB_ is radio B on SPI2, which starts unfitted." (exclude_from_sim no) (at 177.8 147.32 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8295c28e-2b15-59eb-b0e6-f6d11c74e851"))
 )
