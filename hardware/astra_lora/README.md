@@ -24,8 +24,8 @@ Each is 44 x 32 mm. `J10` and `J11` join them, 4 mm apart, with matching pin num
 | | Target | This design |
 |---|---|---|
 | Boards | | 44 x 32 mm, about 14 mm tall |
-| In a printed case, 1.2 mm walls | 46.9 x 35 x 20.7 mm | 46.9 x 34.9 mm, about 17 mm tall |
-| Weight with shields and case | 41 g | About 30 g |
+| In a printed case | 46.9 x 35 x 20.7 mm | 46.9 x 42.4 mm, about 19 mm tall. The stack screw heads stick out past the boards |
+| Weight with shields and case | 41 g | About 30 g, estimated before the case was widened |
 
 The height and weight are estimates. Every part was checked to fit with 0.3 mm around it, leaving over half of the main board's top and a third of its bottom free for tracks.
 
@@ -34,6 +34,11 @@ The height and weight are estimates. Every part was checked to fit with 0.3 mm a
 **Mounting:** the radio sits on top of the flight stack, long side front to back. The 30.5 mm stack holes fall under the boards, so the boards have none. Four flat-head M3 screws go through a 3 mm case floor into standoffs on the flight computer. Two M2 screws and the connector join the boards, and a ledge in the case holds the far edge of the radio board.
 
 The TBS Source One V5 needs a taller body for this. Its stack stands on the middle plate, where the room is 22 mm, not the 30 mm of the front standoffs. The plan is 45 mm standoffs at the back and 50 mm plus a 3 mm spacer at the front, with a printed camera mount in place of the carbon camera plates. Estimated, not measured: ESC and flight controller 21 mm, gap 3 mm, radio in its case 19 mm, 2 mm spare.
+
+From the 3D model of the quad:
+
+- **Antenna cables:** 120 mm for 900 MHz, about 90 mm for the 2.4 GHz antenna on the tail.
+- **USB:** the floor plan puts `J20` on a short edge, where the frame's front posts block it. Load firmware before mounting the radio, or move `J20` before layout.
 
 Open each project in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). `astra_radio` is a separate, larger design and is unchanged.
 
