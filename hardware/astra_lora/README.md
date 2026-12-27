@@ -82,6 +82,12 @@ FLRC rates include 3/4 error correction. LoRa rates use 4/5.
 
 **The processor keeps up (calculated).** Each radio has its own 15 Mb/s SPI port, and the fastest FLRC mode carries 1.95 Mb/s, so the port is busy about 13% of the time. The chip's buffer holds 256 bytes, about 1 ms at that speed, so firmware must refill or empty it in time. `DIO7` can signal that. Changing channel takes about 0.1 ms.
 
+## Metal shield
+
+Semtech calls a metal shield over the radio mandatory for FCC certification (AN1200.66, rev 1.3). Each radio has solder pads for a stock Laird frame, `BMI-S-209-F`, 29.4 x 18.5 mm. The cover is `BMI-S-209-C`. Both start unfitted, so the first boards stay open for probing. Semtech's own shield is custom and smaller, about 21 x 14.5 mm.
+
+With a shield, Semtech expects up to 1.5 dB less sensitivity in 900 MHz FLRC at 1.3 Mb/s and faster, and no loss at 2.4 GHz.
+
 ## US rules for each mode
 
 This is a reading of [15.247](https://www.law.cornell.edu/cfr/text/47/15.247), not legal advice. Measure before relying on it.

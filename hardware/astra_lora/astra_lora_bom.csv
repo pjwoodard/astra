@@ -87,4 +87,6 @@ U201,1,,0,TJA1101BHN/0Z,NXP,TJA1101BHN/0Z,HVQFN-36-1EP_6x6mm_P0.5mm_EP3.9x3.9mm_
 Y1,1,Y401,1,X1G0054410305,Epson,32 MHz TCXO,Epson_TG2016SMN,C3007493: 2846 at $0.5065,,"32 MHz, 2.0 x 1.6 mm. Power it at 3.0 V from VTCXO"
 Y101,1,,0,ECS-80-8-33-JGN-TR3,ECS,8MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,none,Arrow 24000; Mouser 6915; Newark 210,8 pF load
 Y201,1,,0,ABM8-25.000MHZ-10-D1G-T,Abracon,25MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,C5366868: 1499 at $0.8818,Arrow 5000; Mouser 1054; Newark 61,10 pF load
+SH1 (pads only for now),0,SH401 (pads only for now),0,BMI-S-209-F,Laird,29.4 x 18.5 mm frame,Laird_Technologies_BMI-S-209-F_29.36x18.50mm,not checked,DigiKey Canada 71743 at CAD 2.12,Metal shield frame. One per radio for FCC tests
+SH1 (pads only for now),0,SH401 (pads only for now),0,BMI-S-209-C,Laird,cover for the frame,,not checked,DigiKey Canada 6888 of BMI-S-209-C-20 at CAD 1.91,Snaps onto the frame. One per frame
 (off board),2,(off board),1,915 MHz SMA antenna and 2.4 GHz SMA antenna,any,,,,not checked,"6 dBi or less. One of each per board, plus one more 2.4 GHz antenna for radio B"
