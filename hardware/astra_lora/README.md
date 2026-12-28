@@ -46,20 +46,24 @@ An LR2021 can only send or receive at any moment. Two of them on different bands
 | | Radio A | Radio B |
 |---|---|---|
 | Fitted | From the start | Later. Marked do-not-fit in the schematic |
-| Bands | 902 to 928 MHz and 2.4 GHz | 2.4 GHz |
+| Bands | 902 to 928 MHz and 2.4 GHz | The same |
 | Job with one radio fitted | Everything, by taking turns | |
 | Job with both fitted | Video down on 900 MHz | Control up and telemetry down on 2.4 GHz |
-| Antennas | `J4` (900), `J5` (2.4) | `J405` (2.4) |
+| Antennas | `J4` (900), `J5` (2.4) | `J404` (900), `J405` (2.4) |
 
-Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are radio A's plus 400, so `C43` becomes `C443`. Every part in radio B is already in radio A: 41 parts, no new lines on the parts list. Both radios are on the radio board.
+The two are identical and use the same sheets, `lr2021_core`, `rf_2g4` and `rf_900`. Radio B's part numbers are radio A's plus 400, so `C43` becomes `C443`. Radio B is 59 fitted parts, with no new lines on the parts list. Both radios are on the radio board.
+
+**Why both bands on both radios:** either one can take over either job if the other fails. Both can also listen on the same band through separate antennas, and firmware can keep the better copy of each packet. The empty pads cost almost nothing, and adding them later would take a new board. If you only want the send-and-receive split, leave radio B's 900 MHz parts off.
+
+**Never send on one radio while the other listens on the same band.** The transmitter would drown out the receiver, and the filters cannot help within a band.
 
 **Shared:** the 3.3 V supply, the processor and the parts list.
 
 **Separate on purpose:** SPI port, reset, supply filter and 32 MHz clock. One radio can hang or reset without stopping the other. A short on the 3.3 V supply would still stop both. The clock is powered by its own radio chip, so sharing it would tie control to the video radio, and splitting one clock could leave each chip with too weak a signal. A second one costs $0.51.
 
-**Filters:** `FL21`, `FL31` and `FL431` keep each radio's transmitter out of the other's receiver, by about 40 dB (datasheets). They cost 0.3 dB at 900 MHz and 1.0 dB at 2.4 GHz. Keep the antennas apart as well. How well both radios work together has to be measured.
+**Filters:** `FL21`, `FL31`, `FL421` and `FL431` keep each radio's transmitter out of the other's receiver when they use different bands, by about 40 dB (datasheets). They cost 0.3 dB at 900 MHz and 1.0 dB at 2.4 GHz. Keep the antennas apart as well. How well both radios work together has to be measured.
 
-**Surge diodes:** `D21`, `D31` and `D431` guard the antenna jacks against static. Semtech fits the same `RClamp2271ZC` on its board. It adds at most 0.2 pF. The board works without them.
+**Surge diodes:** `D21`, `D31`, `D421` and `D431` guard the antenna jacks against static. Semtech fits the same `RClamp2271ZC` on its board. It adds at most 0.2 pF. The board works without them.
 
 ## Parts
 
@@ -189,7 +193,7 @@ The stackups are published. The widths are calculated, so check them in JLCPCB's
 
 1. Copy the placement and layer spacing of Semtech's `e788v01a` module for each band. Its Altium files and Gerbers are in the reference design download.
 2. Keep layer 2 solid ground. The back holds only `J11`, so the ground vias can go where Semtech has them.
-3. Give radio B the same layout as radio A's 2.4 GHz side.
+3. Give radio B the same layout as radio A, 22 mm to the left. Only its lines to the jacks differ, because `J405` has to clear `H1`.
 4. 50 ohm lines from the filters to the jacks, all along one long edge. The width is in the table above.
 5. The matching parts and the resistors on the radio control lines are 0201 size (0.6 x 0.3 mm). Have the board shop fit them. The radio supply capacitors are 0402, the same as on Semtech's board, so its positions fit.
 
@@ -208,7 +212,7 @@ Send the schematic and layout to Semtech. They offer a design review.
 3. **Power.** Start low, then go up to 22 dBm at 900 MHz and 12 dBm at 2.4 GHz. Measure output, supply current and harmonics. The datasheet gives 105 mA and 23 mA for the radio.
 4. **Two boards on the bench**, joined through at least 60 dB of attenuators. Count lost packets in LoRa, then FLRC. Then add hopping.
 5. **Ethernet and PoDL**, as in the [astra_radio tests](../astra_radio/README.md#tests), including a link to the flight computer's `LAN9374`.
-6. **Radio B.** Fit it, then measure how much sensitivity each radio loses while the other transmits.
+6. **Radio B.** Fit it, then measure how much sensitivity each radio loses while the other transmits on the other band.
 7. **Outside**, on the ground first.
 
 Useful tools: a NanoVNA, U.FL to SMA adapter cables, a set of SMA attenuators, a 50 ohm load and a cheap SDR receiver.

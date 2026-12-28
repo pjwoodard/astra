@@ -1,11 +1,11 @@
 References,Qty per board,Radio B references,Extra qty to fit radio B,Manufacturer part number,Manufacturer,Value,Footprint,JLCPCB number: stock and price (seen 2026-12-27),Other sellers: stock (seen 2026-12-26 or 27),Note
-C21 C31,2,C431,1,GRM0335C1E470JA01D,Murata,47pF,Semtech_0201,C85888: 9094 at $0.005,,Semtech's value. Do not substitute another type
-C22,1,,0,GRM0335C1E220JA01D,Murata,22pF,Semtech_0201,C76919: 23930 at $0.0034,,Semtech's value. Do not substitute another type
-C23,1,,0,GRM0335C1H7R5CA01D,Murata,7.5pF,Semtech_0201,C237270: 12755 at $0.0022,,Semtech's value. Do not substitute another type
-C24 C26,2,,0,GRM0335C1H1R8BA01D,Murata,1.8pF,Semtech_0201,C161415: 30885 at $0.0105,,Semtech's value. Do not substitute another type
-C25,1,,0,GRM0335C1H3R9BA01D,Murata,3.9pF,Semtech_0201,C156225: 33416 at $0.0081,,Semtech's value. Do not substitute another type
-C27,1,,0,GRM0335C1H2R2WA01D,Murata,2.2pF,Semtech_0201,C384977: 12736 at $0.016,,Semtech's value. Do not substitute another type
-C28 C38,2,C438,1,GRM0335C1H180GA01D,Murata,18pF,Semtech_0201,C161409: 67329 at $0.0114,,Semtech's value. Do not substitute another type
+C21 C31,2,C421 C431,2,GRM0335C1E470JA01D,Murata,47pF,Semtech_0201,C85888: 9094 at $0.005,,Semtech's value. Do not substitute another type
+C22,1,C422,1,GRM0335C1E220JA01D,Murata,22pF,Semtech_0201,C76919: 23930 at $0.0034,,Semtech's value. Do not substitute another type
+C23,1,C423,1,GRM0335C1H7R5CA01D,Murata,7.5pF,Semtech_0201,C237270: 12755 at $0.0022,,Semtech's value. Do not substitute another type
+C24 C26,2,C424 C426,2,GRM0335C1H1R8BA01D,Murata,1.8pF,Semtech_0201,C161415: 30885 at $0.0105,,Semtech's value. Do not substitute another type
+C25,1,C425,1,GRM0335C1H3R9BA01D,Murata,3.9pF,Semtech_0201,C156225: 33416 at $0.0081,,Semtech's value. Do not substitute another type
+C27,1,C427,1,GRM0335C1H2R2WA01D,Murata,2.2pF,Semtech_0201,C384977: 12736 at $0.016,,Semtech's value. Do not substitute another type
+C28 C38,2,C428 C438,2,GRM0335C1H180GA01D,Murata,18pF,Semtech_0201,C161409: 67329 at $0.0114,,Semtech's value. Do not substitute another type
 C32,1,C432,1,GRM0335C1H6R8CA01D,Murata,6.8pF,Semtech_0201,C85916: 14772 at $0.0064,,Semtech's value. Do not substitute another type
 C33,1,C433,1,GRM0335C1H2R7BA01D,Murata,2.7pF,Semtech_0201,C85902: 59340 at $0.0067,,Semtech's value. Do not substitute another type
 C34,1,C434,1,GRM0335C1H1R1BA01D,Murata,1.1pF,Semtech_0201,C384969: 18459 at $0.0046,,Semtech's value. Do not substitute another type
@@ -19,19 +19,19 @@ C45,1,C445,1,GRM033C71C104KE14D,Murata,100nF,Semtech_0201,C85923: 1406482 at $0.
 C46 C47,2,C446 C447,2,GRM155R61A105KE15D,Murata,1uF,C_0402_1005Metric,C76999: 38403 at $0.0146,,
 C48 C49,2,C448 C449,2,GRM155R61A225KE95D,Murata,2.2uF,C_0402_1005Metric,C77002: 300254 at $0.0214,,
 C50,1,C450,1,GRM033R71C102KA01D,Murata,1nF,Semtech_0201,C76942: 69628 at $0.0033,,Semtech's value. Do not substitute another type
-D21 D31,2,D431,1,RCLAMP2271ZC.F,Semtech,22V 0.2pF,Semtech_DFN_0.6x0.3mm,C47575046: 246 at $0.6292,"DigiKey lists it, count not seen",Semtech's part. Optional: the board works without it
+D21 D31,2,D421 D431,2,RCLAMP2271ZC.F,Semtech,22V 0.2pF,Semtech_DFN_0.6x0.3mm,C47575046: 246 at $0.6292,"DigiKey lists it, count not seen",Semtech's part. Optional: the board works without it
 FB21,1,FB421,1,BLM18AG601SN1D,Murata,600R@100MHz,L_0603_1608Metric,C19330: 823599 at $0.0128,Arrow 3840000; Mouser 1249327; Newark 369454,
 FB22 FB23 FB24,3,FB422 FB423 FB424,3,BLM03EB500SN1D,Murata,50R@100MHz,Semtech_0201,C88957: 9911 at $0.0404,,Semtech's value. Do not substitute another type
-FL21,1,,0,DEA160960LT-5059A1,TDK,DEA160960LT-5059A1,TDK_DEA160960LT-5059A1,C695578: 9058 at $0.0659,Newark 3504 at $0.29,"Data sheet: 0.28 dB loss, 40 dB down at 2480 MHz"
+FL21,1,FL421,1,DEA160960LT-5059A1,TDK,DEA160960LT-5059A1,TDK_DEA160960LT-5059A1,C695578: 9058 at $0.0659,Newark 3504 at $0.29,"Data sheet: 0.28 dB loss, 40 dB down at 2480 MHz"
 FL31,1,FL431,1,DEA202450BT-1294D1-H,TDK,DEA202450BT-1294D1-H,TDK_DEA202450BT-1294D1,C1512913: 3942 at $0.2208,DigiKey 609 at $0.35,"Data sheet: 1.0 dB loss, 42 dB down at 828 MHz"
-J4 J5,2,J405,1,U.FL-R-SMT-1(80),Hirose,915 MHz U.FL / 2.4 GHz U.FL,U.FL_Hirose_U.FL-R-SMT-1_Vertical,C88374: 194965 at $0.1197,DigiKey lists the same part as U.FL-R-SMT-1(10),The (10) and (80) differ only in packing
+J4 J5,2,J404 J405,2,U.FL-R-SMT-1(80),Hirose,915 MHz U.FL / 2.4 GHz U.FL,U.FL_Hirose_U.FL-R-SMT-1_Vertical,C88374: 194965 at $0.1197,DigiKey lists the same part as U.FL-R-SMT-1(10),The (10) and (80) differ only in packing
 J11,1,,0,DF40C-40DP-0.4V(51),Hirose,DF40C-40DP,Hirose_DF40C-40DP-0.4V_2x20-1MP_P0.4mm,C424643: 17832 at $0.4492,,Mates with DF40HC(4.0)-40DS-0.4V(51) on the main board
-L21,1,,0,LQW15AN12NJ00D,Murata,12nH,L_0402_1005Metric,C82920: 55499 at $0.1205,,Semtech's value. Do not substitute another type
-L22,1,,0,LQP03HQ4N7H02D,Murata,4.7nH,Semtech_0201,C237443: 33773 at $0.0387,,Semtech's value. Do not substitute another type
-L23,1,,0,LQP03HQ3N9B02D,Murata,3.9nH,Semtech_0201,C337939: 15085 at $0.034,Mouser 27390 at $0.12; Newark 16463; Arrow 13380,Semtech's part and value
-L24,1,,0,LQP03HQ7N5H02D,Murata,7.5nH,Semtech_0201,C2044085: 9044 at $0.0464,,Semtech's value. Do not substitute another type
-L25,1,,0,LQP03HQ22NH02D,Murata,22nH,Semtech_0201,C1329450: 10618 at $0.045,,Semtech's value. Do not substitute another type
-L26,1,,0,LQP03TN24NH02D,Murata,24nH,Semtech_0201,C206441: 78064 at $0.0082,,"Semtech's value. Semtech's own part is LQP03HQ24NH02D (Mouser 2538 at $0.15; Newark 6901), which has a little less loss in the receive path"
+L21,1,L421,1,LQW15AN12NJ00D,Murata,12nH,L_0402_1005Metric,C82920: 55499 at $0.1205,,Semtech's value. Do not substitute another type
+L22,1,L422,1,LQP03HQ4N7H02D,Murata,4.7nH,Semtech_0201,C237443: 33773 at $0.0387,,Semtech's value. Do not substitute another type
+L23,1,L423,1,LQP03HQ3N9B02D,Murata,3.9nH,Semtech_0201,C337939: 15085 at $0.034,Mouser 27390 at $0.12; Newark 16463; Arrow 13380,Semtech's part and value
+L24,1,L424,1,LQP03HQ7N5H02D,Murata,7.5nH,Semtech_0201,C2044085: 9044 at $0.0464,,Semtech's value. Do not substitute another type
+L25,1,L425,1,LQP03HQ22NH02D,Murata,22nH,Semtech_0201,C1329450: 10618 at $0.045,,Semtech's value. Do not substitute another type
+L26,1,L426,1,LQP03TN24NH02D,Murata,24nH,Semtech_0201,C206441: 78064 at $0.0082,,"Semtech's value. Semtech's own part is LQP03HQ24NH02D (Mouser 2538 at $0.15; Newark 6901), which has a little less loss in the receive path"
 L27,1,L427,1,LQM18PN2R2MGHD,Murata,2.2uH,L_0603_1608Metric,C337911: 7035 at $0.2584,,Semtech's value. Do not substitute another type
 L31,1,L431,1,LQP03TN18NJ02D,Murata,18nH,Semtech_0201,C162601: 4014 at $0.0078,,Semtech's value. Do not substitute another type
 L32,1,L432,1,LQP03HQ1N5B02D,Murata,1.5nH,Semtech_0201,C2041489: 38398 at $0.0476,,Semtech's value. Do not substitute another type
@@ -47,4 +47,4 @@ U7,1,U407,1,LR2021IMLTRT,Semtech,LR2021IMLTRT,QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7m
 Y1,1,Y401,1,X1G0054410305,Epson,32 MHz TCXO,Epson_TG2016SMN,C3007493: 2846 at $0.5065,,"32 MHz, 2.0 x 1.6 mm. Power it at 3.0 V from VTCXO"
 SH1 (pads only for now),0,SH401 (pads only for now),0,36103205S,Wurth Elektronik,20 x 20 mm frame,Wuerth_36103205_20x20mm,C7386558: 55 at $1.841,DigiKey 15689 at EUR 1.42,"Metal shield frame, 3 mm tall. One per radio for FCC tests"
 SH1 (pads only for now),0,SH401 (pads only for now),0,36003200,Wurth Elektronik,cover for the frame,,not checked,not checked; element14 listed it to order in November,Confirm with Wurth that it fits 36103205S
-(off board),2,(off board),1,"915 MHz antenna and 2.4 GHz antenna, U.FL plug",any,,,,not checked,"6 dBi or less. One of each per board, plus one more 2.4 GHz antenna for radio B. On the 5 inch quad: 80 mm cable for 915 MHz, with about 10 mm to spare by estimate. Check the 2.4 GHz cable length against the 3D model"
+(off board),2,(off board),2,"915 MHz antenna and 2.4 GHz antenna, U.FL plug",any,,,,not checked,"6 dBi or less. One of each per board, plus one more of each for radio B. On the 5 inch quad: 80 mm cable for 915 MHz, with about 10 mm to spare by estimate. Check the 2.4 GHz cable length against the 3D model"
