@@ -24,7 +24,7 @@ FB21,1,FB421,1,BLM18AG601SN1D,Murata,600R@100MHz,L_0603_1608Metric,C19330: 82359
 FB22 FB23 FB24,3,FB422 FB423 FB424,3,BLM03EB500SN1D,Murata,50R@100MHz,Semtech_0201,C88957: 9911 at $0.0404,,Semtech's value. Do not substitute another type
 FL21,1,FL421,1,DEA160960LT-5059A1,TDK,DEA160960LT-5059A1,TDK_DEA160960LT-5059A1,C695578: 9058 at $0.0659,Newark 3504 at $0.29,"Data sheet: 0.28 dB loss, 40 dB down at 2480 MHz"
 FL31,1,FL431,1,DEA202450BT-1294D1-H,TDK,DEA202450BT-1294D1-H,TDK_DEA202450BT-1294D1,C1512913: 3942 at $0.2208,DigiKey 609 at $0.35,"Data sheet: 1.0 dB loss, 42 dB down at 828 MHz"
-J4 J5,2,J404 J405,2,U.FL-R-SMT-1(80),Hirose,915 MHz U.FL / 2.4 GHz U.FL,U.FL_Hirose_U.FL-R-SMT-1_Vertical,C88374: 194965 at $0.1197,DigiKey lists the same part as U.FL-R-SMT-1(10),The (10) and (80) differ only in packing
+J4 J5,2,J404 J405,2,0734151471,Molex,915 MHz MMCX / 2.4 GHz MMCX,MMCX_Molex_73415-1471_Vertical,C588477: 1450 at $2.1161 (seen 2026-12-28),,"Upright, soldered through the board. Its legs are 3 mm long, so trim them to about 1 mm below the board"
 J11,1,,0,DF40C-40DP-0.4V(51),Hirose,DF40C-40DP,Hirose_DF40C-40DP-0.4V_2x20-1MP_P0.4mm,C424643: 17832 at $0.4492,,Mates with DF40HC(4.0)-40DS-0.4V(51) on the main board
 L21,1,L421,1,LQW15AN12NJ00D,Murata,12nH,L_0402_1005Metric,C82920: 55499 at $0.1205,,Semtech's value. Do not substitute another type
 L22,1,L422,1,LQP03HQ4N7H02D,Murata,4.7nH,Semtech_0201,C237443: 33773 at $0.0387,,Semtech's value. Do not substitute another type
@@ -47,4 +47,4 @@ U7,1,U407,1,LR2021IMLTRT,Semtech,LR2021IMLTRT,QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7m
 Y1,1,Y401,1,X1G0054410305,Epson,32 MHz TCXO,Epson_TG2016SMN,C3007493: 2846 at $0.5065,,"32 MHz, 2.0 x 1.6 mm. Power it at 3.0 V from VTCXO"
 SH1 (pads only for now),0,SH401 (pads only for now),0,36103205S,Wurth Elektronik,20 x 20 mm frame,Wuerth_36103205_20x20mm,C7386558: 55 at $1.841,DigiKey 15689 at EUR 1.42,"Metal shield frame, 3 mm tall. One per radio for FCC tests"
 SH1 (pads only for now),0,SH401 (pads only for now),0,36003200,Wurth Elektronik,cover for the frame,,not checked,not checked; element14 listed it to order in November,Confirm with Wurth that it fits 36103205S
-(off board),2,(off board),2,"915 MHz antenna and 2.4 GHz antenna, U.FL plug",any,,,,not checked,"6 dBi or less. One of each per board, plus one more of each for radio B. Cable runs on the 5 inch quad from the 3D model, before slack: J4 68 mm, J5 15 mm, J404 77 mm, J405 90 mm. An 80 mm cable suits J4 but is too tight for J404"
+(off board),2,(off board),2,"915 MHz antenna and 2.4 GHz antenna, right-angle MMCX plug",any,,,,not checked,"6 dBi or less. One of each per board, plus one more of each for radio B. Cable runs on the 5 inch quad from the 3D model, before slack: J4 68 mm, J5 15 mm, J404 77 mm, J405 90 mm. An SMA antenna also works through an MMCX to SMA panel cable. Do not use the common 5.8 GHz MMCX video antennas"

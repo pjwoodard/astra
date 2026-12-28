@@ -74,7 +74,7 @@ The two are identical and use the same sheets, `lr2021_core`, `rf_2g4` and `rf_9
 | Processor | `STM32F407VET6` | Replaces the scarce STM32H563. Two free SPI ports and Ethernet |
 | Ethernet | NXP `TJA1101BHN/0Z` | Replaces the scarce DP83TC814 |
 | 5 V converter | `LMR16010PDDAR` | Replaces the scarce LMR36510 |
-| Antenna jacks | Hirose `U.FL-R-SMT-1` | Small and light. ExpressLRS and Crossfire T antennas come with this plug. Clamp the cables to the tray: vibration can shake the plug off, and it is rated for only about 30 connections |
+| Antenna jacks | Molex `73415-1471` MMCX, upright | Tougher than U.FL: a snap lock, 500 connections (Amphenol's MMCX series sheet) and five legs soldered through the board. Fit right-angle MMCX plugs to the antennas, or use MMCX to SMA panel cables with the SMA end bolted to the frame or case. Clamp the cables all the same |
 | Board connector | Hirose `DF40`, 40 pins, 4 mm | 16 signals, 6 pins of 3.3 V, 18 of ground |
 
 [astra_lora_bom.csv](astra_lora_bom.csv) and [astra_lora_rf_bom.csv](../astra_lora_rf/astra_lora_rf_bom.csv) list every part with stock, price, seller and date. The second has a column for the extra parts radio B needs.
@@ -194,12 +194,12 @@ The stackups are published. The widths are calculated, so check them in JLCPCB's
 1. Copy the placement and layer spacing of Semtech's `e788v01a` module for each band. Its Altium files and Gerbers are in the reference design download.
 2. Keep layer 2 solid ground. The back holds only `J11`, so the ground vias can go where Semtech has them.
 3. Give radio B the same layout as radio A, 22 mm to the left. Only its lines to the jacks differ, because `J405` has to clear `H1`. Keep tall parts out of the strip between the top edge and `J404` and `J5`, 3.5 mm toward the middle from each: their plugs turn that way on the quad.
-4. 50 ohm lines from the filters to the jacks, all along one long edge. The width is in the table above.
+4. 50 ohm lines from the filters to the jacks, all along one long edge. The width is in the table above. The jacks go through the board, so open the ground around each center leg on layers 2 to 4, and join each jack's four outer legs to every ground layer.
 5. The matching parts and the resistors on the radio control lines are 0201 size (0.6 x 0.3 mm). Have the board shop fit them. The radio supply capacitors are 0402, the same as on Semtech's board, so its positions fit.
 
 **Main board: four layers, 1.6 mm thick.**
 
-1. Put the flat parts on top, facing the radio board, and nothing over 3.5 mm tall there. `J2` (4.05 mm) and `J20` go underneath.
+1. Put the flat parts on top, facing the radio board, and nothing over 3.5 mm tall there. The antenna jacks' legs come through the radio board, so trim them to about 1 mm and keep parts under them below 1.5 mm. `J2` (4.05 mm) and `J20` go underneath.
 2. Put the 5 V converter underneath too, with solid ground on layer 2 between it and the radios.
 3. Put `J10` directly under `J11`, with the same turn. `H1` and `H2` must line up on both boards.
 
@@ -215,7 +215,7 @@ Send the schematic and layout to Semtech. They offer a design review.
 6. **Radio B.** Fit it, then measure how much sensitivity each radio loses while the other transmits on the other band.
 7. **Outside**, on the ground first.
 
-Useful tools: a NanoVNA, U.FL to SMA adapter cables, a set of SMA attenuators, a 50 ohm load and a cheap SDR receiver.
+Useful tools: a NanoVNA, MMCX to SMA adapter cables, a set of SMA attenuators, a 50 ohm load and a cheap SDR receiver.
 
 Never transmit on a band without its antenna or a 50 ohm load. For the first flights, keep control on an ExpressLRS receiver.
 
