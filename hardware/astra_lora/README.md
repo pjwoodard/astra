@@ -193,7 +193,7 @@ The stackups are published. The widths are calculated, so check them in JLCPCB's
 
 1. Copy the placement and layer spacing of Semtech's `e788v01a` module for each band. Its Altium files and Gerbers are in the reference design download.
 2. Keep layer 2 solid ground. The back holds only `J11`, so the ground vias can go where Semtech has them.
-3. Give radio B the same layout as radio A, 22 mm to the left. Only its lines to the jacks differ, because `J405` has to clear `H1`.
+3. Give radio B the same layout as radio A, 22 mm to the left. Only its lines to the jacks differ, because `J405` has to clear `H1`. Keep tall parts out of the strip between the top edge and `J404` and `J5`, 3.5 mm toward the middle from each: their plugs turn that way on the quad.
 4. 50 ohm lines from the filters to the jacks, all along one long edge. The width is in the table above.
 5. The matching parts and the resistors on the radio control lines are 0201 size (0.6 x 0.3 mm). Have the board shop fit them. The radio supply capacitors are 0402, the same as on Semtech's board, so its positions fit.
 
