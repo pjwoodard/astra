@@ -1,5 +1,9 @@
 # astra_radio, revision 2
 
+> **Set aside in December 2026. Do not build this board.** The current radio is [astra_lora](../astra_lora/README.md), the main board, plus [astra_lora_rf](../astra_lora_rf/README.md), the radio board that stacks on it. You need both for one radio.
+>
+> This folder is kept so the design can be picked up again. It holds the Wi-Fi HaLow version. A later redraw, with a hopping control radio and separate 5 GHz video, is in [PR 9](https://github.com/pjwoodard/astra/pull/9), closed without merging, on the branch `astra-radio-hopping`.
+
 Radio for the Astra avionics set. It carries control, telemetry and video over Wi-Fi HaLow (802.11ah, Wi-Fi in the 900 MHz band) and connects with one cable that carries 100BASE-T1 data and 28 V power.
 
 **Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been simulated or measured, and there is no layout.**

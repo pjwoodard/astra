@@ -37,7 +37,7 @@ The height and weight are estimates. Every part was checked to fit with 0.3 mm a
 - **Debug pads:** the tray covers `J101`. Take the radio off the quad to use a debugger.
 - **Protection:** coat the bare boards against dirt and water, and mask the connectors first. Clamp the antenna cables.
 
-Open each project in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). `astra_radio` is a separate, larger design and is unchanged.
+Open each project in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). [astra_radio](../astra_radio/README.md) is an older, separate design that has been set aside.
 
 ## Two radios, fit one first
 
