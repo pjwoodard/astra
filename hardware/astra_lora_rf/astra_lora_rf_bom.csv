@@ -19,7 +19,7 @@ C45,1,C445,1,GRM033C71C104KE14D,Murata,100nF,C_0201_0603Metric,C85923: 1406482 a
 C46 C47,2,C446 C447,2,GRM155R61A105KE15D,Murata,1uF,C_0402_1005Metric,C76999: 38403 at $0.0146,,
 C48 C49,2,C448 C449,2,GRM155R61A225KE95D,Murata,2.2uF,C_0402_1005Metric,C77002: 300254 at $0.0214,,
 C50,1,C450,1,GRM033R71C102KA01D,Murata,1nF,C_0201_0603Metric,C76942: 69628 at $0.0033,,Semtech's value. Do not substitute another type
-D21 D31,2,D431,1,RCLAMP2271ZC.F,Semtech,22V 0.2pF,Semtech_DFN_0.6x0.3mm,none,"DigiKey lists it, count not seen",Semtech's part. Optional: the board works without it
+D21 D31,2,D431,1,RCLAMP2271ZC.F,Semtech,22V 0.2pF,Semtech_DFN_0.6x0.3mm,C47575046: 246 at $0.6292,"DigiKey lists it, count not seen",Semtech's part. Optional: the board works without it
 FB21,1,FB421,1,BLM18AG601SN1D,Murata,600R@100MHz,L_0603_1608Metric,C19330: 823599 at $0.0128,Arrow 3840000; Mouser 1249327; Newark 369454,
 FB22 FB23 FB24,3,FB422 FB423 FB424,3,BLM03EB500SN1D,Murata,50R@100MHz,L_0201_0603Metric,C88957: 9911 at $0.0404,,Semtech's value. Do not substitute another type
 FL21,1,,0,DEA160960LT-5059A1,TDK,DEA160960LT-5059A1,TDK_DEA160960LT-5059A1,C695578: 9058 at $0.0659,Newark 3504 at $0.29,"Data sheet: 0.28 dB loss, 40 dB down at 2480 MHz"
@@ -28,10 +28,10 @@ J4 J5,2,J405,1,U.FL-R-SMT-1(80),Hirose,915 MHz U.FL / 2.4 GHz U.FL,U.FL_Hirose_U
 J11,1,,0,DF40C-40DP-0.4V(51),Hirose,DF40C-40DP,Hirose_DF40C-40DP-0.4V_2x20-1MP_P0.4mm,C424643: 17832 at $0.4492,,Mates with DF40HC(4.0)-40DS-0.4V(51) on the main board
 L21,1,,0,LQW15AN12NJ00D,Murata,12nH,L_0402_1005Metric,C82920: 55499 at $0.1205,,Semtech's value. Do not substitute another type
 L22,1,,0,LQP03HQ4N7H02D,Murata,4.7nH,L_0201_0603Metric,C237443: 33773 at $0.0387,,Semtech's value. Do not substitute another type
-L23,1,,0,LQP03HQ3N9B02D,Murata,3.9nH,L_0201_0603Metric,C337939: 69 at $0.0381,Mouser 27390 at $0.12; Newark 16463; Arrow 13380,Semtech's part and value
+L23,1,,0,LQP03HQ3N9B02D,Murata,3.9nH,L_0201_0603Metric,C337939: 15085 at $0.034,Mouser 27390 at $0.12; Newark 16463; Arrow 13380,Semtech's part and value
 L24,1,,0,LQP03HQ7N5H02D,Murata,7.5nH,L_0201_0603Metric,C2044085: 9044 at $0.0464,,Semtech's value. Do not substitute another type
 L25,1,,0,LQP03HQ22NH02D,Murata,22nH,L_0201_0603Metric,C1329450: 10618 at $0.045,,Semtech's value. Do not substitute another type
-L26,1,,0,LQP03HQ24NH02D,Murata,24nH,L_0201_0603Metric,none,Mouser 2538 at $0.15; Newark 6901,"Semtech's part and value. LQP03TN24NH02D also fits, with a little less receive sensitivity"
+L26,1,,0,LQP03TN24NH02D,Murata,24nH,L_0201_0603Metric,C206441: 78064 at $0.0082,,"Semtech's value. Semtech's own part is LQP03HQ24NH02D (Mouser 2538 at $0.15; Newark 6901), which has a little less loss in the receive path"
 L27,1,L427,1,LQM18PN2R2MGHD,Murata,2.2uH,L_0603_1608Metric,C337911: 7035 at $0.2584,,Semtech's value. Do not substitute another type
 L31,1,L431,1,LQP03TN18NJ02D,Murata,18nH,L_0201_0603Metric,C162601: 4014 at $0.0078,,Semtech's value. Do not substitute another type
 L32,1,L432,1,LQP03HQ1N5B02D,Murata,1.5nH,L_0201_0603Metric,C2041489: 38398 at $0.0476,,Semtech's value. Do not substitute another type
@@ -43,7 +43,7 @@ R25,1,R425,1,RC0201JR-070RL,YAGEO,0R,R_0201_0603Metric,C106228: 964304 at $0.001
 R26 R27 R28 R29,4,R426 R427 R428 R429,4,RC0201FR-07470RL,YAGEO,470R,R_0201_0603Metric,C295802: 181310 at $0.0014,,
 R35,1,R435,1,RC0402FR-07220RL,YAGEO,220R,R_0402_1005Metric,C112291: 2547886 at $0.0027,,
 R36,1,R436,1,RC0402FR-0710KL,YAGEO,10k,R_0402_1005Metric,C60490: 11816758 at $0.0023,Arrow 79390000; Mouser 13949206; Newark 4620000,
-U7,1,U407,1,LR2021IMLTRT,Semtech,LR2021IMLTRT,QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias,none,DigiKey 5097 at $9.63; Mouser 16032 at $9.83,Not at LCSC
+U7,1,U407,1,LR2021IMLTRT,Semtech,LR2021IMLTRT,QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias,C49421489: 1357 at $5.7864,DigiKey 5097 at $9.63; Mouser 16032 at $9.83,
 Y1,1,Y401,1,X1G0054410305,Epson,32 MHz TCXO,Epson_TG2016SMN,C3007493: 2846 at $0.5065,,"32 MHz, 2.0 x 1.6 mm. Power it at 3.0 V from VTCXO"
 SH1 (pads only for now),0,SH401 (pads only for now),0,36103205S,Wurth Elektronik,20 x 20 mm frame,Wuerth_36103205_20x20mm,C7386558: 55 at $1.841,DigiKey 15689 at EUR 1.42,"Metal shield frame, 3 mm tall. One per radio for FCC tests"
 SH1 (pads only for now),0,SH401 (pads only for now),0,36003200,Wurth Elektronik,cover for the frame,,not checked,not checked; element14 listed it to order in November,Confirm with Wurth that it fits 36103205S
