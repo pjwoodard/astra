@@ -85,6 +85,9 @@ Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are
 | `TJA1101BHN/0Z` | `TJA1101AHN/0Z`, the older version. Check NXP's migration notes first |
 | `LMR16010PDDAR` | `LMR16010PDDA`, the same chip in a tube |
 | `LR2021IMLTRT` | None. Semtech is the only maker, so buy spares |
+| `3TJ480000FWLBC` (`Y101`) | `ECS-80-8-33-JGN-TR3`: same size, pins and 8 pF load. JLCPCB does not stock it |
+| `LQP03TN24NH02D` (`L26`) | `LQP03HQ24NH02D`, Semtech's own part, with a little less receive loss. JLCPCB does not stock it |
+| `LPD5030-223MRC` (`L301`) | `LPD5030-223MRB`. JLCPCB stocks neither, so use its Global Sourcing or solder it by hand |
 
 ## The RF values are Semtech's
 
@@ -170,14 +173,24 @@ The 5 V converter has a flat 1.8 mm inductor to save height. It saturates at 0.9
 
 ## Layout
 
-Lay out the radio board first.
+Lay out the radio board first. JLCPCB makes and assembles both boards.
+
+| | Radio board | Main board |
+|---|---|---|
+| [JLCPCB stackup](https://jlcpcb.com/impedance) | `JLC04101H-1080B`, 1.0 mm | `JLC041611-7628`, 1.6 mm |
+| Gap from layer 1 to 2 | 0.160 mm (Semtech has 0.15 mm) | 0.203 mm |
+| 50 ohm line, 0.2 mm to ground | 0.25 mm wide | none |
+| 90 ohm USB pair, 0.2 mm apart | none | 0.265 mm wide |
+| 100 ohm cable pair, 0.2 mm apart | none | 0.215 mm wide |
+
+The stackups are published. The widths are calculated, so check them in JLCPCB's impedance calculator before routing. Order Standard assembly, which needs panels of at least 70 x 70 mm.
 
 **Radio board: four layers, 1.0 mm thick, the same as Semtech's.**
 
 1. Copy the placement and layer spacing of Semtech's `e788v01a` module for each band. Its Altium files and Gerbers are in the reference design download.
 2. Keep layer 2 solid ground. The back holds only `J11`, so the ground vias can go where Semtech has them.
 3. Give radio B the same layout as radio A's 2.4 GHz side.
-4. 50 ohm lines from the filters to the jacks, all along one long edge. Get the width from the board maker's calculator.
+4. 50 ohm lines from the filters to the jacks, all along one long edge. The width is in the table above.
 5. The matching parts and the resistors on the radio control lines are 0201 size (0.6 x 0.3 mm). Have the board shop fit them. The radio supply capacitors are 0402, the same as on Semtech's board, so its positions fit.
 
 **Main board: four layers, 1.6 mm thick.**

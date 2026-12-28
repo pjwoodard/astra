@@ -40,7 +40,7 @@ RN201,1,YC124-JR-0722RL,YAGEO,22R x4,R_Array_Convex_4x0402,C256814: 59492 at $0.
 U4,1,LMR16010PDDAR,Texas Instruments,LMR16010PDDAR,Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias,C183084: 18772 at $0.7098,Mouser 1788 of LMR16010PDDA at $4.98,LMR16010PDDA is the same chip in a tube. Mouser had none of the reel version
 U5,1,TLV1117LV33DCYR,Texas Instruments,TLV1117LV33DCYR,SOT-223-3_TabPin2,C48937499: 89154 at $0.1125,Mouser 29264,
 U6,1,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,SOT-23-6,C2827654: 198775 at $0.045,Arrow 10608; Newark 68685,
-U101,1,STM32F407VET6,STMicroelectronics,STM32F407VET6,LQFP-100_14x14mm_P0.5mm,C28730: 657 at $4.957,Newark 11472 at $13.18; Mouser 2282 at $13.18; Future 1788,"STM32F407VGT6 is the same part with more flash: Newark 2369 at $16.46, Arrow 1145, JLCPCB 1224"
-U201,1,TJA1101BHN/0Z,NXP,TJA1101BHN/0Z,HVQFN-36-1EP_6x6mm_P0.5mm_EP3.9x3.9mm_ThermalVias,C3225782: 16 at $4.662,Mouser 4482 at $4.53; NXP direct 6973 at $2.62; Avnet 32000 (4000 minimum),JLCPCB also has 120 of the older TJA1101AHN/0Z
-Y101,1,ECS-80-8-33-JGN-TR3,ECS,8MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,none,Arrow 24000; Mouser 6915; Newark 210,8 pF load
+U101,1,STM32F407VET6,STMicroelectronics,STM32F407VET6,LQFP-100_14x14mm_P0.5mm,C28730: 4724 at $4.6377,Newark 11472 at $13.18; Mouser 2282 at $13.18; Future 1788,"STM32F407VGT6 is the same part with more flash: Newark 2369 at $16.46, Arrow 1145, JLCPCB 1224"
+U201,1,TJA1101BHN/0Z,NXP,TJA1101BHN/0Z,HVQFN-36-1EP_6x6mm_P0.5mm_EP3.9x3.9mm_ThermalVias,C3225782: 117 at $4.4677,Mouser 4482 at $4.53; NXP direct 6973 at $2.62; Avnet 32000 (4000 minimum),JLCPCB also has 120 of the older TJA1101AHN/0Z
+Y101,1,3TJ480000FWLBC,JYJE,8MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,C2149013: 831 at $0.2823,,8 pF load. ECS-80-8-33-JGN-TR3 also fits: Arrow 24000; Mouser 6915; Newark 210
 Y201,1,ABM8-25.000MHZ-10-D1G-T,Abracon,25MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,C5366868: 1499 at $0.8818,Arrow 5000; Mouser 1054; Newark 61,10 pF load
