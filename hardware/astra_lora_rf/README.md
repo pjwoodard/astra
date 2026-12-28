@@ -1,6 +1,6 @@
 # astra_lora_rf
 
-The radio half of [astra_lora](../astra_lora/README.md): two LR2021 radios, their filters and three antenna jacks, on a 44 x 32 mm board that stacks on the main board. Everything about it is in that README.
+The radio half of [astra_lora](../astra_lora/README.md): two LR2021 radios, their filters and four antenna jacks, on a 44 x 32 mm board that stacks on the main board. Everything about it is in that README.
 
 - Open `astra_lora_rf.kicad_pro` in KiCad 10. It uses the symbols in `../astra_lora`.
 - [astra_lora_rf_bom.csv](astra_lora_rf_bom.csv) is its parts list.
