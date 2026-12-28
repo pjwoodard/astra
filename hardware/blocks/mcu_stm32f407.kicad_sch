@@ -3753,18 +3753,14 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "Connector_Generic:Conn_02x07_Odd_Even"
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
+(symbol "Connector:Conn_ARM_SWD_TagConnect_TC2030"
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at 1.27 10.16 0)
+			(at 2.54 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3773,8 +3769,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x07_Odd_Even"
-			(at 1.27 -10.16 0)
+		(property "Value" "Conn_ARM_SWD_TagConnect_TC2030"
+			(at 5.08 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3783,7 +3779,29 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf"
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3794,7 +3812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3805,7 +3823,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "ki_fp_filters" "*TC2030*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3816,198 +3834,11 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_2x??_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Conn_02x07_Odd_Even_1_1"
-			(rectangle
-				(start -1.27 8.89)
-				(end 3.81 -8.89)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(rectangle
-				(start -1.27 7.747)
-				(end 0 7.493)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 5.207)
-				(end 0 4.953)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 2.667)
-				(end 0 2.413)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 0.127)
-				(end 0 -0.127)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -2.413)
-				(end 0 -2.667)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -4.953)
-				(end 0 -5.207)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 -7.493)
-				(end 0 -7.747)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 3.81 7.747)
-				(end 2.54 7.493)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 3.81 5.207)
-				(end 2.54 4.953)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 3.81 2.667)
-				(end 2.54 2.413)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 3.81 0.127)
-				(end 2.54 -0.127)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 3.81 -2.413)
-				(end 2.54 -2.667)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 3.81 -4.953)
-				(end 2.54 -5.207)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 3.81 -7.493)
-				(end 2.54 -7.747)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin passive line
-				(at -5.08 7.62 0)
-				(length 3.81)
-				(name "Pin_1"
+		(symbol "Conn_ARM_SWD_TagConnect_TC2030_0_0"
+			(pin power_in line
+				(at -2.54 10.16 270)
+				(length 2.54)
+				(name "VCC"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4022,10 +3853,10 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 7.62 7.62 180)
-				(length 3.81)
-				(name "Pin_2"
+			(pin bidirectional line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "SWDIO"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4039,11 +3870,12 @@
 						)
 					)
 				)
+				(alternate "TMS" bidirectional line)
 			)
-			(pin passive line
-				(at -5.08 5.08 0)
-				(length 3.81)
-				(name "Pin_3"
+			(pin open_collector line
+				(at 7.62 5.08 180)
+				(length 2.54)
+				(name "~{RESET}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4058,10 +3890,10 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 7.62 5.08 180)
-				(length 3.81)
-				(name "Pin_4"
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "SWCLK"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4075,11 +3907,12 @@
 						)
 					)
 				)
+				(alternate "TCK" output line)
 			)
-			(pin passive line
-				(at -5.08 2.54 0)
-				(length 3.81)
-				(name "Pin_5"
+			(pin power_in line
+				(at -2.54 -10.16 90)
+				(length 2.54)
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4094,10 +3927,10 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 7.62 2.54 180)
-				(length 3.81)
-				(name "Pin_6"
+			(pin input line
+				(at 7.62 -5.08 180)
+				(length 2.54)
+				(name "SWO"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4111,149 +3944,19 @@
 						)
 					)
 				)
+				(alternate "TDO" input line)
 			)
-			(pin passive line
-				(at -5.08 0 0)
-				(length 3.81)
-				(name "Pin_7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+		)
+		(symbol "Conn_ARM_SWD_TagConnect_TC2030_0_1"
+			(rectangle
+				(start -5.08 7.62)
+				(end 5.08 -7.62)
+				(stroke
+					(width 0)
+					(type default)
 				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 7.62 0 180)
-				(length 3.81)
-				(name "Pin_8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -2.54 0)
-				(length 3.81)
-				(name "Pin_9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 7.62 -2.54 180)
-				(length 3.81)
-				(name "Pin_10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -5.08 0)
-				(length 3.81)
-				(name "Pin_11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 7.62 -5.08 180)
-				(length 3.81)
-				(name "Pin_12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -7.62 0)
-				(length 3.81)
-				(name "Pin_13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 7.62 -7.62 180)
-				(length 3.81)
-				(name "Pin_14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(fill
+					(type background)
 				)
 			)
 		)
@@ -4535,32 +4238,24 @@
 (wire (pts (xy 309.88 152.4) (xy 309.88 154.94)) (stroke (width 0) (type default)) (uuid "7335ea55-b838-51fc-9687-1c241a2b8bc1"))
 (symbol (lib_id "power:GND") (at 309.88 162.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "c93e3648-3eff-59be-8e2c-474734f50f17") (property "Reference" "#PWR91025" (at 312.42 161.29 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 309.88 167.64 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 309.88 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 309.88 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 309.88 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "fd11958d-b1e8-59e0-b243-18fa1739d6cb")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "#PWR91025") (unit 1)))))
 (text "Core regulator capacitors, one beside each VCAP pin" (exclude_from_sim no) (at 281.94 175.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "70089e01-dfe0-5801-8361-cf06bcafd002"))
-(text "Debug: STDC14, same pinout as astra_esc J2" (exclude_from_sim no) (at 215.9 193.04 0) (effects (font (size 1.8 1.8) (thickness 0.3) (bold yes)) (justify left bottom)) (uuid "4b88e4a6-997e-55ab-84a9-08c62f143f0a"))
-(symbol (lib_id "Connector_Generic:Conn_02x07_Odd_Even") (at 248.92 215.9 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "eec10361-4b61-5ab3-8e90-509ecdfe2ccf") (property "Reference" "J101" (at 247.65 204.47 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "STDC14" (at 247.65 227.33 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x07_P1.27mm_Vertical_SMD" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "FTSH-107-01-L-DV-K" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Samtec" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f234fc0f-9387-5ded-bc95-264be11991de")) (pin "2" (uuid "8e614a0c-0a59-50e2-90ff-994875e3bc2a")) (pin "3" (uuid "7f95093b-f5cf-5a8f-806c-7c7f4d887024")) (pin "4" (uuid "0dfd6626-06cf-52b5-a521-9835341733f6")) (pin "5" (uuid "4855d551-71d5-5f6e-87ca-0559284b475e")) (pin "6" (uuid "607495fe-a121-54af-a53d-4092124e7acf")) (pin "7" (uuid "6697ede0-8b6a-59a4-a5cd-2c98604a60f9")) (pin "8" (uuid "ba4a845e-040c-5153-afed-d641b2ca3224")) (pin "9" (uuid "adabd7b0-ac99-5635-9821-cbfda5ceb162")) (pin "10" (uuid "0ad2a355-2682-5ecc-bf7c-6788a51c0d1f")) (pin "11" (uuid "1f76981d-9287-5633-ab87-3155dc96d2a9")) (pin "12" (uuid "049917f8-f2ce-52d5-a759-73746276b719")) (pin "13" (uuid "51929532-5843-5831-8a7b-544de17831ef")) (pin "14" (uuid "ecc1ed6f-1646-5d05-9a8a-37091d83c23d")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "J101") (unit 1)))))
-(no_connect (at 243.84 208.28) (uuid "cce1329a-f03a-5b80-ae74-def85e3b24db"))
-(no_connect (at 256.54 208.28) (uuid "37cc264f-7134-528e-ab1a-5956d7db9c72"))
-(no_connect (at 243.84 218.44) (uuid "e7a6fff1-0dab-5880-b440-7c75df638309"))
-(no_connect (at 256.54 218.44) (uuid "15fc02a5-a459-5207-b3fc-c4eb9ad862cf"))
-(no_connect (at 243.84 220.98) (uuid "0ce918b6-eae8-5901-8e9a-2d7087efe5be"))
+(text "Debug: Tag-Connect pads, no connector to fit" (exclude_from_sim no) (at 215.9 193.04 0) (effects (font (size 1.8 1.8) (thickness 0.3) (bold yes)) (justify left bottom)) (uuid "8349d7ba-c246-51a1-ac52-51c61f704ddb"))
+(symbol (lib_id "Connector:Conn_ARM_SWD_TagConnect_TC2030") (at 248.92 215.9 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "eec10361-4b61-5ab3-8e90-509ecdfe2ccf") (property "Reference" "J101" (at 241.3 203.2 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "TC2030-NL" (at 254 203.2 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 248.92 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "f234fc0f-9387-5ded-bc95-264be11991de")) (pin "2" (uuid "8e614a0c-0a59-50e2-90ff-994875e3bc2a")) (pin "3" (uuid "7f95093b-f5cf-5a8f-806c-7c7f4d887024")) (pin "4" (uuid "0dfd6626-06cf-52b5-a521-9835341733f6")) (pin "5" (uuid "4855d551-71d5-5f6e-87ca-0559284b475e")) (pin "6" (uuid "607495fe-a121-54af-a53d-4092124e7acf")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "J101") (unit 1)))))
+(wire (pts (xy 246.38 205.74) (xy 246.38 203.2)) (stroke (width 0) (type default)) (uuid "ce2322f2-ae54-5f31-bdba-868b1ed12b59"))
+(symbol (lib_id "power:+3V3") (at 246.38 203.2 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5ca4602d-e25b-59da-9f93-d6dfa778dc7f") (property "Reference" "#PWR91026" (at 248.92 201.93 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "+3V3" (at 246.38 198.12 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 246.38 203.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 246.38 203.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 246.38 203.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "18dd70e4-52d2-5138-a50f-a21255f51f7a")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "#PWR91026") (unit 1)))))
+(symbol (lib_id "power:GND") (at 246.38 226.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "98bf8948-1216-5258-891f-9e312c2b01b1") (property "Reference" "#PWR91027" (at 248.92 224.79 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 246.38 231.14 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 246.38 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 246.38 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 246.38 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "9ede88b1-ecda-59ac-a7ff-c62dbe684e96")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "#PWR91027") (unit 1)))))
 (wire (pts (xy 256.54 210.82) (xy 261.62 210.82)) (stroke (width 0) (type default)) (uuid "ef33b32a-2704-5996-b644-b646b56affe5"))
-(label "SWDIO" (at 261.62 210.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "07edafd9-49d2-5be6-914d-df7ea7a372f7"))
-(wire (pts (xy 256.54 213.36) (xy 261.62 213.36)) (stroke (width 0) (type default)) (uuid "3868a21a-d220-5fba-9f09-969cbad45f2b"))
-(label "SWCLK" (at 261.62 213.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d0317627-9f86-5157-985c-cb02ff438d25"))
+(label "NRST" (at 261.62 210.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d899635e-378f-5e2c-8740-46554547cfa1"))
 (wire (pts (xy 256.54 215.9) (xy 261.62 215.9)) (stroke (width 0) (type default)) (uuid "793c67e4-47fb-53a4-9b0c-c8c75e514192"))
-(label "SWO" (at 261.62 215.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5f987522-abef-5a48-8e53-903c644e661c"))
+(label "SWCLK" (at 261.62 215.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "39964115-8f9c-5c1d-90c4-2337e0885be7"))
+(wire (pts (xy 256.54 218.44) (xy 261.62 218.44)) (stroke (width 0) (type default)) (uuid "1f53edff-d5ef-51bc-8b06-22d6c581091e"))
+(label "SWDIO" (at 261.62 218.44 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9c95c9ea-a5d6-5304-a33d-8a124913690f"))
 (wire (pts (xy 256.54 220.98) (xy 261.62 220.98)) (stroke (width 0) (type default)) (uuid "45e53c6c-bb6c-5f4b-82dc-6f1f50631205"))
-(label "NRST" (at 261.62 220.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f20d038e-b8ca-5288-9146-c566ca0e9e9f"))
-(wire (pts (xy 256.54 223.52) (xy 261.62 223.52)) (stroke (width 0) (type default)) (uuid "26a99536-8e2d-5b75-a02b-ae2b94cbafbc"))
-(label "VCP_TX" (at 261.62 223.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "762bbab9-91ea-588b-8e2d-ed9941039139"))
-(wire (pts (xy 243.84 223.52) (xy 238.76 223.52)) (stroke (width 0) (type default)) (uuid "f9775556-535b-5f75-86e6-281d33d5e8fc"))
-(label "VCP_RX" (at 238.76 223.52 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fcbb8690-499f-5470-9248-9b174cbb023a"))
-(wire (pts (xy 243.84 210.82) (xy 231.14 210.82)) (stroke (width 0) (type default)) (uuid "f94bff85-5aaf-573f-99d5-33c347d3fb44"))
-(symbol (lib_id "power:+3V3") (at 231.14 210.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5ca4602d-e25b-59da-9f93-d6dfa778dc7f") (property "Reference" "#PWR91026" (at 233.68 209.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "+3V3" (at 231.14 205.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 231.14 210.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 231.14 210.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 231.14 210.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "18dd70e4-52d2-5138-a50f-a21255f51f7a")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "#PWR91026") (unit 1)))))
-(wire (pts (xy 243.84 213.36) (xy 238.76 213.36)) (stroke (width 0) (type default)) (uuid "8813e209-d433-5b63-8fcf-1e9e3dc71b16"))
-(wire (pts (xy 238.76 213.36) (xy 238.76 215.9)) (stroke (width 0) (type default)) (uuid "94fb23f1-4c40-57e4-abd0-c20ccdcc9061"))
-(wire (pts (xy 243.84 215.9) (xy 238.76 215.9)) (stroke (width 0) (type default)) (uuid "510928fe-9447-5e1b-923b-523e352b8281"))
-(junction (at 238.76 215.9) (diameter 0) (color 0 0 0 0) (uuid "11a5bbd9-1060-55bf-88f8-6bfdd0892c3f"))
-(wire (pts (xy 238.76 215.9) (xy 223.52 215.9)) (stroke (width 0) (type default)) (uuid "676224e9-90e0-5af0-a470-224f7197fcd9"))
-(wire (pts (xy 223.52 215.9) (xy 223.52 220.98)) (stroke (width 0) (type default)) (uuid "e4570e44-eeb9-5f97-bb96-7c316fb6e0b5"))
-(symbol (lib_id "power:GND") (at 223.52 220.98 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "98bf8948-1216-5258-891f-9e312c2b01b1") (property "Reference" "#PWR91027" (at 226.06 219.71 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 223.52 226.06 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 223.52 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 223.52 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 223.52 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "9ede88b1-ecda-59ac-a7ff-c62dbe684e96")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "#PWR91027") (unit 1)))))
+(label "SWO" (at 261.62 220.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "515f828c-8632-5022-add6-6b64a61fa9cf"))
+(symbol (lib_id "Connector:TestPoint") (at 292.1 208.28 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "1b4f1405-a622-53b7-9a83-2c2ecad6694c") (property "Reference" "TP103" (at 294.64 205.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "SERIAL OUT" (at 294.64 208.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 292.1 208.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 292.1 208.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 292.1 208.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "e8129ee4-9501-52ad-9d2c-496671bc7b2a")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "TP103") (unit 1)))))
+(wire (pts (xy 292.1 208.28) (xy 292.1 213.36)) (stroke (width 0) (type default)) (uuid "d65ee799-b353-5f8f-88f6-b4a0feef9bac"))
+(label "VCP_TX" (at 292.1 213.36 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c23fe664-3c83-5549-b041-6a5091d45a61"))
+(symbol (lib_id "Connector:TestPoint") (at 320.04 208.28 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "6bba2479-8192-5613-8140-4662d396360a") (property "Reference" "TP104" (at 322.58 205.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "SERIAL IN" (at 322.58 208.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 320.04 208.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 320.04 208.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 320.04 208.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "3f77b75c-9497-5101-b96d-f61e9a88feab")) (instances (project "astra_lora" (path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458/3251bfe0-e85a-50a3-bae3-1add2fa5fded" (reference "TP104") (unit 1)))))
+(wire (pts (xy 320.04 208.28) (xy 320.04 213.36)) (stroke (width 0) (type default)) (uuid "bcfa99eb-41be-59c0-91ac-1c3165ef33e6"))
+(label "VCP_RX" (at 320.04 213.36 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "af1f684e-fea8-5de6-8322-545fd7e0cceb"))
+(text "Cable: TC2030-CTX-NL-STDC14, for an ST-LINK V3.\nThe serial pads also suit a stock flight controller: 3.3 V. Feed it 5 V at TP7, ground at TP2." (exclude_from_sim no) (at 215.9 243.84 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d75238c2-fec1-5d76-93a6-feefcd51e824"))
 )

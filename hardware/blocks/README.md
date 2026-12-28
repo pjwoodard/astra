@@ -7,7 +7,7 @@ Circuits that several Astra boards use, drawn once. Each board places them as hi
 | Block | What it does | Used by |
 |---|---|---|
 | `mcu_stm32h563` | STM32H563RIT6 with its clock, supplies, status LED and debug connector. The Ethernet pins have fixed names and every other free pin comes out under its port name | `astra_radio` |
-| `mcu_stm32f407` | The same job with an STM32F407VET6, which is far easier to buy | `astra_lora` |
+| `mcu_stm32f407` | The same job with an STM32F407VET6, which is far easier to buy. Debug is on Tag-Connect pads | `astra_lora` |
 | `t1_phy` | DP83TC814 Ethernet PHY with its straps, clock and supplies | `astra_radio` |
 | `t1_phy_tja1101` | The same job with an NXP TJA1101B, which is far easier to buy. Same sheet pins as `t1_phy` | `astra_lora` |
 | `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_lora`, `astra_flight` twice |

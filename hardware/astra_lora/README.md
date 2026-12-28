@@ -1,4 +1,4 @@
-# astra_lora, revision 2
+# astra_lora, revision 3
 
 A two-band radio for control, telemetry and low-rate video. It is the first radio in the Astra set and a board to learn RF on.
 
@@ -6,11 +6,38 @@ A two-band radio for control, telemetry and low-rate video. It is the first radi
 - **2.4 GHz** at up to 12 dBm (16 mW).
 - Each band can run slow, long-range **LoRa** or fast **FLRC**, up to 2.6 Mb/s. Firmware picks per packet.
 
-One cable to the flight computer carries 100BASE-T1 data and 28 V. The same board is the ground station: plug it into a laptop by USB-C. **Build two.**
+One cable to the flight computer carries 100BASE-T1 data and 28 V. The same radio is the ground station: plug it into a laptop by USB-C. **Build two.**
 
 **Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been built or measured, and there is no layout.**
 
-Open `astra_lora.kicad_pro` in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). `astra_radio` is a separate, larger design and is unchanged.
+## Two stacked boards
+
+Sized to fit a 5 inch quad, with the Doodle Labs Nano as the target: 46.9 x 35 x 20.7 mm and 41 g.
+
+| Board | KiCad project | What is on it |
+|---|---|---|
+| Radio board | [`../astra_lora_rf/astra_lora_rf.kicad_pro`](../astra_lora_rf) | Both radios, filters, antenna jacks. All parts on top, only the connector `J11` underneath |
+| Main board | `astra_lora.kicad_pro` | Processor, Ethernet, USB, 5 V and 3.3 V. Parts on both sides |
+
+Each is 44 x 32 mm. `J10` and `J11` join them, 4 mm apart, with matching pin numbers.
+
+| | Target | This design |
+|---|---|---|
+| Overall | 46.9 x 35 x 20.7 mm in its case | 44 x 32 x 14 mm bare, plus the tray |
+| Weight | 41 g with its case | Under 30 g without a case (estimated) |
+
+The height and weight are estimates. Every part was checked to fit with 0.3 mm around it, leaving over half of the main board's top and a third of its bottom free for tracks.
+
+**Why not one board?** Everything also fits on one 46.9 x 35 mm board with parts on both sides. But ground vias packed along every antenna path would come out among the parts on the back, so Semtech's layout could not be copied cleanly. Two boards also let you change one without the other.
+
+**Mounting on the 5 inch quad:** no case. The boards sit on a small printed tray in the tail bay, antenna jacks toward the tail, so the frame keeps its stock posts. Four M2 holes hold the main board. `H1`, `H2` and the connector hold the radio board. Its other long edge has no room for screws beside the shields, so the tray must support it.
+
+- **USB:** `J20` is on the short edge, next to `J2`. A plug fits there with the radio mounted. Take the props off first.
+- **Height underneath:** the tray floor runs under the middle 26 mm of the main board. The tallest part there is `C305`, up to 2.7 mm.
+- **Debug pads:** the tray covers `J101`. Take the radio off the quad to use a debugger.
+- **Protection:** coat the bare boards against dirt and water, and mask the connectors first. Clamp the antenna cables.
+
+Open each project in KiCad 10. The processor, Ethernet and PoDL circuits are [shared blocks](../blocks/README.md). `astra_radio` is a separate, larger design and is unchanged.
 
 ## Two radios, fit one first
 
@@ -24,13 +51,15 @@ An LR2021 can only send or receive at any moment. Two of them on different bands
 | Job with both fitted | Video down on 900 MHz | Control up and telemetry down on 2.4 GHz |
 | Antennas | `J4` (900), `J5` (2.4) | `J405` (2.4) |
 
-Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are radio A's plus 400, so `C43` becomes `C443`. Every part in radio B is already in radio A: 41 parts, no new lines on the parts list.
+Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are radio A's plus 400, so `C43` becomes `C443`. Every part in radio B is already in radio A: 41 parts, no new lines on the parts list. Both radios are on the radio board.
 
 **Shared:** the 3.3 V supply, the processor and the parts list.
 
 **Separate on purpose:** SPI port, reset, supply filter and 32 MHz clock. One radio can hang or reset without stopping the other. A short on the 3.3 V supply would still stop both. The clock is powered by its own radio chip, so sharing it would tie control to the video radio, and splitting one clock could leave each chip with too weak a signal. A second one costs $0.51.
 
 **Filters:** `FL21`, `FL31` and `FL431` keep each radio's transmitter out of the other's receiver, by about 40 dB (datasheets). They cost 0.3 dB at 900 MHz and 1.0 dB at 2.4 GHz. Keep the antennas apart as well. How well both radios work together has to be measured.
+
+**Surge diodes:** `D21`, `D31` and `D431` guard the antenna jacks against static. Semtech fits the same `RClamp2271ZC` on its board. It adds at most 0.2 pF. The board works without them.
 
 ## Parts
 
@@ -41,8 +70,10 @@ Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are
 | Processor | `STM32F407VET6` | Replaces the scarce STM32H563. Two free SPI ports and Ethernet |
 | Ethernet | NXP `TJA1101BHN/0Z` | Replaces the scarce DP83TC814 |
 | 5 V converter | `LMR16010PDDAR` | Replaces the scarce LMR36510 |
+| Antenna jacks | Hirose `U.FL-R-SMT-1` | Small and light. ExpressLRS and Crossfire T antennas come with this plug. Clamp the cables to the tray: vibration can shake the plug off, and it is rated for only about 30 connections |
+| Board connector | Hirose `DF40`, 40 pins, 4 mm | 16 signals, 6 pins of 3.3 V, 18 of ground |
 
-[astra_lora_bom.csv](astra_lora_bom.csv) lists every part with stock, price, seller and date. It has a column for the extra parts radio B needs.
+[astra_lora_bom.csv](astra_lora_bom.csv) and [astra_lora_rf_bom.csv](../astra_lora_rf/astra_lora_rf_bom.csv) list every part with stock, price, seller and date. The second has a column for the extra parts radio B needs.
 
 **The flight computer needs no change for the new Ethernet chip.** 100BASE-T1 is a standard, so the TJA1101B should link with the flight computer's `LAN9374`. Prove it on the bench early.
 
@@ -59,7 +90,7 @@ Both use the same sheets, `lr2021_core` and `rf_2g4`. Radio B's part numbers are
 
 The matching parts and values come from Semtech's LR2021 module `e788v01a` ([LR2021 page](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021), 868/915 MHz and 2.4 GHz reference design). They only hold if the layout is copied too. We added the filters after them.
 
-[rf_match.py](rf_match.py) calculates what each part does, to learn from. Change a value and run it again.
+[rf_match.py](../astra_lora_rf/rf_match.py) calculates what each part does, to learn from. Change a value and run it again.
 
 ## Speed, video and range
 
@@ -79,6 +110,12 @@ FLRC rates include 3/4 error correction. LoRa rates use 4/5.
 **720p H.265 at about 0.5 Mb/s fits in FLRC 1.3 Mb/s.** With 255 byte packets, a channel change every packet, a quarter extra for repair data and 10% of the time for the return link, about 0.6 Mb/s is left for video (calculated). FLRC 2.6 Mb/s roughly doubles that for 4 dB less range. The board does not encode video. A camera or encoder sends it compressed over Ethernet.
 
 **The processor keeps up (calculated).** Each radio has its own 15 Mb/s SPI port, and the fastest FLRC mode carries 1.95 Mb/s, so the port is busy about 13% of the time. The chip's buffer holds 256 bytes, about 1 ms at that speed, so firmware must refill or empty it in time. `DIO7` can signal that. Changing channel takes about 0.1 ms.
+
+## Metal shield
+
+Semtech calls a metal shield over the radio mandatory for FCC certification (AN1200.66, rev 1.3). Each radio has solder pads for a stock Wurth frame, `36103205S`, 20 x 20 mm. The cover is `36003200`. Both start unfitted, so the first boards stay open for probing. Semtech's own shield is custom and smaller, about 21 x 14.5 mm. Ours is 1 mm shorter along the antenna path, so the filters sit just outside it.
+
+With a shield, Semtech expects up to 1.5 dB less sensitivity in 900 MHz FLRC at 1.3 Mb/s and faster, and no loss at 2.4 GHz.
 
 ## US rules for each mode
 
@@ -104,7 +141,7 @@ The 900 MHz band is 26 MHz wide. That gives about 12 channels at FLRC 1.3 Mb/s w
 ## Firmware notes
 
 - Set VTCXO to 3.0 V and start the TCXO before anything else (`SetTcxoMode`, tune 6).
-- Use the datasheet's power tables 7-16 and 7-18. Other amplifier settings can damage the chip.
+- Use the power tables in datasheet rev 2.2: 7-19 for 915 MHz and 7-21 for 2.4 GHz. Semtech changed these values in July 2026, so do not copy older ones. Other amplifier settings can damage the chip.
 - Run the processor at 120 MHz. That gives 48 MHz for USB and 15 MHz for both SPI ports. The LR2021 allows 16 MHz.
 - Turn off USB VBUS sensing on PA9. USB presence is on PA3.
 - The Ethernet chip starts in managed mode, address 0. Firmware starts the link over MDIO.
@@ -123,21 +160,37 @@ USB is on PA11 and PA12, the sense lines on PA3 (USB), PC3 (5 V), PC0 (input) an
 
 ## Power
 
-About 1.9 W with one radio transmitting and 2.0 W with both, or 0.07 A from the 28 V link (estimated). USB runs the whole board. `J3` takes 12 to 28 V.
+About 1.9 W with one radio transmitting and 2.0 W with both, or 0.07 A from the 28 V link (estimated). On the quad, power comes from the flight computer through `J2`. On the ground, USB runs everything. For a bench supply, solder wires to `TP5` (28 V) and `TP2` (ground), limited to 0.4 A.
+
+The 5 V converter has a flat 1.8 mm inductor to save height. It saturates at 0.9 A and sees peaks of about 0.55 A (calculated).
+
+## Flying before the flight computer is ready
+
+`TP103` (serial out), `TP104` (serial in), `TP7` (5 V in) and `TP2` (ground) can be wired to a stock flight controller. The radio would then act as a control receiver, once its firmware speaks the CRSF protocol. Video would still need the Ethernet cable.
 
 ## Layout
 
-1. Four layers, with solid ground on layer 2 under the RF parts.
-2. Copy the placement and layer spacing of Semtech's `e788v01a` module for each band. Its Altium files and Gerbers are in the reference design download.
-3. Give radio B the same RF layout as radio A's 2.4 GHz side.
-4. 50 ohm lines from the filters to the SMA connectors. Get the width from the board maker's calculator.
-5. Put the two radios at opposite ends of the board, with the 5 V converter and Ethernet away from both.
-6. The matching parts are 0201 size. Have the board shop fit them.
-7. Send the schematic and layout to Semtech. They offer a design review.
+Lay out the radio board first.
+
+**Radio board: four layers, 1.0 mm thick, the same as Semtech's.**
+
+1. Copy the placement and layer spacing of Semtech's `e788v01a` module for each band. Its Altium files and Gerbers are in the reference design download.
+2. Keep layer 2 solid ground. The back holds only `J11`, so the ground vias can go where Semtech has them.
+3. Give radio B the same layout as radio A's 2.4 GHz side.
+4. 50 ohm lines from the filters to the jacks, all along one long edge. Get the width from the board maker's calculator.
+5. The matching parts and the resistors on the radio control lines are 0201 size (0.6 x 0.3 mm). Have the board shop fit them. The radio supply capacitors are 0402, the same as on Semtech's board, so its positions fit.
+
+**Main board: four layers, 1.6 mm thick.**
+
+1. Put the flat parts on top, facing the radio board, and nothing over 3.5 mm tall there. `J2` (4.05 mm) and `J20` go underneath.
+2. Put the 5 V converter underneath too, with solid ground on layer 2 between it and the radios.
+3. Put `J10` directly under `J11`, with the same turn. `H1` and `H2` must line up on both boards.
+
+Send the schematic and layout to Semtech. They offer a design review.
 
 ## Bring-up
 
-1. **USB only.** Check 3.3 V, load firmware, read the LR2021 version. Holding `TP102` at 3.3 V during reset loads firmware over USB.
+1. **USB only.** Check 3.3 V, load firmware, read the LR2021 version. For a debugger, press a Tag-Connect `TC2030-CTX-NL-STDC14` cable ($43) onto `J101`. Holding `TP102` at 3.3 V during reset loads firmware over USB.
 2. **Clock.** Send an unmodulated carrier into a 50 ohm load or attenuator. Check the frequency on a spectrum analyzer or a cheap SDR.
 3. **Power.** Start low, then go up to 22 dBm at 900 MHz and 12 dBm at 2.4 GHz. Measure output, supply current and harmonics. The datasheet gives 105 mA and 23 mA for the radio.
 4. **Two boards on the bench**, joined through at least 60 dB of attenuators. Count lost packets in LoRa, then FLRC. Then add hopping.
@@ -145,13 +198,14 @@ About 1.9 W with one radio transmitting and 2.0 W with both, or 0.07 A from the 
 6. **Radio B.** Fit it, then measure how much sensitivity each radio loses while the other transmits.
 7. **Outside**, on the ground first.
 
-Useful tools: a NanoVNA, a set of SMA attenuators, a 50 ohm load and a cheap SDR receiver.
+Useful tools: a NanoVNA, U.FL to SMA adapter cables, a set of SMA attenuators, a 50 ohm load and a cheap SDR receiver.
 
 Never transmit on a band without its antenna or a 50 ohm load. For the first flights, keep control on an ExpressLRS receiver.
 
 ## Check before ordering
 
 1. **Stock.** Look again on the day. The counts are from 26 and 27 December 2026, and some pages were stored copies.
-2. **Footprints.** `Epson_TG2016SMN` and the two TDK filters are drawn from datasheets. Compare them with real parts.
+2. **Footprints.** `Epson_TG2016SMN`, `Semtech_DFN_0.6x0.3mm` and the two TDK filters are drawn from datasheets. Compare them with real parts.
 3. **Pin functions.** Confirm the STM32F407 pin map in CubeMX.
-4. **Leader jumper.** `JP201` off with a flight computer, which is always the leader.
+4. **Leader jumper.** Leave `JP201` open with a flight computer, which is always the leader.
+5. **The pair fits.** Print both boards at full size, or export both to 3D, and check `J10` against `J11` and the two shared screw holes.

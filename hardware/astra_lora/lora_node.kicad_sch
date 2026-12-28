@@ -479,7 +479,7 @@
 		)
 		(uuid "4a706905-21f6-5f9c-a261-308028642683")
 	)
-	(text "Jumper JP201 off with a flight computer, which is always the leader.\nTesting two radios back to back: fit it on one of them only."
+	(text "Leave JP201 open with a flight computer, which is always the leader.\nTesting two radios back to back: close it with solder on one of them only."
 		(exclude_from_sim no)
 		(at 78.74 137.16 0)
 		(effects
@@ -1672,7 +1672,7 @@
 		(instances
 			(project "astra_lora"
 				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458"
-					(page "6")
+					(page "5")
 				)
 			)
 		)
@@ -2117,7 +2117,7 @@
 		(instances
 			(project "astra_lora"
 				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458"
-					(page "5")
+					(page "4")
 				)
 			)
 		)
@@ -2212,7 +2212,7 @@
 		(instances
 			(project "astra_lora"
 				(path "/a845a836-2ec6-5210-bbf0-51911936ca74/02f28456-5e18-5eb1-994f-a685ea337458"
-					(page "7")
+					(page "6")
 				)
 			)
 		)
