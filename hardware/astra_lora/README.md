@@ -8,7 +8,7 @@ A two-band radio for control, telemetry and low-rate video. It is the first radi
 
 One cable to the flight computer carries 100BASE-T1 data and 28 V. The same radio is the ground station: plug it into a laptop by USB-C. **Build two.**
 
-**Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been built or measured, and there is no layout.**
+**Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been built or measured, and neither board is routed.** Both `.kicad_pcb` files are starting points: the outline and every part in a rough place. The locked parts must stay put, because the two boards or the quad's tray depend on them. On this board those are the four screw holes, `J10`, `J2` and `J20`.
 
 ## Two stacked boards
 
