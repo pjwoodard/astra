@@ -23,11 +23,11 @@ for j,t in enumerate(parts,41):
 for i,(x,y) in enumerate(product([-1,1],repeat=2)):
  add('Post'+str(i),cyl(x*10,y*35,-32.5,3,23))
  add('ClampNut'+str(i),cyl(x*18,y*26,-11,3.15,1.5))
- for side,X,Y in [('Front',15.7,69),('Rear',9.5,-87.411)]:
+ for side,X,Y in [('Front',15.7,69),('Rear',9.5,-87.4114)]:
   if y==1:add(side+str(i),cyl(x*X,Y,-32.5,3,30))
- if y==1:
-  sleeve=cyl(x*15.7,69,-26,5,17).cut(cyl(x*15.7,69,-26,3.15,17))
-  add('CameraCollar'+str(i),sleeve,'violet')
+import mounts as mt
+for name,part in mt.pieces().items():add(name,part,'violet')
+for name,part in mt.hardware():add(name,part,'gray')
 p=box(0,0,2+h/2,w,d_esc,h)
 for i,(x,y) in enumerate(product([-15.25,15.25],repeat=2)):
  p=p.cut(cyl(x,y,2,3,h))
@@ -42,15 +42,12 @@ add('Capacitor_reserve',cap,'red')
 for n,g in zip(names,G):
  add(n,F(g.translate((0,0,16.8))),'orange' if n.startswith('Access') else 'green' if n=='Board' else 'lightgray')
 add('DJI_O4_Pro',box(0,-60,-17,33.5,33.5,13),'gold')
-add('Camera10deg',box(0,0,0,20,25.55,23.3).rotate((0,0,0),(1,0,0),-10).translate((0,69,-17.5)),'gold')
+add('Camera',box(0,0,0,20,25.55,23.3).rotate((0,0,0),(1,0,0),-mt.TILT).translate((0,mt.CAM_Y,mt.CAM_Z)),'gold')
 add('RP3',box(0,-64,-28,22,13,4),'cyan')
 add('BEC_limit',box(0,-60,-6.5,23,15,6),'blue')
 add('Buzzer_limit',box(13,48,-17,15,12,12),'cyan')
 add('Battery_limit',box(0,0,-63,52,155,52),'purple')
-add('GPS',cyl(0,-61,-112,25,14.4),'cyan')
-add('GPS_mast_limit',cyl(0,-87.4,-96,3,57),'violet')
-add('GPS_bracket_limit',box(0,-73,-96.8,12,36,1.6),'violet')
-add('GPS_base_limit',box(0,-87.4,-37,15,10,4),'violet')
+add('GPS',cyl(0,mt.PUCK_Y,mt.TRAY_Z-mt.FLOOR-14.4,25,14.4),'cyan')
 for i,(y,z,Y,Z) in enumerate([(54,-18,36,-29.5),(36,-29.5,-37,-29.5),(-37,-29.5,-41.75,-19)]):
  v=q.Vector(0,Y-y,Z-z);add('Coax'+str(i),q.Solid.makeCylinder(1.25,v.Length,(0,y,z),v),'orange')
 if args.variant == "cots":
@@ -73,13 +70,17 @@ for j in range(50,54):
 radius=127
 print("Motor axes", axes)
 print("Minimum disk separation", min(math.dist(i,j) for i,j in combinations(axes,2))-2*radius)
-for name in ['Battery_limit','GPS','GPS_mast_limit','GPS_bracket_limit','GPS_base_limit','Capacitor_reserve']:
+for name in ['Battery_limit','GPS','Capacitor_reserve']:
  x0,y0,_,x1,y1,_=bounds[name]
  def gap(x,y):
   if name=='GPS':
    return math.hypot(x-(x0+x1)/2,y-(y0+y1)/2)-(x1-x0)/2-radius
   return math.hypot(max(0,x0-x,x-x1),max(0,y0-y,y-y1))-radius
  print("Projected prop gap",name,min(gap(*a) for a in axes))
+for name in ['M10-tray','M10-base','O4-yoke']:
+ print(name,'minimum projected prop gap',min(S[name].distance(cyl(x,y,-150,127,180)) for x,y in axes))
+print('Camera gap to main plates',*[S['Camera'].distance(S['Carbon'+str(j)]) for j in (45,48)])
+print('Battery to tray',S['Battery_limit'].distance(S['M10-tray']))
 for n,m in combinations(S,2):
  if n.startswith('Carbon') and m.startswith('Carbon') or n.startswith('Coax') and m.startswith('Coax'):continue
  b,d=bounds[n],bounds[m]
@@ -96,7 +97,7 @@ print("Closest to capacitor reserve",min((cap.distance(s),n) for n,s in S.items(
 print("Interferences",len(hits))
 if hits:
  raise SystemExit(1)
-path = "Astra-MK4-cap-trial.step" if args.variant=="astra" else "COTS-MK4-cap-trial.step"
+path = "Astra-MK4-mounts.step" if args.variant=="astra" else "COTS-MK4-mounts.step"
 a.export(path)
 ss=q.importers.importStep(path).solids().vals()
 if len(ss)!=len(S) or not all(s.isValid() for s in ss):

@@ -12,7 +12,7 @@ Print at actual size on A5 landscape and verify the 50 mm line. The [STEP gauge]
 - Replace four 25 end posts with 30 and four 18 center posts with 23. Verify thread engagement and the revised camera support. Preserve the 7 step above the arms.
 - Target a 45.6 across × 40 fore-aft × 8 high ESC space with 30.5 square mounts. This leaves 1.535 to the clamps. The 44 deep rectangular trial intersected carbon. Recheck any different geometry.
 - Astra stack from lower plate inner face uses 2 base gap, 8 ESC, 2 component gap, 4 underside, 1.6 PCB and 10.5 top components. Total 28.1 leaves 1.9 to the upper plate plane. Check compressed hardware and coax separately. Borg H7 uses a 38.5 square × 11.6 assumed reservation with 1 lower gap.
-- Replace the 18.9 opening side plates for the 20 wide DJI camera. Model uses 10 degrees and collar reservations. A real bracket and structural review are pending. Rear O4 Pro sits between the RP3 and regulator, with an overhead coax path. Check camera view, cooling, antenna exits and SD access.
+- Replace the 18.9 opening side plates for the 20 wide DJI camera. The [prototype mounts](mounts.md) use a fixed 10° yoke and a dual-column M10 tray. Structural review remains open. Rear O4 Pro sits between the RP3 and regulator, with an overhead coax path. Check camera view, cooling, antenna exits and SD access.
 - Check battery straps, balance, wiring, GPS mast and propeller sweep against actual hardware. The pack reservation is 155 × 52 × 52. Retention, tolerances, thermal behavior and most fasteners are outside this screen.
 
 ## Reproduce locally
@@ -25,7 +25,7 @@ python3 layout.py
 python3 layout.py cots
 ```
 
-Import each output separately at the original origin. +Y is forward and −Z is up. Check for hit lines and valid STEP round trips. The single-link study returned 98 valid solids and COTS returned 73. No screened overlap exceeded 0.00001 cubic mm. Frame-to-frame and coax joint comparisons are excluded. CAD inputs are snapshots. Regenerate the gauge after placement changes.
+Import each output separately at the original origin. +Y is forward and −Z is up. Check for hit lines and valid STEP round trips. The single-link study returned 108 valid solids and COTS returned 83. No screened overlap exceeded 0.00001 cubic mm. Frame-to-frame and coax joint comparisons are excluded. CAD inputs are snapshots. Regenerate the gauge after placement changes.
 
 ## E55 size and extra capacitor
 
@@ -33,7 +33,7 @@ Print [the overlay](esc-overlay.svg) at 100% and check both scale bars. A popula
 
 The red Ø18 × 28 cylinder runs along −Y from (28.5, −29, −21.5). This represents the [candidate capacitor](../../docs/propulsion.md) with extra space for tolerances and support. Nearest solid is the DJI O4 Pro reservation at 2.75 mm in both builds. The leads, solder joints and retention hardware still need their own geometry. The capacitor fits the model without proving the electrical path.
 
-The Ø254 mm propeller plan-view check uses axes from the four motor bores. Minimum disk-to-disk gap is 23.93 mm. Projected gaps to modeled objects are 6.41 mm at the battery, 7.71 mm at the capacitor reserve and 12.11 mm at the GPS. These static results exclude wiring, straps, changes in battery position, flex and blade tracking.
+The Ø254 mm propeller plan-view check uses axes from the four motor bores. Minimum disk-to-disk gap is 23.93 mm. Projected gaps to modeled objects are 6.41 mm at the battery, 7.71 mm at the capacitor reserve and 12.35 mm at the GPS and 8.03 mm at its tray. These static results exclude wiring, straps, changes in battery position, flex and blade tracking.
 
 After extraction, run the following in a fresh working copy. Values are across, fore-aft and height in mm. The first command exercises the nominal trial and the second is an expected collision with exit code 1.
 
