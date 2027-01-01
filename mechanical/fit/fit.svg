@@ -44,29 +44,29 @@
 <circle cx="-15.25" cy="15.25" r="4" stroke="#687e83" fill="none" stroke-dasharray="1 .5"/><circle cx="-15.25" cy="15.25" r="1.6" stroke="black" fill="white"/>
 <circle cx="15.25" cy="-15.25" r="4" stroke="#687e83" fill="none" stroke-dasharray="1 .5"/><circle cx="15.25" cy="-15.25" r="1.6" stroke="black" fill="white"/>
 <circle cx="15.25" cy="15.25" r="4" stroke="#687e83" fill="none" stroke-dasharray="1 .5"/><circle cx="15.25" cy="15.25" r="1.6" stroke="black" fill="white"/>
-<rect x="-25.5" y="-3.525" width="6.489999999999998" height="7.05" fill="#b9dbe9" stroke="#27495b"/>
-<text x="-22.255000000000003" y="0.7" font-size="2.1">J4</text>
-<rect x="-36" y="-3.525" width="10.5" height="7.05" fill="#ffdaa2" stroke="#27495b"/>
+
+
+
 <rect x="-25.04" y="-16.735" width="5.689999999999998" height="5.6899999999999995" fill="#b9dbe9" stroke="#27495b"/>
 <text x="-22.195" y="-13.190000000000001" font-size="2.1">L301</text>
 <rect x="-25.5" y="-10.845" width="6.489999999999998" height="7.050000000000001" fill="#b9dbe9" stroke="#27495b"/>
 <text x="-22.255000000000003" y="-6.62" font-size="2.1">J6</text>
 <rect x="-36" y="-10.845" width="10.5" height="7.050000000000001" fill="#ffdaa2" stroke="#27495b"/>
-<rect x="19.01" y="-9.525" width="6.489999999999998" height="7.050000000000001" fill="#b9dbe9" stroke="#27495b"/>
-<text x="22.255000000000003" y="-5.3" font-size="2.1">J3</text>
-<rect x="25.5" y="-9.525" width="10.5" height="7.050000000000001" fill="#ffdaa2" stroke="#27495b"/>
-<rect x="-8.625" y="-25.5" width="7.05" height="6.489999999999998" fill="#b9dbe9" stroke="#27495b"/>
+
+
+
+<g transform="translate(5.1 0)"><rect x="-8.625" y="-25.5" width="7.05" height="6.489999999999998" fill="#b9dbe9" stroke="#27495b"/>
 <text x="-5.1" y="-21.555000000000003" font-size="2.1">J2</text>
-<rect x="-8.625" y="-36" width="7.05" height="10.5" fill="#ffdaa2" stroke="#27495b"/>
+<rect x="-8.625" y="-36" width="7.05" height="10.5" fill="#ffdaa2" stroke="#27495b"/></g>
 <rect x="18.85" y="-1.745" width="6.649999999999999" height="11.89" fill="#b9dbe9" stroke="#27495b"/>
 <text x="22.175" y="4.8999999999999995" font-size="2.1">J40</text>
 <rect x="25.5" y="-1.745" width="10.5" height="11.89" fill="#ffdaa2" stroke="#27495b"/>
-<rect x="-0.675" y="-25.5" width="9.55" height="6.489999999999998" fill="#b9dbe9" stroke="#27495b"/>
+<g transform="translate(-4.1 44.51)"><rect x="-0.675" y="-25.5" width="9.55" height="6.489999999999998" fill="#b9dbe9" stroke="#27495b"/>
 <text x="4.1" y="-21.555000000000003" font-size="2.1">J1</text>
-<rect x="-0.675" y="-36" width="9.55" height="10.5" fill="#ffdaa2" stroke="#27495b"/>
-<rect x="-25.5" y="3.795" width="6.489999999999998" height="7.050000000000001" fill="#b9dbe9" stroke="#27495b"/>
-<text x="-22.255000000000003" y="8.02" font-size="2.1">J5</text>
-<rect x="-36" y="3.795" width="10.5" height="7.050000000000001" fill="#ffdaa2" stroke="#27495b"/>
+<g transform="translate(0 16.99)"><rect x="-0.675" y="-36" width="9.55" height="10.5" fill="#ffdaa2" stroke="#27495b"/></g></g>
+
+
+
 </g>
 <text x="105" y="111" font-size="3">Orange = trial plug access. Dashed circles = 8 mm hardware envelopes. Only selected components shown.</text>
 <text x="105" y="118" font-size="3">Hole pitch 30.5 × 30.5 mm    /    Drill 3.2 mm    /    USB-C at bottom</text>

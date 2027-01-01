@@ -13,7 +13,7 @@ Circuits that several Astra boards use, drawn once. Each board places them as hi
 | `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_lora`, `astra_flight` twice |
 | `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | `astra_flight` twice |
 
-The four ESC ports on the flight computer are not a block. They carry no power and use a different termination.
+The flight computer uses a dedicated data-only termination at J2 for the entire 4-in-1 ESC.
 
 ## Adding a block to a board
 

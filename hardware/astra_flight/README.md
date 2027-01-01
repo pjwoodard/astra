@@ -1,10 +1,10 @@
 # astra_flight, revision 2
 
-The flight computer connects four data-only ESC ports and one powered radio port through the LAN9374 switch.
+The flight computer connects one data-only 4-in-1 ESC port and one powered radio port through the LAN9374 switch.
 
-**Unrouted 52 × 52 mm spacing study.** Four locked 3.2 mm grounded holes remain on 30.5 mm centers. All other 273 footprints are distributed across both faces. The USB connector uses its PCB edge mark. Reference silkscreen is hidden for the study.
+**Unrouted 52 × 52 mm spacing study.** Four locked 3.2 mm grounded holes remain on 30.5 mm centers. All other 246 footprints are distributed across both faces. The USB connector uses its PCB edge mark. Reference silkscreen is hidden for the study.
 
-The trial uses rectangular courtyard bounds (bounding box for NT301), 0.2 mm extra separation, 0.5 mm nominal edge setback except USB and an 8 mm square reservation around each hole on each face. The expanded component rectangles require about 3,622 mm² before mounting reserves. A 45 mm square offers about 3,360 mm² after edge and mounting allowances. The 52 mm candidate is a feasible packing example, not a minimum dimension.
+The trial uses rectangular courtyard bounds (bounding box for NT301), 0.2 mm extra separation, 0.5 mm nominal edge setback except USB and an 8 mm square reservation around each hole on each face. Center J2 and J1 on opposite edges. Removing J3–J5 and their passives released about 267 mm² of underside courtyard bounds across 27 footprints. See the [fit study](../../mechanical/fit/README.md).
 
 KiCad 10.0.8 reported zero schematic parity issues, no courtyard overlaps and no shorts. The original 43 copper clearance and four hole clearance violations remain, plus 499 unconnected items. Review the U10 thermal pad annular rings against fabrication limits. No rules were relaxed.
 
@@ -18,8 +18,8 @@ Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and 
 |---|---|
 | `flight_power` | 3S to 6S input, 28 V boost, 5 V buck or USB, 3.3 V, 1.1 V |
 | `flight_mcu` | STM32H753VIT6, USB-C, STDC14 debug |
-| `flight_switch` | LAN9374 with five 100BASE-T1 links and processor RMII |
-| `flight_ports_esc` | Four data-only ESC ports |
+| `flight_switch` | LAN9374 with two 100BASE-T1 links and processor RMII |
+| `flight_ports_esc` | One data-only ESC port |
 | `flight_ports_podl` | Radio port with 28 V on the pair |
 | `flight_sensors` | ICM-42688-P, BMI088, LPS22DF, GPS and compass, CAN |
 | `flight_starter` | Four DShot outputs and a receiver input, for the starter quad |
@@ -28,19 +28,16 @@ Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and 
 
 | Connector | Use | Switch port | Power on the pair |
 |---|---|---|---|
-| J2 | ESC1 | 1 | No |
-| J3 | ESC2 | 2 | No |
-| J4 | ESC3 | 4 | No |
-| J5 | ESC4 | 6 | No |
+| J2 | Shared 4-in-1 ESC | 1 | No |
 | J6 | Radio | 5 | 28 V, limited to 0.45 A |
 
-J2 through J6 use JST GH 2-pin connectors. Only J6 carries power.
+J2 and J6 use JST GH 2-pin connectors. Only J6 carries power.
 
-DJI video is external. Switch port 3 and the second RMII interface are unused.
+DJI video is external. Switch ports 2, 3, 4 and 6 and the second RMII interface are unused.
 
 ## Flying it on the starter quad
 
-`J40` drives a stock 4-in-1 ESC and `J41` takes an ExpressLRS receiver, so this board can fly before the Astra ESCs and radio exist. Leave `J40` off once the Astra ESCs exist. Keep the receiver for control until the Astra radio has proved itself.
+`J40` provides commercial DShot and `J41` takes an ExpressLRS receiver. The wiring below applies to the earlier 5-inch starter only. Review the [10-inch harness](../../docs/propulsion.md) separately. Use J2 instead of J40 for the future custom ESC. Keep commercial RC until the radio is qualified.
 
 | Pin | J40, JST SH 8-pin |
 |---|---|
@@ -59,7 +56,7 @@ DJI video is external. Switch port 3 and the second RMII interface are unused.
 
 ## Power
 
-The board takes 9 to 25.2 V from the pack, tapped ahead of the ESCs. The PoDL eFuse needs about 15 V to turn on, so 3S and 4S cannot feed it directly. An LM5158 boost makes 28 V from any pack.
+The board takes 9 to 25.2 V from the pack, tapped ahead of the 4-in-1 ESC. The PoDL eFuse needs about 15 V to turn on, so 3S and 4S cannot feed it directly. An LM5158 boost makes 28 V from any pack.
 
 | Quantity | Value | Basis |
 |---|---|---|
@@ -105,5 +102,5 @@ PC8 to PC12 and PD2 are free for an SD card logger.
 3. **Boost noise on the radio pair.** This needs a measurement. Two radios can test the link first, but they use a bench supply, so that does not test this boost or the `podl_source` block.
 4. **LAN9374 supply.** DigiKey showed 18 in stock and a 21 week lead time on 2026-12-26.
 5. **GPS pin order** on J30, against the module you choose.
-6. **Unused switch ports.** Verify termination and configuration for unused port 3 and the second RMII interface before layout.
+6. **Unused switch ports.** Verify termination and configuration for unused ports 2, 3, 4 and 6 and the second RMII interface before layout.
 7. **Reverse battery.** There is no protection beyond the keyed connector and the fuse.

@@ -1234,7 +1234,7 @@
 		)
 		(uuid "a027e985-52f8-5111-b9e0-7b81ace46981")
 	)
-	(text "For flying this board on the starter quad before the Astra ESCs and radio exist. Leave the parts off once they do."
+	(text "For flying this board on the starter quad before the Astra 4-in-1 ESC and radio exist. Leave the parts off once they do."
 		(exclude_from_sim no)
 		(at 20.32 17.78 0)
 		(effects
