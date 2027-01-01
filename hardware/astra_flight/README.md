@@ -2,9 +2,9 @@
 
 The flight computer connects four data-only ESC ports and one powered radio port through the LAN9374 switch.
 
-**Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been simulated, and there is no layout.**
+**Draft floorplan.** The 45 × 45 mm trial outline has four locked 3.2 mm grounded mounting holes on 30.5 mm centers for the Mark4 10. Check fastener clearance, carbon isolation, vibration mounting and plate clearance. The other 273 footprints are staged outside the outline.
 
-The active design is schematic-only. Earlier layouts are available in Git history.
+KiCad 10.0.8 with standard global tables and project libraries reported zero ERC violations and zero schematic parity issues. Initial DRC found 43 copper clearance and four hole clearance violations plus 499 unconnected items. Review footprints and fabrication limits before routing.
 
 Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and PoDL inductor footprints come from `../blocks`, along with the shared circuit for the radio port. See [its README](../blocks/README.md).
 
