@@ -11,7 +11,7 @@ group,subsystem,part,quantity,unit,unit_price_usd,extended_price_usd,price_basis
 "aircraft","battery","TBD 6S 5000 mAh LiPo","2","pack","80.00","160.00","allowance","","Confirm dimensions, discharge rating and connector"
 "aircraft","buzzer","TBD self-powered finder","1","buzzer","15.00","15.00","allowance","","Confirm mounting"
 "aircraft","remote ID","TBD if applicable","1","module","80.00","80.00","conditional allowance","","Check applicable FAA requirements before flight"
-"aircraft","wiring","Connectors, harnesses, capacitors","1","lot","35.00","35.00","allowance","","Includes required extra E55 input capacitor. Confirm value, rating and packaging with iFlight."
+"aircraft","wiring","Connectors, harnesses, capacitors","1","lot","35.00","35.00","allowance","","Includes required E55 input capacitor. Panasonic EEUFR1H102 is a size reference only. Confirm ratings and placement with iFlight."
 "aircraft","hardware","Mounts, fasteners, straps","1","lot","25.00","25.00","allowance","","Trial needs 30 and 23 mm frame posts and a revised camera mount."
 "ground","goggles","DJI Goggles 3","1","headset","499.00","499.00","reference MSRP","https://www.dji.com/goggles-3","Permanent ground video system; compatible with O4 Pro"
 "ground","transmitter","RadioMaster Boxer ELRS 2.4 GHz","1","radio","140.00","140.00","estimate","https://radiomasterrc.com/collections/newest-product/products/boxer-radio-controller-m2","ELRS variant; battery not included"

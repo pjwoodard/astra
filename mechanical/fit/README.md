@@ -25,4 +25,21 @@ python3 layout.py
 python3 layout.py cots
 ```
 
-Import each output separately at the original origin. +Y is forward and −Z is up. Check for hit lines and valid STEP round trips. The single-link study returned 97 valid solids and COTS returned 72. No screened overlap exceeded 0.00001 cubic mm. Frame-to-frame and coax joint comparisons are excluded. CAD inputs are snapshots. Regenerate the gauge after placement changes.
+Import each output separately at the original origin. +Y is forward and −Z is up. Check for hit lines and valid STEP round trips. The single-link study returned 98 valid solids and COTS returned 73. No screened overlap exceeded 0.00001 cubic mm. Frame-to-frame and coax joint comparisons are excluded. CAD inputs are snapshots. Regenerate the gauge after placement changes.
+
+## E55 size and extra capacitor
+
+Print [the overlay](esc-overlay.svg) at 100% and check both scale bars. A populated 45 × 45 × 8 rectangular stress case fails against parts 46, 47 and 49. The overlapping regions lie at absolute X 16.66–20.46 and absolute Y 21.535–22.50 relative to stack center. At the trial elevation the clamp contact threshold for a full-width centered rectangle is about 43.07 mm fore-aft before tolerances. For a nominal 1 mm clearance goal, target at most 41.07 mm there. These results depend on local shape and height. A cutout or offset can change the outcome.
+
+The red Ø18 × 28 cylinder runs along −Y from (28.5, −29, −21.5). This represents the [candidate capacitor](../../docs/propulsion.md) with extra space for tolerances and support. Nearest solid is the DJI O4 Pro reservation at 2.75 mm in both builds. The leads, solder joints and retention hardware still need their own geometry. The capacitor fits the model without proving the electrical path.
+
+The Ø254 mm propeller plan-view check uses axes from the four motor bores. Minimum disk-to-disk gap is 23.93 mm. Projected gaps to modeled objects are 6.41 mm at the battery, 7.71 mm at the capacitor reserve and 12.11 mm at the GPS. These static results exclude wiring, straps, changes in battery position, flex and blade tracking.
+
+After extraction, run the following in a fresh working copy. Values are across, fore-aft and height in mm. The first command exercises the nominal trial and the second is an expected collision with exit code 1.
+
+```sh
+python3 layout.py astra --esc 45.6 40 8
+python3 layout.py cots --esc 45 45 8
+```
+
+The script adjusts the ideal spacer height to hold the FC at its previous elevation. Check real stack hardware separately. Failed checks leave any older STEP in place. For an asymmetric board, use its actual body and hole datum instead of relying on this centered screen.

@@ -27,3 +27,24 @@ The [XING2 3110](https://shop.iflight.com/XING2-3110-FPV-Cinelifter-Motor-Unibel
 U10 port 1 carries all four motor commands and telemetry through J2. Pin 1 is P and pin 2 is N. ESC1 identifies the shared endpoint. The commercial ESC has no Ethernet requirement. Keep the processor RMII link and port 5 radio PoDL. Check unused ports 2, 3, 4 and 6 against the LAN9374 datasheet before layout. A smaller switch remains an option.
 
 The CAN-FD single-channel project remains a bench reference. A four-channel ESC board, PHY and firmware are future work. Define channel IDs, command freshness, timeouts and disarmed restart behavior. Only one command source may be active. Test whole-link loss and individual channel faults before any flight use.
+
+## E55 fit review • 2027-01-01
+
+**Keep the E55 as the evaluation candidate. Procurement remains open.** The [mechanical study](../mechanical/fit/README.md) and [full-scale overlay](../mechanical/fit/esc-overlay.svg) identify what to measure before ordering.
+
+| Check | Evidence | Remaining decision |
+| --- | --- | --- |
+| Mount and outline | iFlight lists Ø4 holes on a 30.5 square. No revision-specific populated outline was verified. | Obtain a drawing with mounting datum and heights on both sides. Check connector exits, grommets and solder at the four outer clamp regions. |
+| Additional input capacitor | iFlight calls for an extra capacitor on 7–10 inch builds. No exact value was located in the E55 listing. | Confirm capacitance, rating, ripple and impedance, permissible lead length, polarity, insulation and retention. |
+| Prop and motor | [Gemfan 1050](https://www.gemfanhobby.com/1050-cinelifter-glass-fiber-nylon-3-blade.html) is a 10 × 5 three-blade with a 5 mm bore. iFlight lists a 5 mm shaft and 19 mm square motor mount. | Match actual hub thickness, usable thread, mounting screw depth and motor revision. |
+| Current and heat | No verified current trace for this exact XING2 motor, Gemfan prop and 6S pack. The 33.6 V peak cannot establish 6S current. | Obtain the data below. A comparable production quad does not establish margin for this build. |
+
+### Mechanical capacitor candidate
+
+[Panasonic EEUFR1H102](https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/aluminum-electrolytic-capacitors-radial-lead-type/series/83367/model/83735) gives a useful packaging reference at 1000 µF, 50 V and nominal Ø16 × 25 mm. The published 3.32 A ripple rating and 16 mΩ maximum impedance are at 100 kHz. These are component specifications, not measured ESC ripple. Do not substitute this part for C5 or C13. Reject the proposed location if wiring inductance, heat, mounting or manufacturer limits require a different location.
+
+### Evidence request for iFlight
+
+Please confirm the standard BLITZ E55 4-in-1 2–6S 55A board revision, populated STEP or dimensioned drawing, 8-pin harness pinout and orientation, and recommended additional capacitor and placement for a 6S 10-inch quad. Can you provide measured input current, voltage under load and temperature versus time for XING2 3110 900KV with the Gemfan 1050 three-blade on 6S, including the full-charge case? Please identify the current measurement location, continuous rating conditions, permitted burst duration and all-channel derating.
+
+Record continuous margin as 55 A minus the supported per-channel continuous load and burst margin as 65 A minus the peak over the permitted interval. Use comparable measurement definitions and apply any lower thermal limits first. Leave both margins unknown until supported by data. Do not divide a pack-current peak by four to claim individual channel margin.
