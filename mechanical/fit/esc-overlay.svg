@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="148mm" viewBox="0 0 210 148" font-family="DejaVu Sans, sans-serif" fill="#172f46">
+<rect width="210" height="148" fill="white"/>
+<text x="13" y="15" font-size="3.1" fill="#007575">ASTRA   /   MARK4 10    •    ESC PACKAGING    /    01</text>
+<text x="13" y="26" font-size="6.5" font-weight="bold">Check the four edges near the mounts</text>
+<text x="13" y="34" font-size="3.2">Print A5 landscape at actual size. Confirm both scale bars measure 50 mm before using the template.</text>
+<defs>
+<g id="corner">
+<circle cx="15.25" cy="15.25" r="2" fill="white" stroke="#172f46" stroke-width=".22"/>
+<path d="M12.4 15.25H18.1 M15.25 12.4V18.1" stroke="#172f46" stroke-width=".14"/>
+<rect x="16.66" y="21.535" width="3.802" height=".965" fill="#dc332b" stroke="#98110c" stroke-width=".12"/>
+</g>
+</defs>
+<g transform="translate(52 79)">
+<text y="-28" font-size="3" text-anchor="middle">FRONT  ↑</text>
+<rect x="-22.8" y="-20" width="45.6" height="40" fill="#e2f6ef" stroke="#007575" stroke-width=".22"/>
+<rect x="-22.5" y="-22.5" width="45" height="45" fill="none" stroke="#586676" stroke-dasharray="1 .6" stroke-width=".15"/>
+<path d="M-4 0H4 M0 -4V4" stroke="#172f46" stroke-width=".16"/>
+<use xlink:href="#corner"/><use xlink:href="#corner" transform="scale(-1 1)"/><use xlink:href="#corner" transform="scale(1 -1)"/><use xlink:href="#corner" transform="scale(-1 -1)"/>
+<text y="-6" font-size="2.7" text-anchor="middle">30.5 mm pitch</text><text y="8" font-size="2.7" text-anchor="middle">Ø4 mm holes</text>
+<path d="M-25 32H25 M-25 30V34 M25 30V34 M-32 -25V25 M-34 -25H-30 M-34 25H-30" stroke="#172f46" stroke-width=".25"/>
+<text y="38" font-size="3" text-anchor="middle">50 mm</text>
+<text transform="translate(-35 0) rotate(-90)" font-size="3" text-anchor="middle">50 mm</text>
+</g>
+<g font-size="3.15">
+<text x="94" y="51" font-weight="bold">1   Align the four hole centers</text>
+<text x="94" y="57">Use a 1:1 board drawing or a transparent print.</text>
+<text x="94" y="63">Check the installed orientation and underside.</text>
+<text x="94" y="74" fill="#007575" font-weight="bold">2   Compare the populated outline</text>
+<text x="94" y="80">Green marks the 45.6 × 40 mm trial envelope.</text>
+<text x="94" y="86">Dashes show the 45 × 45 mm sensitivity test.</text>
+<text x="94" y="97" fill="#aa231e" font-weight="bold">3   Inspect all four red zones</text>
+<text x="94" y="103">These bound overlaps in the square test only.</text>
+<text x="94" y="109">Check pads, solder, wires and height at each zone.</text>
+<text x="94" y="115">Use actual 3D geometry if anything enters a zone.</text>
+</g>
+<path d="M13 126H197" stroke="#afbac5" stroke-width=".25"/>
+<text x="13" y="134" font-size="3">Screening aid only. Neither rectangle is a verified E55 outline. Other parts of the frame may also interfere.</text>
+</svg>

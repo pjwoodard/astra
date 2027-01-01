@@ -7,7 +7,7 @@
 - [ ] Confirm all candidate SKUs, revisions, vendor authenticity, stock, shipping and current prices (especially DJI availability, standard BLITZ E55, and H7 controller).
 - [ ] Review frame mounting drawings and physical clearances for the intended motors, props, flight controller, central ESC, battery, DJI camera, air unit and antennas.
 - [ ] Obtain manufacturer documentation and confirm the intended motor/propeller combination is within published ratings; reject combinations with missing or incompatible data.
-- [ ] Verify ESC revision and supported command protocol against the actual selected flight firmware. Check [the E55 gates](propulsion.md) including all-channel thermal loading and the additional capacitor.
+- [ ] Verify ESC revision and supported command protocol against the actual selected flight firmware. Review the [overlay](../mechanical/fit/esc-overlay.svg) and check [the E55 gates](propulsion.md) including all-channel thermal loading and the additional capacitor.
 - [ ] Confirm iFlight Borg H7 firmware support, accessible independent motor outputs, receiver input, navigation interfaces and OSD support.
 - [ ] Confirm Holybro M10 GPS connector option, electrical compatibility and firmware support.
 - [ ] Select exact auxiliary regulator, power connectors, battery and auxiliary components after qualified electrical review.
