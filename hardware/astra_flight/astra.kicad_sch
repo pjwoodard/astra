@@ -250,7 +250,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "3S to 6S battery in, GH 4-pin\n28 V boost for PoDL\n5 V buck, or USB\n3.3 V and 1.1 V"
+	(text "3S to 6S battery in, GH 4-pin\n5 V buck, or USB\n3.3 V and 1.1 V"
 		(exclude_from_sim no)
 		(at 30.4 55.72 0)
 		(effects
@@ -295,7 +295,7 @@
 		)
 		(uuid "287467c3-667f-508b-bf2b-256df282e06d")
 	)
-	(text "Draft. Open before layout:\n1. LAN9374: strap values, core current and supply sequencing need the full datasheet (Microchip login).\n2. 28 V boost: check the loop with TI's calculator, then measure ripple on the radio pair.\n3. Clearance and case: the radio port carries 28 V at up to 0.45 A.\n4. Starter ESC cable: meter it before plugging in, ground on pin 8 and battery on pin 7.\n5. Verify unused LAN9374 port terminations and configuration."
+	(text "Draft. Open before layout:\n1. LAN9374: strap values, core current and supply sequencing need the full datasheet (Microchip login).\n2. Starter ESC cable: meter it before plugging in, ground on pin 8 and battery on pin 7.\n3. Verify unused LAN9374 port terminations and configuration."
 		(exclude_from_sim no)
 		(at 279.4 207.01 0)
 		(effects
@@ -317,7 +317,7 @@
 		)
 		(uuid "90f5edfc-de5c-524e-b9d6-43fd14a78be8")
 	)
-	(text "1 x GH 2-pin, data and 28 V\nRadio = switch port 5\nPorts 2, 3, 4 and 6 unused"
+	(text "J6 radio, data only\nRadio = switch port 5\nPorts 2, 3, 4 and 6 unused"
 		(exclude_from_sim no)
 		(at 284.4 139.54 0)
 		(effects
@@ -1176,7 +1176,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9414c8a8-2f21-5de5-8f2f-427037484bff")
-		(property "Sheetname" "PoDL ports"
+		(property "Sheetname" "Radio link"
 			(at 279.4 128.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1187,7 +1187,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "flight_ports_podl.kicad_sch"
+		(property "Sheetfile" "flight_ports_radio.kicad_sch"
 			(at 279.4 175.86 0)
 			(show_name no)
 			(do_not_autoplace no)

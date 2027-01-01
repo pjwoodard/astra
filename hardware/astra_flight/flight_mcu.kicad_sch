@@ -6293,14 +6293,8 @@
 		)
 		(uuid "19f3126f-09fc-5461-b14d-d741f8ea8b6d")
 	)
-	(wire
-		(pts
-			(xy 83.82 149.86) (xy 81.28 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
+	(no_connect
+		(at 83.82 149.86)
 		(uuid "1a72c75a-7109-5441-be7a-cab53cf8ab14")
 	)
 	(wire
@@ -6363,14 +6357,8 @@
 		)
 		(uuid "210102c3-c096-51bb-ab45-f86a857e2b28")
 	)
-	(wire
-		(pts
-			(xy 83.82 106.68) (xy 81.28 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
+	(no_connect
+		(at 83.82 106.68)
 		(uuid "2117d2a0-128c-5301-b2b6-9f85fbbd66dc")
 	)
 	(wire
@@ -6473,14 +6461,8 @@
 		)
 		(uuid "3bf476ea-0bb8-574f-be34-c82bf13289a1")
 	)
-	(wire
-		(pts
-			(xy 129.54 53.34) (xy 132.08 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
+	(no_connect
+		(at 129.54 53.34)
 		(uuid "3c05d466-ae82-5ec1-8d65-8999e5cdfe0d")
 	)
 	(wire
@@ -7443,14 +7425,8 @@
 		)
 		(uuid "d40a486c-712f-52af-ba18-c7d8f08451ef")
 	)
-	(wire
-		(pts
-			(xy 129.54 93.98) (xy 132.08 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
+	(no_connect
+		(at 129.54 93.98)
 		(uuid "d4a6bdb1-9825-50e3-bf68-7e155299b37e")
 	)
 	(wire
@@ -8109,28 +8085,6 @@
 		(at 83.82 93.98)
 		(uuid "03648748-a36c-5802-9190-2911a66f2752")
 	)
-	(global_label "RADIO_EN"
-		(shape bidirectional)
-		(at 81.28 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0a1dc0d9-1488-5ef8-8939-10f9e5563890")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.28 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "IMU2_CSG_N"
 		(shape bidirectional)
 		(at 81.28 139.7 180)
@@ -8187,28 +8141,6 @@
 		(uuid "1442a165-38ca-5eed-8463-14061c9bcf6c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.28 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "RADIO_FLT_N"
-		(shape bidirectional)
-		(at 132.08 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1603fa6d-08dc-5a74-b086-6ed2eed348b6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8855,28 +8787,6 @@
 			)
 		)
 	)
-	(global_label "BOOST_PG"
-		(shape bidirectional)
-		(at 81.28 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b77c6e9f-df30-5fec-a4ae-e74eab00a204")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.28 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "IMU2_INTG"
 		(shape bidirectional)
 		(at 81.28 88.9 180)
@@ -9241,28 +9151,6 @@
 		(uuid "f467ad99-b0fc-57a7-9790-8ac3dce885ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.28 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "RADIO_IMON"
-		(shape bidirectional)
-		(at 132.08 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f5ab2316-3f2e-5744-ae99-235945abb1ba")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
