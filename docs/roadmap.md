@@ -5,10 +5,10 @@
 | Milestone | Deliverable | Review gate |
 | --- | --- | --- |
 | V0 | COTS reference build and ground equipment | Confirm BOM compatibility, document baseline and safe operating setup |
-| V1 | Custom power-distribution hardware | Electrical review and independent bench validation |
+| V1 | Integrated distribution and harness validation | Check the [E55](propulsion.md), extra capacitor, auxiliary supplies and connector ratings on the bench |
 | V2 | Astra flight controller | Schematic/layout review, mechanical fit, isolated sensor and interface validation |
 | V3 | Custom flight firmware | Simulation, repeatable tests, independent review before flight |
-| V4 | Astra ESC hardware and firmware | Guarded bench validation; resolve existing interface conflict before integration |
+| V4 | Astra 4-in-1 with integrated distribution and one 100BASE-T1 endpoint | Verify all four channels and shared link fault handling on a guarded bench |
 | V5 | Custom navigation/sensor carrier | Calibrated sensor checks and comparison with reference module |
 | V6 | Custom RC hardware and software | Bench/regulatory review and independent safety validation; keep commercial RC until approved |
 | V7 | Custom frame | CAD, material and structural review |

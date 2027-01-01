@@ -1,5 +1,7 @@
 # Astra Quad - Stage 1 Rev 1 Single-Channel 3S-6S FOC ESC
 
+**Bench reference only.** The [aircraft architecture](../../docs/propulsion.md) now calls for one 4-in-1 assembly with integrated battery distribution and a single 100BASE-T1 endpoint. This CAN-FD hardware remains useful for single-channel development.
+
 ## Architecture Summary
 - **MCU:** `STM32G431CBU6` (UFQFPN-48, 7×7 mm, 170 MHz Cortex-M4F + CORDIC + FDCAN + USB FS)
 - **Gate Driver:** `L9908TR` (TQFP-48, AEC-Q100, 4.5–75 V, 3× integrated current sense monitors)
