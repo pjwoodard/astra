@@ -2,9 +2,13 @@
 
 The flight computer connects four data-only ESC ports and one powered radio port through the LAN9374 switch.
 
-**Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been simulated, and there is no layout.**
+**Unrouted 52 × 52 mm spacing study.** Four locked 3.2 mm grounded holes remain on 30.5 mm centers. All other 273 footprints are distributed across both faces. The USB connector uses its PCB edge mark. Reference silkscreen is hidden for the study.
 
-The active design is schematic-only. Earlier layouts are available in Git history.
+The trial uses rectangular courtyard bounds (bounding box for NT301), 0.2 mm extra separation, 0.5 mm nominal edge setback except USB and an 8 mm square reservation around each hole on each face. The expanded component rectangles require about 3,622 mm² before mounting reserves. A 45 mm square offers about 3,360 mm² after edge and mounting allowances. The 52 mm candidate is a feasible packing example, not a minimum dimension.
+
+KiCad 10.0.8 reported zero schematic parity issues, no courtyard overlaps and no shorts. The original 43 copper clearance and four hole clearance violations remain, plus 499 unconnected items. Review the U10 thermal pad annular rings against fabrication limits. No rules were relaxed.
+
+Check frame and cable access, component heights, mounting isolation, thermal paths and routing space before adopting this outline. Placement is geometric. Rework bypass capacitors, regulator loops, sensor isolation and Ethernet pairs before routing.
 
 Open `astra.kicad_pro` in KiCad 10, the version `astra_esc` uses. The choke and PoDL inductor footprints come from `../blocks`, along with the shared circuit for the radio port. See [its README](../blocks/README.md).
 
