@@ -25,6 +25,8 @@
 
 ## Existing-project integration issues
 
+- [ ] Implement the [data-only radio link](ethernet.md) on both boards. Verify no DC injection, separate radio supply, USB isolation and link recovery before connecting revisions.
+
 - [ ] Verify J40 DShot wiring against the exact E55 revision before an Astra Flight swap.
 - [ ] Implement the custom 4-in-1 Ethernet endpoint and test shared-link failures. The CAN-FD board remains a bench reference.
 - [ ] Record the DJI overlay interface decision before attempting an Astra flight board swap; current Rev 2 README does not specify a dedicated video overlay port.
