@@ -615,18 +615,6 @@
 		)
 		(uuid "d1d1e454-42e8-5405-8f06-3d7381c5972a")
 	)
-	(rectangle
-		(start 12 142)
-		(end 408 254)
-		(stroke
-			(width 0.15)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "dabf69d4-8119-5cb1-bf3b-137b6d18077d")
-	)
 	(text "Holds the port off until the\nfirmware turns it on."
 		(exclude_from_sim no)
 		(at 60.96 96.52 0)
@@ -650,18 +638,6 @@
 		)
 		(uuid "5c05d069-f5d4-5c93-9612-c5e852ef5acf")
 	)
-	(text "Air data: switch port 3, 28 V limited to 0.45 A"
-		(exclude_from_sim no)
-		(at 13.5 143.5 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "a5005a0b-b0ce-503a-8b32-bd06207e2287")
-	)
 	(text "Shared blocks from ../blocks. The line block is the same one the radio uses. The source needs about 15 V, so it is fed from the 28 V boost and never straight from the pack."
 		(exclude_from_sim no)
 		(at 20.32 14 0)
@@ -674,17 +650,6 @@
 		)
 		(uuid "ded57ad6-5079-5f89-8541-2a999dfdfbad")
 	)
-	(text "Holds the port off until the\nfirmware turns it on."
-		(exclude_from_sim no)
-		(at 60.96 215.9 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-			)
-			(justify left top)
-		)
-		(uuid "efbcea59-9656-5172-99d3-f3454b6fc3a0")
-	)
 	(junction
 		(at 297.18 63.5)
 		(diameter 0)
@@ -696,28 +661,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d53362d-9e4d-5d87-a3e7-d312238b0d25")
-	)
-	(junction
-		(at 297.18 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b24876f-1dad-5c84-97fc-964705c67c05")
-	)
-	(junction
-		(at 297.18 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1262ce1-87db-5bcf-969c-18a5c3257535")
-	)
-	(wire
-		(pts
-			(xy 218.44 182.88) (xy 210.82 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "031117c2-baa7-5618-a45e-d20a063456ab")
 	)
 	(wire
 		(pts
@@ -738,16 +681,6 @@
 			(type default)
 		)
 		(uuid "066eacba-1450-5bbf-951d-5ecee06975f9")
-	)
-	(wire
-		(pts
-			(xy 312.42 182.88) (xy 312.42 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c324525-dc24-595b-9a7b-1cef728a263e")
 	)
 	(wire
 		(pts
@@ -811,16 +744,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 177.8) (xy 320.04 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cb75efe-93b8-56d8-b4fe-36a8e3e7dde1")
-	)
-	(wire
-		(pts
 			(xy 218.44 58.42) (xy 210.82 58.42)
 		)
 		(stroke
@@ -828,26 +751,6 @@
 			(type default)
 		)
 		(uuid "5d202338-c6d2-5a10-aa07-235844525ea6")
-	)
-	(wire
-		(pts
-			(xy 50.8 222.25) (xy 50.8 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "601a190f-3444-5fb5-91d5-8230f2230f01")
-	)
-	(wire
-		(pts
-			(xy 78.74 177.8) (xy 78.74 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8487eb1c-3739-5f11-bc5f-b19b12884c04")
 	)
 	(wire
 		(pts
@@ -861,16 +764,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 214.63) (xy 50.8 212.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91b2d603-91d0-5258-a2b7-92fb8bdf1388")
-	)
-	(wire
-		(pts
 			(xy 312.42 60.96) (xy 320.04 60.96)
 		)
 		(stroke
@@ -878,16 +771,6 @@
 			(type default)
 		)
 		(uuid "9817fa4f-08c2-520a-8bae-4b8f4943866b")
-	)
-	(wire
-		(pts
-			(xy 86.36 185.42) (xy 78.74 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a11fd42e-a093-5a44-8425-0bb4dbbe515c")
 	)
 	(wire
 		(pts
@@ -911,36 +794,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 177.8) (xy 134.62 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc1189f5-06e4-5a06-95d9-89429ff24339")
-	)
-	(wire
-		(pts
-			(xy 127 185.42) (xy 134.62 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdab2654-feda-56af-a97a-4b6fdb144241")
-	)
-	(wire
-		(pts
-			(xy 86.36 177.8) (xy 78.74 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d38c7bde-0c5e-53bc-8dcf-d7f00de90c0b")
-	)
-	(wire
-		(pts
 			(xy 127 58.42) (xy 134.62 58.42)
 		)
 		(stroke
@@ -958,56 +811,6 @@
 			(type default)
 		)
 		(uuid "e5edd3ba-c915-5075-9940-a8cd4fb25d29")
-	)
-	(wire
-		(pts
-			(xy 127 190.5) (xy 134.62 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e697b047-490c-5226-bacf-d0b6edcc437e")
-	)
-	(wire
-		(pts
-			(xy 259.08 190.5) (xy 266.7 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef25e3c9-ad7d-5696-be7b-ddfa004270e5")
-	)
-	(wire
-		(pts
-			(xy 218.44 177.8) (xy 210.82 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4c5c4c2-76b0-519b-b012-1095ac37c441")
-	)
-	(wire
-		(pts
-			(xy 259.08 182.88) (xy 312.42 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f559237f-161d-5b94-b821-b494c37a3617")
-	)
-	(wire
-		(pts
-			(xy 312.42 180.34) (xy 320.04 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fde5cd15-2aa9-5620-893c-6f02e0f0e3a7")
 	)
 	(label "RADIO_N"
 		(at 297.18 63.5 270)
@@ -1029,26 +832,6 @@
 		)
 		(uuid "2a2ef55b-fe93-53a7-9ef9-c68b30ae4cda")
 	)
-	(label "AIR_DATA_N"
-		(at 297.18 182.88 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4fd52349-6964-506e-927f-536562e71153")
-	)
-	(label "AIR_DATA_P"
-		(at 297.18 177.8 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "632bc802-62a2-583b-a42a-1256b3901e9a")
-	)
 	(label "RADIO_28V"
 		(at 134.62 58.42 0)
 		(effects
@@ -1058,26 +841,6 @@
 			(justify left bottom)
 		)
 		(uuid "671c546d-869a-5fc4-9a6f-f45b5006597f")
-	)
-	(label "AIR_DATA_28V"
-		(at 266.7 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a6708263-cd82-5dca-9631-bbb55f93cc93")
-	)
-	(label "AIR_DATA_28V"
-		(at 134.62 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b339b6da-8cdc-5022-9f11-bd60d613b925")
 	)
 	(label "RADIO_P"
 		(at 297.18 58.42 90)
@@ -1133,28 +896,6 @@
 			)
 		)
 	)
-	(global_label "AIR_DATA_IMON"
-		(shape bidirectional)
-		(at 134.62 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "43f90b8f-8765-5539-a391-d93ca7b26e3b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.62 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "RADIO_IMON"
 		(shape bidirectional)
 		(at 134.62 66.04 0)
@@ -1167,50 +908,6 @@
 		(uuid "50851cb1-7bf8-5d89-aff6-03a76156ae60")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 134.62 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "T3_N"
-		(shape bidirectional)
-		(at 210.82 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5559858c-7429-58c7-aa67-b85c56b1ba80")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.82 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "AIR_DATA_EN"
-		(shape bidirectional)
-		(at 78.74 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "55e43e2d-0415-52ee-9428-998937fe5f43")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.74 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1243,50 +940,6 @@
 			)
 		)
 	)
-	(global_label "T3_P"
-		(shape bidirectional)
-		(at 210.82 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7b041490-fb63-51bc-b336-d28c48295f1d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.82 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "AIR_DATA_FLT_N"
-		(shape bidirectional)
-		(at 134.62 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "98c2900e-de34-580f-a879-d76a5f3c167b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.62 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "T5_N"
 		(shape bidirectional)
 		(at 210.82 63.5 180)
@@ -1299,28 +952,6 @@
 		(uuid "a2654bb3-527f-5a47-8f4e-48a8a0ef345a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 210.82 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "AIR_DATA_EN"
-		(shape bidirectional)
-		(at 50.8 212.09 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ca1cbe34-067c-567e-805b-c97590b5b5f1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 50.8 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1349,82 +980,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+28V")
-		(at 78.74 172.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38f5a5fe-4942-5917-b654-81ca3d54459b")
-		(property "Reference" "#PWR156"
-			(at 81.28 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+28V"
-			(at 78.74 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 78.74 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f43372a7-4208-56f5-bfa6-0ac5680f4a81")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
-					(reference "#PWR156")
-					(unit 1)
 				)
 			)
 		)
@@ -1592,82 +1147,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 50.8 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5e0ae75c-de39-55e9-936f-d1ec29346254")
-		(property "Reference" "#PWR158"
-			(at 53.34 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 224.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7dc8ee39-8679-5440-bc12-04cfbfbf7d41")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
-					(reference "#PWR158")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 325.12 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -1737,164 +1216,6 @@
 			(project "astra"
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
 					(reference "#PWR154")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 50.8 218.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5f5c35f5-d5b1-5b57-9555-ee3f8f87a685")
-		(property "Reference" "R56"
-			(at 53.34 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 53.34 219.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 50.8 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c5f04d1-e943-5b98-8dc6-6d25dff77234")
-		)
-		(pin "2"
-			(uuid "31200a45-dd95-5766-9270-e6b95b73517d")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
-					(reference "R56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 325.12 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6058a4ff-c455-5046-ac01-c346e5f470e2")
-		(property "Reference" "#PWR157"
-			(at 327.66 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 325.12 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 325.12 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 325.12 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "399b402a-1a32-5a83-9a31-1fa968d5d6d6")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
-					(reference "#PWR157")
 					(unit 1)
 				)
 			)
@@ -1983,91 +1304,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x02_MountingPin")
-		(at 325.12 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c917ef65-61f3-5dfc-85df-bff88c4d3092")
-		(property "Reference" "J7"
-			(at 330.2 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SM02B-GHS-TB(LF)(SN)"
-			(at 330.2 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
-			(at 325.12 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 325.12 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6ecb457f-f5bd-5630-8878-40b495b99729")
-		)
-		(pin "2"
-			(uuid "90d350b3-8e4e-503a-958c-288689407379")
-		)
-		(pin "MP"
-			(uuid "0863eef4-1d0f-5d6a-8609-8f23504c77dd")
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+28V")
 		(at 78.74 53.34 0)
 		(unit 1)
@@ -2139,101 +1375,6 @@
 				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
 					(reference "#PWR153")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 218.44 172.72)
-		(size 40.64 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 255 255 194 1)
-		)
-		(uuid "1e1f61f7-3e6a-53fc-8afd-0c1f4d8fbb89")
-		(property "Sheetname" "Air data line"
-			(at 218.44 172.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "../blocks/podl_line.kicad_sch"
-			(at 218.44 198.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "MDI_P" bidirectional
-			(at 218.44 177.8 180)
-			(uuid "61921537-06fb-559e-9a51-5dc2696ec27e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "MDI_N" bidirectional
-			(at 218.44 182.88 180)
-			(uuid "0371d9b7-b71a-578e-bad7-cc0bed5c6982")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CABLE_P" bidirectional
-			(at 259.08 177.8 0)
-			(uuid "7d5d92bd-d3b4-58e2-becf-e6c617c8be9c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CABLE_N" bidirectional
-			(at 259.08 182.88 0)
-			(uuid "83ea04f9-6c7f-54e0-9eb7-eee6e1bec042")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VPODL" bidirectional
-			(at 259.08 190.5 0)
-			(uuid "605fd15b-e213-5fd5-bd95-f54ed86342be")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
-					(page "12")
 				)
 			)
 		)
@@ -2428,99 +1569,3 @@
 			)
 		)
 	)
-	(sheet
-		(at 86.36 172.72)
-		(size 40.64 25.4)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 255 255 194 1)
-		)
-		(uuid "83b09dde-b6c5-520e-911a-cbfec84d34aa")
-		(property "Sheetname" "Air data source"
-			(at 86.36 172.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "../blocks/podl_source.kicad_sch"
-			(at 86.36 198.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "VIN" input
-			(at 86.36 177.8 180)
-			(uuid "cd50e403-e8b1-563c-877d-9f3b38aedb1d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "EN" input
-			(at 86.36 185.42 180)
-			(uuid "0bf53270-68bb-53bc-b261-9c0e1e98c858")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "OUT" output
-			(at 127 177.8 0)
-			(uuid "2e84188a-a73d-52b9-8235-baa47a4f5e6d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IMON" output
-			(at 127 185.42 0)
-			(uuid "53afd147-721a-53f5-9f35-2fd7dceab539")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "FLT_N" output
-			(at 127 190.5 0)
-			(uuid "cf553ff1-a5a9-5a16-ae1e-d0b9dc5a2786")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "astra"
-				(path "/d4198688-d623-513e-abc9-8c28113e76e8/9414c8a8-2f21-5de5-8f2f-427037484bff"
-					(page "11")
-				)
-			)
-		)
-	)
-)
