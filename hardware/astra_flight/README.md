@@ -1,5 +1,7 @@
 # astra_flight, revision 2
 
+**Next revision:** [Data-only 100BASE-T1 with separate radio power](../../docs/ethernet.md). The checked-in circuit and the details below still describe the 28 V PoDL prototype. Do not interconnect different power variants without reviewing both ends.
+
 The flight computer connects one data-only 4-in-1 ESC port and one powered radio port through the LAN9374 switch.
 
 **Unrouted 52 × 52 mm spacing study.** Four locked 3.2 mm grounded holes remain on 30.5 mm centers. All other 246 footprints are distributed across both faces. The USB connector uses its PCB edge mark. Reference silkscreen is hidden for the study.

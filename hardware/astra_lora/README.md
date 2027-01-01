@@ -1,5 +1,7 @@
 # astra_lora, revision 3
 
+**Next revision:** [Data-only 100BASE-T1 with separate radio power](../../docs/ethernet.md). The checked-in circuit and the details below still describe the 28 V PoDL prototype. Do not interconnect different power variants without reviewing both ends.
+
 A two-band radio for control, telemetry and low-rate video. It is the first radio in the Astra set and a board to learn RF on.
 
 - **902 to 928 MHz** at up to 22 dBm (160 mW), for range.

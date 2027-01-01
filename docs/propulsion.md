@@ -8,7 +8,7 @@
 | Flight computer transition | Keep E55 while introducing Astra Flight | Four DShot outputs on J40 after harness review |
 | Custom drive | One Astra 4-in-1 with local motor control and integrated power distribution | One data-only 100BASE-T1 pair on J2 |
 
-In each stage, the pack feeds the ESC directly. Route three phase leads per arm. Omit a separate PDB. Retain the separate regulated video power budget and the DJI O4 Pro and Goggles 3 across builds. Astra Flight takes its own low-current battery branch on J1. Keep the existing C5 and C13 values. The E55 needs its own **additional input capacitor** for 7–10 inch builds per iFlight. Include it in the harness and clearance checks.
+In each stage, the pack feeds the ESC directly. Route three phase leads per arm. Omit a separate PDB. Retain the separate regulated video power budget and the DJI O4 Pro and Goggles 3 across builds. Astra Flight takes its own low-current battery branch on J1. C5 remains the input bulk capacitor. C13 belongs to the outgoing radio boost stage. The E55 needs its own **additional input capacitor** for 7–10 inch builds per iFlight. Include it in the harness and clearance checks.
 
 ## Selection evidence
 
@@ -24,7 +24,7 @@ The [XING2 3110](https://shop.iflight.com/XING2-3110-FPV-Cinelifter-Motor-Unibel
 
 ## Custom interface
 
-U10 port 1 carries all four motor commands and telemetry through J2. Pin 1 is P and pin 2 is N. ESC1 identifies the shared endpoint. The commercial ESC has no Ethernet requirement. Keep the processor RMII link and port 5 radio PoDL. Check unused ports 2, 3, 4 and 6 against the LAN9374 datasheet before layout. A smaller switch remains an option.
+U10 port 1 carries all four motor commands and telemetry through J2. Pin 1 is P and pin 2 is N. ESC1 identifies the shared endpoint. The commercial ESC has no Ethernet requirement. Keep processor RMII and use [data-only 100BASE-T1](ethernet.md) on port 5 with separate radio power. Check unused ports 2, 3, 4 and 6 against the LAN9374 datasheet before layout. A smaller switch remains an option.
 
 The CAN-FD single-channel project remains a bench reference. A four-channel ESC board, PHY and firmware are future work. Define channel IDs, command freshness, timeouts and disarmed restart behavior. Only one command source may be active. Test whole-link loss and individual channel faults before any flight use.
 
