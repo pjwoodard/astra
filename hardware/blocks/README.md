@@ -10,8 +10,8 @@ Circuits that several Astra boards use, drawn once. Each board places them as hi
 | `mcu_stm32f407` | The same job with an STM32F407VET6, which is far easier to buy. Debug is on Tag-Connect pads | `astra_lora` |
 | `t1_phy` | DP83TC814 Ethernet PHY with its straps, clock and supplies | `astra_radio` |
 | `t1_phy_tja1101` | The same job with an NXP TJA1101B, which is far easier to buy. Same sheet pins as `t1_phy` | `astra_lora` |
-| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_lora`, `astra_flight` twice |
-| `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | `astra_flight` twice |
+| `podl_line` | Choke, DC blocking, termination, PoDL inductor, ESD part and TVS. The same circuit serves the feeding and the powered end | `astra_radio`, `astra_lora` |
+| `podl_source` | 28 V switch, limited to 0.45 A, with a fault output and a current monitor | Legacy designs only |
 
 The flight computer uses a dedicated data-only termination at J2 for the entire 4-in-1 ESC.
 
