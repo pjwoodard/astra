@@ -3282,7 +3282,7 @@
 		)
 		(uuid "ad30c3f9-edf1-56b0-bc65-89c21a0fb9a8")
 	)
-	(text "Tap this from the pack, ahead of the ESCs. Two contacts each way, 1 A per contact.\nVerify input current at 9 V with the radio transmitting.\nThe battery TVS is a SMAJ28CA. It only sees the pack, never the 28 V rail."
+	(text "Tap this from the pack, ahead of the 4-in-1 ESC. Two contacts each way, 1 A per contact.\nVerify input current at 9 V with the radio transmitting.\nThe battery TVS is a SMAJ28CA. It only sees the pack, never the 28 V rail."
 		(exclude_from_sim no)
 		(at 20.32 80 0)
 		(effects

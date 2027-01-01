@@ -306,7 +306,7 @@
 		)
 		(uuid "42dc0130-79fa-5b75-bb9a-d1eecedde966")
 	)
-	(text "4 x GH 2-pin, data only\nESC1 to 4 = switch ports 1, 2, 4, 6"
+	(text "J2 to one 4-in-1 ESC, data only\nSwitch port 1, one 100BASE-T1 pair"
 		(exclude_from_sim no)
 		(at 157.4 139.54 0)
 		(effects
@@ -317,7 +317,7 @@
 		)
 		(uuid "90f5edfc-de5c-524e-b9d6-43fd14a78be8")
 	)
-	(text "1 x GH 2-pin, data and 28 V\nRadio = switch port 5\nPort 3 unused"
+	(text "1 x GH 2-pin, data and 28 V\nRadio = switch port 5\nPorts 2, 3, 4 and 6 unused"
 		(exclude_from_sim no)
 		(at 284.4 139.54 0)
 		(effects
