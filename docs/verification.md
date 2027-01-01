@@ -25,7 +25,7 @@
 
 ## Existing-project integration issues
 
-- [ ] Implement the [data-only radio link](ethernet.md) on both boards. Verify no DC injection, separate radio supply, USB isolation and link recovery before connecting revisions.
+- [ ] Implement the [data-only radio link](ethernet.md) on the radio. Flight J6 is already data-only. Verify no DC injection, separate radio supply, USB isolation and link recovery before connecting revisions.
 
 - [ ] Verify J40 DShot wiring against the exact E55 revision before an Astra Flight swap.
 - [ ] Implement the custom 4-in-1 Ethernet endpoint and test shared-link failures. The CAN-FD board remains a bench reference.

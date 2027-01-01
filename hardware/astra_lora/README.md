@@ -1,6 +1,6 @@
 # astra_lora, revision 3
 
-**Next revision:** [Data-only 100BASE-T1 with separate radio power](../../docs/ethernet.md). The checked-in circuit and the details below still describe the 28 V PoDL prototype. Do not interconnect different power variants without reviewing both ends.
+**Compatibility warning.** [Flight J6 is now data-only](../../docs/ethernet.md). This Rev 3 radio still uses PoDL. Keep J2 disconnected from Flight. Applying bench power at TP5 can put 28 V on the pair.
 
 A two-band radio for control, telemetry and low-rate video. It is the first radio in the Astra set and a board to learn RF on.
 
@@ -8,7 +8,7 @@ A two-band radio for control, telemetry and low-rate video. It is the first radi
 - **2.4 GHz** at up to 12 dBm (16 mW).
 - Each band can run slow, long-range **LoRa** or fast **FLRC**, up to 2.6 Mb/s. Firmware picks per packet.
 
-One cable to the flight computer carries 100BASE-T1 data and 28 V. The same radio is the ground station: plug it into a laptop by USB-C. **Build two.**
+The legacy powered link carries 100BASE-T1 data and 28 V. The same radio is the ground station: plug it into a laptop by USB-C. **Build two.**
 
 **Status: draft schematic. KiCad's electrical checks pass. Nobody else has reviewed it, nothing has been built or measured, and neither board is routed.** Both `.kicad_pcb` files are starting points: the outline and every part in a rough place. The locked parts must stay put, because the two boards or the quad's tray depend on them. On this board those are the four screw holes, `J10`, `J2` and `J20`.
 
@@ -169,7 +169,7 @@ USB is on PA11 and PA12, the sense lines on PA3 (USB), PC3 (5 V), PC0 (input) an
 
 ## Power
 
-About 1.9 W with one radio transmitting and 2.0 W with both, or 0.07 A from the 28 V link (estimated). On the quad, power comes from the flight computer through `J2`. On the ground, USB runs everything. For a bench supply, solder wires to `TP5` (28 V) and `TP2` (ground), limited to 0.4 A.
+About 1.9 W with one radio transmitting and 2.0 W with both, or 0.07 A from the 28 V link (estimated). The legacy source supplied `J2`. Flight no longer supplies it. On the ground, USB runs everything. For a bench supply, solder wires to `TP5` (28 V) and `TP2` (ground), limited to 0.4 A.
 
 The 5 V converter has a flat 1.8 mm inductor to save height. It saturates at 0.9 A and sees peaks of about 0.55 A (calculated).
 
@@ -213,7 +213,7 @@ Send the schematic and layout to Semtech. They offer a design review.
 2. **Clock.** Send an unmodulated carrier into a 50 ohm load or attenuator. Check the frequency on a spectrum analyzer or a cheap SDR.
 3. **Power.** Start low, then go up to 22 dBm at 900 MHz and 12 dBm at 2.4 GHz. Measure output, supply current and harmonics. The datasheet gives 105 mA and 23 mA for the radio.
 4. **Two boards on the bench**, joined through at least 60 dB of attenuators. Count lost packets in LoRa, then FLRC. Then add hopping.
-5. **Ethernet and PoDL**, as in the [astra_radio tests](../astra_radio/README.md#tests), including a link to the flight computer's `LAN9374`.
+5. **Legacy Ethernet and PoDL.** Use a compatible powered test fixture only. Verify the redesigned data-only interface before any test with Flight.
 6. **Radio B.** Fit it, then measure how much sensitivity each radio loses while the other transmits on the other band.
 7. **Outside**, on the ground first.
 

@@ -23,16 +23,8 @@
 <rect x="19.01" y="-4.775" width="6.489999999999998" height="9.55" fill="#b6dfcf" stroke="#27495b"/>
 <text x="22.255000000000003" y="0.7" font-size="2.1">J41</text>
 <rect x="25.5" y="-4.775" width="10.5" height="9.55" fill="#ffdaa2" stroke="#27495b"/>
-<rect x="8.975" y="1.44" width="6.890000000000001" height="7.59" fill="#b6dfcf" stroke="#27495b"/>
-<text x="12.42" y="5.935" font-size="2.1">L3</text>
-<rect x="-11.15" y="8.975" width="8.49" height="7.889999999999999" fill="#b6dfcf" stroke="#27495b"/>
-<text x="-6.905" y="13.619999999999997" font-size="2.1">L2</text>
-<rect x="-18.81" y="1.44" width="7.1899999999999995" height="9.49" fill="#b6dfcf" stroke="#27495b"/>
-<text x="-15.215" y="6.885" font-size="2.1">C16</text>
 <rect x="-1.215" y="-17.645" width="9.99" height="8.67" fill="#b6dfcf" stroke="#27495b"/>
 <text x="3.7800000000000002" y="-12.61" font-size="2.1">J21</text>
-<rect x="-18.81" y="-11.15" width="9.089999999999998" height="12.39" fill="#b6dfcf" stroke="#27495b"/>
-<text x="-14.265" y="-4.255" font-size="2.1">C13</text>
 <rect x="-5.365" y="17.53" width="10.73" height="9.029999999999998" fill="#b6dfcf" stroke="#27495b"/>
 <text x="0.0" y="22.745" font-size="2.1">J20</text>
 <rect x="-5.365" y="26.56" width="10.73" height="9.440000000000001" fill="#ffdaa2" stroke="#27495b"/>
@@ -47,8 +39,6 @@
 
 
 
-<rect x="-25.04" y="-16.735" width="5.689999999999998" height="5.6899999999999995" fill="#b9dbe9" stroke="#27495b"/>
-<text x="-22.195" y="-13.190000000000001" font-size="2.1">L301</text>
 <rect x="-25.5" y="-10.845" width="6.489999999999998" height="7.050000000000001" fill="#b9dbe9" stroke="#27495b"/>
 <text x="-22.255000000000003" y="-6.62" font-size="2.1">J6</text>
 <rect x="-36" y="-10.845" width="10.5" height="7.050000000000001" fill="#ffdaa2" stroke="#27495b"/>

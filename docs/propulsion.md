@@ -8,7 +8,7 @@
 | Flight computer transition | Keep E55 while introducing Astra Flight | Four DShot outputs on J40 after harness review |
 | Custom drive | One Astra 4-in-1 with local motor control and integrated power distribution | One data-only 100BASE-T1 pair on J2 |
 
-In each stage, the pack feeds the ESC directly. Route three phase leads per arm. Omit a separate PDB. Retain the separate regulated video power budget and the DJI O4 Pro and Goggles 3 across builds. Astra Flight takes its own low-current battery branch on J1. C5 remains the input bulk capacitor. C13 belongs to the outgoing radio boost stage. The E55 needs its own **additional input capacitor** for 7–10 inch builds per iFlight. Include it in the harness and clearance checks.
+In each stage, the pack feeds the ESC directly. Route three phase leads per arm. Omit a separate PDB. Retain the separate regulated video power budget and the DJI O4 Pro and Goggles 3 across builds. Astra Flight takes its own low-current battery branch on J1. C5 remains the input bulk capacitor. The custom radio needs an independent protected power branch. The E55 needs its own **additional input capacitor** for 7–10 inch builds per iFlight. Include it in the harness and clearance checks.
 
 ## Selection evidence
 

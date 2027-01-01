@@ -4,7 +4,7 @@
 
 ![Full-scale gauge](fit.svg)
 
-Print at actual size on A5 landscape and verify the 50 mm line. The [STEP gauge](astra-fit.step) contains the drilled 52 × 52 × 1.6 board, 17 component envelopes and eight orange plug reservations. J2 now sits opposite J1. The closest post gaps are 3.475 at J2, 2.225 at J1 and 0.975 at J30. Check real plugs, simultaneous USB and power access, debug access and cable bend radii.
+Print at actual size on A5 landscape and verify the 50 mm line. The [STEP gauge](astra-fit.step) contains the drilled 52 × 52 × 1.6 board, 12 component envelopes and eight orange plug reservations. J2 now sits opposite J1. The closest post gaps are 3.475 at J2, 2.225 at J1 and 0.975 at J30. Check real plugs, simultaneous USB and power access, debug access and cable bend radii.
 
 ## Trial dimensions in mm
 
@@ -25,7 +25,7 @@ python3 layout.py
 python3 layout.py cots
 ```
 
-Import each output separately at the original origin. +Y is forward and −Z is up. Check for hit lines and valid STEP round trips. The single-link study returned 108 valid solids and COTS returned 83. No screened overlap exceeded 0.00001 cubic mm. Frame-to-frame and coax joint comparisons are excluded. CAD inputs are snapshots. Regenerate the gauge after placement changes.
+Import each output separately at the original origin. +Y is forward and −Z is up. Check for hit lines and valid STEP round trips. The data-only Flight study returned 103 valid solids and COTS returned 83. No screened overlap exceeded 0.00001 cubic mm. Frame-to-frame and coax joint comparisons are excluded. CAD inputs are snapshots. Regenerate the gauge after placement changes.
 
 ## E55 size and extra capacitor
 
