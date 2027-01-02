@@ -1,5 +1,7 @@
 # astra_flight, revision 2
 
+[Rev A processor feasibility study](../../docs/flight-n657.md) covers the N657, candidate pin map and placement trial. The checked-in schematic still uses the H753.
+
 **[Data-only Ethernet](../../docs/ethernet.md)** is implemented on Flight. The Rev 3 radio still has a powered pair. Keep it disconnected from J6 until its line interface is updated and verified.
 
 The flight computer connects one data-only 4-in-1 ESC port and one data-only radio port through the LAN9374 switch.
